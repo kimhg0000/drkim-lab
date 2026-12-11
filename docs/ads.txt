@@ -1,0 +1,5 @@
+# Google AdSense — ads.txt placeholder.
+# 1. Approve the site in AdSense with the domain you connect in Cloudflare Pages.
+# 2. Put the publisher id (ca-pub-...) into SITE['adsense_client'] in build.py.
+# 3. Rebuild: this file then writes the real record:
+#    google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

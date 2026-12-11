@@ -1,0 +1,5 @@
+# Dr. Kim's Lab
+User-agent: *
+Allow: /
+
+Sitemap: https://kimhg0000.github.io/drkim-lab/sitemap.xml
