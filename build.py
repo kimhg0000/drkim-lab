@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dr. Kim's Lab — static blog generator.
+"""Desk in Korea — static blog generator.
 
 Markdown lives in posts/, the finished site is written to docs/ so GitHub Pages
 can serve it straight from the branch (Settings -> Pages -> main /docs).
@@ -26,13 +26,13 @@ except ImportError:  # pragma: no cover
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "docs"
-ASSET_V = "20261212b"          # cache-buster for site.css / site.js
+ASSET_V = "20261213a"          # cache-buster for site.css / site.js
 
 # --------------------------------------------------------------------------
 # Site settings — edit these, then run the build again.
 # --------------------------------------------------------------------------
 SITE = {
-    "name": "Dr. Kim's Lab",
+    "name": "Desk in Korea",
     "short": "Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.",
     "tagline": "Field notes on statistics, AI workflows, psychology, and eating and walking in Korea.",
     "author": "Dr. Kim",
@@ -43,8 +43,10 @@ SITE = {
         "university teaching-and-learning center in Daegu, Korea. I write down the method "
         "after I have actually used it: the prompts, the numbers, and the parts that did not work."
     ),
-    "url": "https://kimhg0000.github.io/drkim-lab",   # no trailing slash
+    "url": "https://deskinkorea.com",   # no trailing slash
+    "domain": "deskinkorea.com",       # written to docs/CNAME, the GitHub Pages custom domain
     "repo": "https://github.com/kimhg0000/drkim-lab",
+    "contact_email": "by.kimhg@gmail.com",
     "lang": "en",
     "locale": "en_US",
     # Fill these in when the custom domain and AdSense account exist.
@@ -107,7 +109,11 @@ def esc(value: str) -> str:
 
 
 def base_path() -> str:
-    """URL path the site lives under, e.g. /drkim-lab/ (for 404.html, which has no depth)."""
+    """URL path the site lives under: '/' on the custom domain, '/repo/' on a project page.
+
+    404.html sits at the root of whatever host serves the site, so it has no depth
+    of its own and every link in it has to be written from here.
+    """
     from urllib.parse import urlparse
     path = urlparse(SITE["url"]).path or ""
     return (path.rstrip("/") + "/") if path.strip("/") else "/"
@@ -419,7 +425,7 @@ ICON = {
 
 def brand_mark(root, size=""):
     return f"""<a class="brand" href="{root}index.html" aria-label="{esc(SITE['name'])} — home">
-      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-mark" aria-hidden="true"><span>D</span></span>
       <span class="brand-text">
         <span class="brand-name">{esc(SITE['name'])}</span>
         <span class="brand-sub">Field notes · est. 2026</span>
@@ -508,7 +514,7 @@ def site_footer(root):
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand brand--foot" href="{root}index.html" aria-label="{esc(SITE['name'])} — home">
-          <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+          <span class="brand-mark" aria-hidden="true"><span>D</span></span>
           <span class="brand-text">
             <span class="brand-name">{esc(SITE['name'])}</span>
             <span class="brand-sub">Field notes · est. 2026</span>
@@ -526,6 +532,8 @@ def site_footer(root):
       <div class="foot-col">
         <h4>Elsewhere</h4>
         <a href="{root}about/">About this site</a>
+        <a href="{root}contact/">Contact</a>
+        <a href="{root}privacy/">Privacy policy</a>
         <a href="{esc(SITE['repo'])}" rel="noopener">Source on GitHub</a>
         <a href="{root}sitemap.xml">Sitemap</a>
       </div>
@@ -537,7 +545,7 @@ def site_footer(root):
     </div>
     <div class="foot-bottom">
       <span>© {dt.date.today().year} {esc(SITE['author_full'])}. All notes are my own.</span>
-      <span class="foot-meta">Daegu, Korea · <a href="{root}rss.xml">RSS</a> · <a href="#top">Back to top ↑</a></span>
+      <span class="foot-meta">Daegu, Korea · <a href="{root}privacy/">Privacy</a> · <a href="{root}contact/">Contact</a> · <a href="{root}rss.xml">RSS</a> · <a href="#top">Back to top ↑</a></span>
     </div>
   </div>
 </footer>"""
@@ -652,8 +660,8 @@ def subscribe_block(root):
       </div>
       <div class="sub-figure" aria-hidden="true">
         <span class="sub-ring"></span><span class="sub-ring sub-ring--2"></span>
-        <span class="sub-mark">K</span>
-        <span class="sub-caption">Dr. Kim's Lab · RSS</span>
+        <span class="sub-mark">D</span>
+        <span class="sub-caption">{esc(SITE['name'])} · RSS</span>
       </div>
     </div>
   </div>
@@ -739,9 +747,9 @@ def build_home(posts):
     <div class="section-title">
       <div class="title-group">
         <p class="eyebrow">{THREADS_WORD_CAP} running threads</p>
-        <h2>What this lab works on</h2>
+        <h2>What this desk covers</h2>
       </div>
-      <a class="title-link" href="{root}about/">About the lab {ICON['arrow']}</a>
+      <a class="title-link" href="{root}about/">About this site {ICON['arrow']}</a>
     </div>
     <div class="thread-grid">{section_cards(root, posts)}</div>
   </div>
@@ -865,7 +873,7 @@ def build_post(post, posts):
           <h2>{esc(SITE['author'])}</h2>
           <p>{esc(SITE['author_bio'])}</p>
           <div class="author-links">
-            <a href="{root}about/">About the lab {ICON['arrow']}</a>
+            <a href="{root}about/">About this site {ICON['arrow']}</a>
             <a href="{esc(SITE['repo'])}" rel="noopener">GitHub</a>
             <a href="{root}rss.xml">RSS</a>
           </div>
@@ -1003,7 +1011,7 @@ def build_about(posts):
   <div class="shell">
     <header class="about-head">
       {breadcrumbs([("Notes", root + "index.html"), ("About", None)])}
-      <p class="eyebrow">About the lab</p>
+      <p class="eyebrow">About this site</p>
       <h1>A working notebook,<br><em>kept in public.</em></h1>
       <p class="about-lede">I write down the method after I have actually used it: the prompts, the numbers, and the parts that did not work.</p>
     </header>
@@ -1099,6 +1107,186 @@ def build_about(posts):
     )
 
 
+def legal_page(title, description, path, crumb, root, eyebrow, headline, lede, meta, inner, posts):
+    """Shared shell for the AdSense review pages (privacy, contact)."""
+    body = f"""<article class="about">
+  <div class="shell">
+    <header class="about-head">
+      {breadcrumbs([("Notes", root + "index.html"), (crumb, None)])}
+      <p class="eyebrow">{esc(eyebrow)}</p>      <h1>{headline}</h1>
+      <p class="about-lede">{lede}</p>
+      <p class="legal-meta">{esc(meta)}</p>
+    </header>
+    <div class="about-body prose legal-body">
+{inner}
+    </div>
+  </div>
+</article>"""
+    return page(
+        f"{title} · {SITE['name']}",
+        description,
+        SITE["url"] + f"/{path}/",
+        root,
+        body,
+        active=f"{path}/",
+        posts=posts,
+    )
+
+
+def build_privacy(posts):
+    root = "../"
+    mail = SITE["contact_email"]
+    inner = f"""      <h2>Who runs this site</h2>
+      <p>{esc(SITE['name'])} is written, built, and paid for by Dr. Kim, a researcher in educational
+      counseling in Daegu, Korea. Every question about personal information goes to one address:
+      <a href="mailto:{mail}">{mail}</a>.</p>
+
+      <h2>What the site does not collect</h2>
+      <p>There are no reader accounts, no comment section, no newsletter, no contact form, and no
+      analytics or tracking script of any kind. No profile of readers is built here, nothing is sold
+      or shared, and there is no retargeting pixel. There is also nothing to log into.</p>
+
+      <h2>What is stored in your browser</h2>
+      <p>One thing: the light or dark theme you picked. It is kept in your browser's local storage
+      under the key <code>dkl-theme</code> and never leaves your device. Clear the site data in your
+      browser and it is gone. This site sets no cookies of its own.</p>
+
+      <h2>Advertising</h2>
+      <p>The site is supported by advertising served by Google AdSense. When ads are shown, Google
+      and its partners may use cookies to serve ads based on your earlier visits to this site and to
+      other sites, and may collect the technical information needed to deliver and measure them.</p>
+      <ul>
+        <li>Third-party vendors, including Google, use cookies to serve ads based on a user's prior
+        visits to this website or other websites.</li>
+        <li>Google's use of advertising cookies enables it and its partners to serve ads to you based
+        on your visit to this site and/or other sites on the Internet.</li>
+        <li>You can opt out of personalised advertising in
+        <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>, and see
+        the wider list of opt-outs at
+        <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>.</li>
+        <li>Where the law requires consent for advertising cookies, for example in the EEA and the
+        United Kingdom, Google's consent message is shown before any advertising cookie is set, and
+        the choice can be changed later on that message.</li>
+        <li>The publisher record for this domain is published as
+        <a href="{root}ads.txt">ads.txt</a>.</li>
+      </ul>
+      <p>No advertiser chooses what is written here: the site takes no sponsored posts and no paid
+      links, so ads and notes stay separate.</p>
+
+      <h2>Server logs</h2>
+      <p>The site is hosted on GitHub Pages. Like any web host, GitHub records standard request
+      information such as the page requested, the date and time, an approximate location derived from
+      the IP address, and the browser's user agent, and keeps it for security and operations. GitHub
+      handles that data under its own privacy statement. The domain's DNS is managed by Cloudflare,
+      which processes the lookups needed to reach the site.</p>
+
+      <h2>Email</h2>
+      <p>If you write to <a href="mailto:{mail}">{mail}</a>, your address and the contents of the
+      message are used for one purpose: to answer you, or to correct the page you wrote about. The
+      mail sits in a Google mailbox, is not added to any list, and is not shared. Ask for an exchange
+      to be deleted and it will be.</p>
+
+      <h2>Your choices and rights</h2>
+      <p>In practice the only personal data held here is the email you chose to send. You can ask what
+      is held, ask for a correction, or ask for it to be deleted, and the answer comes within a few
+      days. Readers in Korea, the European Union, the United Kingdom, and California have statutory
+      rights to make those requests; the same three requests cover all of them.</p>
+
+      <h2>Children</h2>
+      <p>The notes are written for adults, students, and researchers. The site is not directed at
+      children and does not knowingly collect information from them.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If what the site does changes, for example when advertising is switched on, this page is
+      updated and the date at the top changes with it. Nothing here is rewritten quietly.</p>
+
+      <p>Questions about any of this go to <a href="mailto:{mail}">{mail}</a>, or through the
+      <a href="{root}contact/">contact page</a>.</p>"""
+    return legal_page(
+        "Privacy policy",
+        "What Desk in Korea collects, what it deliberately does not, and how Google advertising "
+        "cookies work once ads are switched on.",
+        "privacy",
+        "Privacy",
+        root,
+        "Privacy policy",
+        "Privacy,<br><em>in plain words.</em>",
+        "No accounts, no comments, no newsletter, no analytics script. The only personal "
+        "information I ever see is what you choose to put in an email, and the ad cookies described "
+        "below are set by Google rather than by this site.",
+        "Last updated 13 December 2026",
+        inner,
+        posts,
+    )
+
+
+def build_contact(posts):
+    root = "../"
+    mail = SITE["contact_email"]
+    inner = f"""      <h2>Corrections</h2>
+      <p>Quote the sentence and give the page address. If the claim is wrong, it is fixed where it
+      stands and a dated note is added at the end of the piece, so the correction stays visible.
+      Corrections from the person who ran the study or built the tool are especially welcome.</p>
+
+      <h2>Using, quoting, or teaching with a note</h2>
+      <p>A short quotation with a link back needs no permission. For a full reprint, a translation,
+      or a course pack, write first and say where it will appear and whether students pay for it.
+      The answer is usually yes, with a link and the source line kept.</p>
+
+      <h2>Questions about a method</h2>
+      <p>Send the page you read, the shape of your data (how many observations, which variables, what
+      you are trying to claim), and what you already tried. I answer what I can in an email, at no
+      charge. I do not take paid statistical work or consulting through this address.</p>
+
+      <h2>Advertising and sponsorship</h2>
+      <p>There are no sponsored posts, no paid links, and no advertorials on this site, so a request
+      for placement will not be answered as a placement. If you make a tool and want it covered, the
+      way in is a primary source I can check: documentation, a demo, or a trial I can use myself. What
+      gets written is still my decision, and a tool I have not used is labelled as documentation.</p>
+
+      <h2>Counseling and emergencies</h2>
+      <p>I cannot provide counseling, supervision, or crisis support by email, and this address is not
+      monitored around the clock. If you are in danger, contact your local emergency number or a
+      crisis line where you are. In Korea: 109 for the suicide prevention line, 119 for an ambulance,
+      112 for the police.</p>
+
+      <h2>Languages</h2>
+      <p>Korean or English, either is fine. English replies will be shorter than Korean ones.</p>"""
+    body_note = f"""      <div class="contact-card">
+        <div>
+          <p class="contact-label">Email</p>
+          <a class="contact-mail" href="mailto:{mail}">{mail}</a>
+        </div>
+        <a class="btn btn--ink" href="mailto:{mail}?subject=Desk%20in%20Korea">Write an email {ICON['arrow']}</a>
+      </div>
+      <p class="contact-note">There is no contact form: a form needs a server that would log you, and
+      there is none here. Replies usually take a few days.</p>"""
+    body = f"""<article class="about">
+  <div class="shell">
+    <header class="about-head">
+      {breadcrumbs([("Notes", root + "index.html"), ("Contact", None)])}
+      <p class="eyebrow">The inbox</p>
+      <h1>Write to<br><em>the desk.</em></h1>
+      <p class="about-lede">One address, read by me. Corrections, permissions, and questions about a
+      method all belong there.</p>
+{body_note}
+    </header>
+    <div class="about-body prose legal-body">
+{inner}
+    </div>
+  </div>
+</article>"""
+    return page(
+        f"Contact · {SITE['name']}",
+        "How to reach Desk in Korea: corrections, permissions, and questions about a method.",
+        SITE["url"] + "/contact/",
+        root,
+        body,
+        active="contact/",
+        posts=posts,
+    )
+
+
 def build_404(posts):
     root = base_path()
     recent = "".join(
@@ -1162,6 +1350,8 @@ def build_sitemap(posts):
     urls = [
         (SITE["url"] + "/", dt.date.today(), "weekly", "1.0"),
         (SITE["url"] + "/about/", dt.date.today(), "monthly", "0.5"),
+        (SITE["url"] + "/contact/", dt.date.today(), "yearly", "0.3"),
+        (SITE["url"] + "/privacy/", dt.date.today(), "yearly", "0.3"),
     ]
     for c in CATEGORIES:
         urls.append((f"{SITE['url']}/category/{c['slug']}/", dt.date.today(), "weekly", "0.6"))
@@ -1192,7 +1382,7 @@ def build_ads_txt():
         pub = client.replace("ca-", "")
         return f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n"
     return """# Google AdSense — ads.txt placeholder.
-# 1. Approve the site in AdSense with the domain you connect in Cloudflare Pages.
+# 1. Point deskinkorea.com at GitHub Pages (docs/CNAME) and approve the site in AdSense.
 # 2. Put the publisher id (ca-pub-...) into SITE['adsense_client'] in build.py.
 # 3. Rebuild: this file then writes the real record:
 #    google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
@@ -1202,7 +1392,7 @@ def build_ads_txt():
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#14130F"/>
   <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.4" fill="none" stroke="#E8B511" stroke-opacity=".55" stroke-width="1.5"/>
-  <text x="31" y="45" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="600" fill="#FAF7F0" text-anchor="middle">K</text>
+  <text x="31" y="45" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="600" fill="#FAF7F0" text-anchor="middle">D</text>
   <rect x="44" y="17" width="6" height="2.2" rx="1" fill="#E8B511"/>
 </svg>
 """
@@ -1210,7 +1400,7 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 OG_DEFAULT = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#FAF7F0"/>
   <rect x="0" y="0" width="1200" height="6" fill="#E8B511"/>
-  <text x="80" y="250" font-family="Georgia,serif" font-size="76" font-weight="700" fill="#17161A">Dr. Kim's Lab</text>
+  <text x="80" y="250" font-family="Georgia,serif" font-size="76" font-weight="700" fill="#17161A">Desk in Korea</text>
   <text x="80" y="320" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#6F6858">Statistics · AI workflows · Psychology</text>
 </svg>
 """
@@ -1324,11 +1514,14 @@ def main():
     for cat in CATEGORIES:
         write(f"category/{cat['slug']}/index.html", build_category(cat, posts))
     write("about/index.html", build_about(posts))
+    write("privacy/index.html", build_privacy(posts))
+    write("contact/index.html", build_contact(posts))
     write("404.html", build_404(posts))
     write("rss.xml", build_rss(posts))
     write("sitemap.xml", build_sitemap(posts))
     write("robots.txt", build_robots())
     write("ads.txt", build_ads_txt())
+    write("CNAME", SITE["domain"] + "\n")
     write(".nojekyll", "")
     copy_assets()
     # Written after copy_assets(), which wipes and re-copies docs/assets.

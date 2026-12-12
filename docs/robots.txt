@@ -1,5 +1,5 @@
-# Dr. Kim's Lab
+# Desk in Korea
 User-agent: *
 Allow: /
 
-Sitemap: https://kimhg0000.github.io/drkim-lab/sitemap.xml
+Sitemap: https://deskinkorea.com/sitemap.xml

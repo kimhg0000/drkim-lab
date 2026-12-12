@@ -22,15 +22,17 @@ from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 SHOTS = ROOT.parent / "qa-drkim-lab"
-LIVE = "https://kimhg0000.github.io/drkim-lab"
+LIVE = "https://deskinkorea.com"
 
 PAGES = [
     ("home", "/"),
     ("post-gemini", "/posts/gemini-notebook-5-prompts/"),
     ("post-nano", "/posts/nano-banana-3-prompt-formula/"),
     ("category-ai", "/category/ai-workflows/"),
-    ("category-empty", "/category/statistics/"),
+    ("category-stats", "/category/statistics/"),
     ("about", "/about/"),
+    ("privacy", "/privacy/"),
+    ("contact", "/contact/"),
     ("404", "/404.html"),
 ]
 VIEWPORTS = [("desktop", 1280, 800), ("mobile", 390, 844)]
@@ -42,12 +44,7 @@ class Server(socketserver.ThreadingTCPServer):
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
-    """Serves docs/ under /drkim-lab/ so absolute paths behave like GitHub Pages."""
-
-    def translate_path(self, path):
-        if path.startswith("/drkim-lab/"):
-            path = path[len("/drkim-lab"):]
-        return super().translate_path(path)
+    """Serves docs/ at the site root, the way the custom domain does."""
 
     def log_message(self, *a, **k):
         pass
@@ -77,7 +74,7 @@ def main():
     base = LIVE if args.live else None
     httpd = None if args.live else serve()
     if not args.live:
-        base = f"http://127.0.0.1:{httpd.server_address[1]}/drkim-lab"
+        base = f"http://127.0.0.1:{httpd.server_address[1]}"
     print(f"target: {base}")
 
     problems = []
@@ -108,7 +105,7 @@ def main():
                         page.wait_for_timeout(120)
                     tag = f"{label}-{theme}-{name}"
                     page.screenshot(path=str(SHOTS / f"{tag}.png"), full_page=False)
-                    if name in ("home", "post-gemini", "about"):
+                    if name in ("home", "post-gemini", "about", "privacy", "contact"):
                         page.screenshot(path=str(SHOTS / f"{tag}-full.png"), full_page=True)
 
                     overflow = page.evaluate(
@@ -119,7 +116,7 @@ def main():
                         "Array.from(document.images).filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.currentSrc||i.src)")
                     check(not broken, f"{tag}: all images load {broken}", problems)
 
-                    if name in ("home", "post-gemini", "about"):
+                    if name in ("home", "post-gemini", "about", "privacy", "contact"):
                         empty_links = page.evaluate(
                             "Array.from(document.querySelectorAll('a[href]')).filter(a=>{const h=a.getAttribute('href');return !h||h==='#'}).length")
                         check(empty_links == 0, f"{tag}: no empty links ({empty_links})", problems)
@@ -134,10 +131,17 @@ def main():
                 if page.locator("[data-filter='statistics']").count():
                     page.click("[data-filter='statistics']")
                     page.wait_for_timeout(250)
-                    visible = page.evaluate(
-                        "Array.from(document.querySelectorAll('#cards .card')).filter(c=>!c.classList.contains('is-hidden')).length")
-                    check(visible == 0, f"{label}-{theme} home: Statistics filter shows 0 cards (got {visible})", problems)
-                    check(page.locator("#empty-state").is_visible(), f"{label}-{theme} home: empty state visible", problems)
+                    shown = page.evaluate(
+                        "Array.from(document.querySelectorAll('#cards .card'))"
+                        ".filter(c=>!c.classList.contains('is-hidden')).map(c=>c.dataset.cat)")
+                    check(shown and all(k == "statistics" for k in shown),
+                          f"{label}-{theme} home: Statistics filter shows only statistics ({shown})",
+                          problems)
+                    page.fill("#filter-q", "zzzznothing")
+                    page.wait_for_timeout(250)
+                    check(page.locator("#empty-state").is_visible(),
+                          f"{label}-{theme} home: empty state visible", problems)
+                    page.fill("#filter-q", "")
                     page.click("[data-filter='all']")
                     page.wait_for_timeout(200)
                     visible = page.evaluate(

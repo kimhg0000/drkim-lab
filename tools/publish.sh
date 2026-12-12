@@ -48,6 +48,7 @@ for _ in $(seq 1 40); do
 done
 
 for path in "" "posts/gemini-notebook-5-prompts/" "posts/nano-banana-3-prompt-formula/" \
+            "about/" "privacy/" "contact/" \
             "rss.xml" "sitemap.xml" "robots.txt" "ads.txt"; do
   code=$(curl -s -o /dev/null -w '%{http_code}' "$URL$path")
   echo "$code  $URL$path"
