@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-06
 image: assets/img/og-stat-06.png
 hero: assets/img/fig-stat-06-scatter.png
-cover: assets/img/cover-stat-06.png
+cover: assets/img/cover-stat-06.jpg
 image_alt: "Title card: correlation and spurious correlation"
-cover_alt: "Cover: two lines rising together, and the third variable behind them"
+cover_alt: "Cover illustration: an ice cream cone and a lifebuoy sharing one beach at sunset"
 tags: correlation, spurious correlation, causation, confounding, statistics basics
 ---
 
@@ -45,6 +45,11 @@ Positive r means that when one variable is above its mean, the other tends to be
 Negative r means the opposite. An r near zero means no linear relationship, which is not the same as no
 relationship at all.
 
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-06-scatter.png" alt="Three scatter plots: a positive correlation, a negative correlation, and a curved relationship whose r sits near zero" width="1040" height="370" loading="lazy">
+  <figcaption>Three clouds, three coefficients. The third one has r at zero and a clear relationship: it simply is not a straight line.</figcaption>
+</figure>
+
 The conventional reading of magnitude comes from Cohen (1988) and is used across social science almost
 as a reflex. It is a useful default, not a law: in some fields .30 is a substantial finding, and in
 others .50 is disappointing.
@@ -63,11 +68,6 @@ Square r and you get r², the proportion of variance the two variables share. Th
 keeps correlation honest. An r of .40 sounds respectable, and r² of .16 means 84% of the variance in
 one variable is unrelated to the other. Correlations look larger than the overlap they describe, which
 is one reason they are over-interpreted.
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-06-scatter.png" alt="Three scatter plots: positive correlation, negative correlation, and no linear relationship with a curved pattern" width="1040" height="504" loading="lazy">
-  <figcaption>Three clouds, three coefficients. The third one has r near zero and a clear relationship: it simply is not a straight line.</figcaption>
-</figure>
 
 ## Three things to check before believing r
 
@@ -99,8 +99,8 @@ A variable outside the pair that moves both of them is called a third variable o
 correlation it manufactures is a spurious correlation. The arithmetic is sound; the explanation is not.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-06-spurious.png" alt="Diagram: a third variable causes both variables in the pair, producing a correlation between them with no direct link" width="1040" height="683" loading="lazy">
-  <figcaption>The dashed line is the correlation you observe. The solid arrows are where the movement actually comes from.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-06-confounder.png" alt="Left, ice cream sales against drowning deaths across a simulated year, coloured by temperature, r near .89; right, the same days with temperature removed, r at zero" width="1040" height="420" loading="lazy">
+  <figcaption>A simulated year of days. On the left is the correlation you would report, with temperature colouring every point. On the right is what remains once temperature is held constant. The number moved; the cause was never in the pair.</figcaption>
 </figure>
 
 Real research supplies the same structure with less amusement.

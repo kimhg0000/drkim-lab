@@ -5,10 +5,10 @@ deck: "A test begins by assuming there is no difference, then asks whether your 
 category: statistics
 date: 2026-12-07
 image: assets/img/og-stat-07.png
-hero: assets/img/fig-stat-07-court-and-null.png
-cover: assets/img/cover-stat-07.png
-image_alt: "Title card: hypothesis testing and the null it starts from"
-cover_alt: "Cover: Hypothesis testing, part 7 of 12. The five moves of a test."
+hero: assets/img/fig-stat-07-null-and-alpha.png
+cover: assets/img/cover-stat-07.jpg
+image_alt: "A brass balance scale standing on a stack of evidence papers in a dark folder"
+cover_alt: "A brass balance scale standing on a stack of evidence papers in a dark folder"
 tags: hypothesis testing, null hypothesis, p value, Type I error, statistical power, graduate statistics
 ---
 
@@ -33,11 +33,6 @@ You will also see it written out as the null hypothesis, or called the "no effec
 The awkward part is the starting point. You want H<sub>1</sub>, but the test begins from H<sub>0</sub> and works against it. That is not a formatting choice. It is the logic of the procedure.
 
 ## The baseline is innocence
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-07-court-and-null.png" alt="Two columns comparing a criminal court with a hypothesis test: presumption of innocence, burden of proof, standard of proof, and verdict" width="1040" height="663" loading="lazy">
-  <figcaption>Five rows, one structure. The court is not a decoration: it is the same argument about who carries the burden.</figcaption>
-</figure>
 
 Think of a criminal trial. The defendant starts presumed innocent. The prosecution has to bring evidence strong enough to move the court, and if the evidence is weak the defendant stays presumed innocent. Nobody has to prove innocence. That would be an impossible burden, and it would make every trial a search for certainty that the court cannot deliver.
 
@@ -66,8 +61,8 @@ The p value turns that distance into a probability. Under H<sub>0</sub>, how oft
 You compare that to a line you set in advance, the significance level, α, almost always .05. Below the line, reject H<sub>0</sub> and call the result statistically significant. Above it, you do not reject.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-07-five-moves.png" alt="Five steps of a test: hypotheses, data, test statistic, p value, decision, with the failure-to-reject note" width="1040" height="504" loading="lazy">
-  <figcaption>The names change between a t test, an F test, and a chi-square. The sequence does not.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-07-null-and-alpha.png" alt="The t distribution under the null with both 5 percent tails shaded, critical values at plus and minus 2.01, and the observed t of 2.31 marked in the right tail" width="1040" height="540" loading="lazy">
+  <figcaption>One curve holds the whole test. The shaded tails are the 5 percent you agreed to give away, and the dotted line is where this sample landed.</figcaption>
 </figure>
 
 The step where people go wrong is the last one. A test that does not reject H<sub>0</sub> has not shown that the two groups are equal. It has shown that this sample did not produce enough evidence to move the baseline. Those are different sentences, and only the second one is supported by the output. A not-guilty verdict does not establish innocence. It records that the case fell short.

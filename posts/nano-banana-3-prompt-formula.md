@@ -5,10 +5,10 @@ deck: "Six slots, no blank spaces for the model to fill in. The formula, seven p
 category: ai-workflows
 date: 2026-12-10
 image: assets/img/og-nano-banana-3.png
-hero: assets/img/fig-nano-six-slots.png
-cover: assets/img/cover-b.jpg
+hero: assets/img/fig-nano-prompt-result.jpg
+cover: assets/img/cover-nano-banana-3.jpg
 image_alt: "Title card: Nano Banana 3 prompt formula, six slots"
-cover_alt: "Cover: Six slots, no blank spaces. The Nano Banana 3 prompt formula."
+cover_alt: "Illustration: a studio workbench with a graphics tablet, colour swatches, a camera, brushes and printed photo proofs"
 tags: Nano Banana 3, Gemini, AI images, prompt guide, image editing
 ---
 
@@ -52,18 +52,27 @@ a decision the model makes for you, and it makes a different one each time.
 Google's published prompt tips list the components. I reordered them for the way I write and pulled
 lighting out as its own slot, because lighting is the single field that changes the mood most.
 
-<figure>
-  <img src="{{ROOT}}assets/img/fig-nano-six-slots.png" alt="Six prompt slots: subject, action, place, composition, style, light, with an example for each" width="1040" height="674" loading="lazy">
-  <figcaption>Subject, action, place, composition, style, light. Filled in order, then joined into one sentence.</figcaption>
-</figure>
+| Slot | In the example below |
+| --- | --- |
+| Subject | A researcher in her forties |
+| Action | Closes her laptop and looks out of the window |
+| Place | A rainy university office |
+| Composition | Papers on the desk, a tote bag on the chair, medium shot from the side, shallow depth of field |
+| Style | Cinematic photoreal |
+| Light | Overcast afternoon window light |
 
 Fill them in order and join the result:
 
 ```text
 A researcher in her forties closes her laptop and looks out the window of a rainy university office.
-Papers stacked on the desk, medium shot from the side, shallow depth of field.
+Papers stacked on the desk, a canvas tote bag on the chair, medium shot from the side, shallow depth of field.
 Cinematic photoreal, overcast afternoon window light, 16:9.
 ```
+
+<figure>
+  <img src="{{ROOT}}assets/img/fig-nano-prompt-result.jpg" alt="The generated scene: a researcher in a dark turtleneck seen in profile, laptop closed, rainy window light, a tote bag on the chair behind her" width="1672" height="941" loading="lazy">
+  <figcaption>That sentence, run once, no retries. Six slots decided before the model saw it, which is why the light, the frame and the bag are where I asked for them.</figcaption>
+</figure>
 
 There is nothing fancy in that sentence, and every slot is decided. Compare it with "draw a student
 studying": five of the six slots are left to the model. If the same request gives you a different
@@ -78,15 +87,15 @@ In an edit you write two things: what to change and what to keep. Write only the
 will improve the rest of the picture while it is in there. The closing line is what protects the
 original.
 
-<figure>
-  <img src="{{ROOT}}assets/img/fig-nano-edit-rule.png" alt="Edit prompt: change one thing, keep the rest, and an example sentence" width="1040" height="529" loading="lazy">
-  <figcaption>One change, one list of things to preserve. That pairing is the whole editing method.</figcaption>
-</figure>
-
 ```text
 In this photo, change only the bag to deep green.
 Keep the face, the expression, the background, and the lighting exactly as they are.
 ```
+
+<figure>
+  <img src="{{ROOT}}assets/img/fig-nano-before-after.jpg" alt="Before and after of the same photo: the tote bag on the chair changes from natural canvas to deep green, everything else identical" width="1894" height="941" loading="lazy">
+  <figcaption>Left: the original. Right: one edit, bag to #1F4E3D, everything else named and kept. The face, the chair, the papers and the window light are untouched.</figcaption>
+</figure>
 
 Color names are approximate by nature. "Deep green" comes out slightly different each run; a HEX
 code such as `#1F4E3D` comes out as one color. If a brand color is fixed, paste the code.

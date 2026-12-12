@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-10
 image: assets/img/og-stat-10.png
 hero: assets/img/fig-stat-10-family-wise-error.png
-cover: assets/img/cover-stat-10.png
-image_alt: "Title card: ANOVA, three groups and one test"
-cover_alt: "Cover: ANOVA, part 10 of 12. Family-wise error and the post hoc menu."
+cover: assets/img/cover-stat-10.jpg
+image_alt: "One path splitting into three routes, each ending in a snowball of a different size"
+cover_alt: "One path splitting into three routes, each ending in a snowball of a different size"
 tags: ANOVA, one-way ANOVA, post hoc, F test, eta squared, graduate statistics
 ---
 
@@ -21,7 +21,7 @@ The obvious move is also the one that gets flagged in review. Three groups means
 A single t test at α = .05 is a promise: in a world with no difference, you will claim one about 5 percent of the time. Run a second test on the same data and that second test makes the same promise independently. With three comparisons, the chance that at least one of them falsely rejects is 1 - .95<sup>3</sup> = 14.3 percent. With six comparisons, which is what four groups produce, it is 26.5 percent.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-10-family-wise-error.png" alt="Bar chart of family-wise error rate rising from 5 percent for one test to 40 percent for ten tests" width="1040" height="689" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-10-family-wise-error.png" alt="Curve of the family-wise error rate rising from 5 percent for one test to 14.3 percent for three groups, 26.5 for four and 40.1 for five" width="1040" height="490" loading="lazy">
   <figcaption>The per-test error rate stays at 5 percent. The error rate for the set is what a reader is actually exposed to.</figcaption>
 </figure>
 
@@ -40,8 +40,8 @@ The test statistic for ANOVA is F, and its structure mirrors the t test from par
 **Within-group variance** measures how far individual students sit from their own group's mean. It is the noise, the same noise the t test used, pooled across groups.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-10-f-ratio.png" alt="Left: three group means with within-group spread bands. Right: an F distribution with the critical value at 3.10 and the observed 5.38 in the tail" width="1040" height="583" loading="lazy">
-  <figcaption>Between is the spread of the three means around 74.2. Within is the spread of students inside each group. F compares them.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-10-f-ratio.png" alt="Left: three group means with within-group spread bars around a grand mean. Right: an F distribution whose tail beyond 3.10 is shaded, with the observed 5.38 marked and p = .006" width="1040" height="484" loading="lazy">
+  <figcaption>Between is the spread of the three means around 74.2. Within is the spread of students inside each group, and F compares the two.</figcaption>
 </figure>
 
 If the null is true, both terms estimate the same thing, because any difference between the group means is just another sample of noise. F lands near 1. If the means really are far apart, the numerator grows and so does F.

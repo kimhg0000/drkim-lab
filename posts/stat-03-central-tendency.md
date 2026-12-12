@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-03
 image: assets/img/og-stat-03.png
 hero: assets/img/fig-stat-03-dinner-bill.png
-cover: assets/img/cover-stat-03.png
+cover: assets/img/cover-stat-03.jpg
 image_alt: "Title card: mean, median and mode, and when the average lies"
-cover_alt: "Cover: one dinner bill, two very different averages"
+cover_alt: "Cover illustration: ten diners at one table and a single towering seafood platter"
 tags: central tendency, mean, median, mode, skewness, statistics basics
 ---
 
@@ -31,8 +31,8 @@ The total for the ten of them is now $570. The mean spend is $57. The median spe
 people paid exactly what they paid last week.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-03-dinner-bill.png" alt="Dot plot of ten dinner bills, before and after one person orders a 300 dollar platter, showing the mean moving and the median staying put" width="1040" height="619" loading="lazy">
-  <figcaption>Same nine people, same nine bills. One order moves the mean from $30 to $57 and moves the median by nothing at all.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-03-dinner-bill.png" alt="Dot plot of ten dinner bills on a broken axis, an ordinary week and the week of the platter, with the mean moving from 30 to 57 and the median staying at 30" width="1040" height="310" loading="lazy">
+  <figcaption>Same nine people, same bills. One order moves the mean from $30 to $57 and moves the median by nothing at all.</figcaption>
 </figure>
 
 Now imagine reading a report that says "the average colleague spends $57 on dinner". Every sentence
@@ -117,8 +117,8 @@ most students score in the nineties and a handful score in the forties produces 
 the median.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-03-skew.png" alt="Three distributions showing where the mean, median and mode sit under right skew, symmetry, and left skew" width="1040" height="540" loading="lazy">
-  <figcaption>Right skew: mode, median, mean. Symmetric: all three together. Left skew: the order reverses.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-03-skew.png" alt="Three distributions, right skew, symmetric and left skew, with the mode, median and mean marked on each" width="1040" height="330" loading="lazy">
+  <figcaption>Right skew: mode, median, mean. Symmetric: all three on top of each other. Left skew: the order reverses.</figcaption>
 </figure>
 
 This is why reviewers ask about skewness. A skewness value far from zero is a warning that a single

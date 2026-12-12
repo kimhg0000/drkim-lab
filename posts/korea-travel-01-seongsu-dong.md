@@ -5,8 +5,8 @@ deck: "Three stations, four exits that look alike, and a pop-up street that beco
 category: korea-travel
 date: 2026-12-12
 image: assets/img/og-kt-01.png
-cover: assets/img/cover-kt-01.png
-cover_alt: "Cover card: the right exit, the right hour, the right queue"
+cover: assets/img/cover-kt-01.jpg
+cover_alt: "A huge painted face and two oversized hands installed behind the glass of a brand space on Yeonmujang-gil in Seongsu-dong"
 image_alt: "Title card: Seongsu-dong in the order I do it"
 tags: Seongsu-dong, Seoul, Seoul Forest, Korea travel, Korean cafe etiquette, T-money
 ---
@@ -209,5 +209,5 @@ Seongsu rewards the 9 am arrival and punishes the 2 pm Saturday.
 [Seoul Forest hours](https://parks.seoul.go.kr/mini/content.do?key=2605260009), [Climate Card](https://news.seoul.go.kr/traffic/archives/510651), [taxi fares](https://news.seoul.go.kr/traffic/archives/1659), [cashless buses](https://news.seoul.go.kr/traffic/archives/508898): Seoul Metropolitan Government. [Seongsu course](https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=209), [CatchTable Global](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1590988), [tax refunds](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=248765): Korea Tourism Organization.
 
 ::: source Photo credits
-Yeonmujang-gil, brand space: Dr. Thomas Liptak. Seoul Forest: CHO woohyuck. Deer: Drcbrothephotographer. Cafe: CartoonChess. Station sign: 분당선M. All Wikimedia Commons.
+Yeonmujang-gil, brand space (cover): Dr. Thomas Liptak. Seoul Forest: CHO woohyuck. Deer: Drcbrothephotographer. Cafe: CartoonChess. Station sign: 분당선M. All Wikimedia Commons.
 :::

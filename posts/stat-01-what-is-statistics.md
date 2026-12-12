@@ -5,10 +5,10 @@ deck: "The Greek letters on the whiteboard are the smallest part of the job. Wha
 category: statistics
 date: 2026-12-01
 image: assets/img/og-stat-01.png
-hero: assets/img/fig-stat-01-flow.png
-cover: assets/img/cover-stat-01.png
+hero: assets/img/fig-stat-01-histogram.png
+cover: assets/img/cover-stat-01.jpg
 image_alt: "Title card: what statistics is actually for in social science"
-cover_alt: "Cover: a thousand answers compressed into one pattern"
+cover_alt: "Cover illustration: a desk of survey sheets and a magnifying glass, answer dots rising off the pages"
 tags: statistics basics, research methods, descriptive statistics, inferential statistics, graduate school
 ---
 
@@ -41,8 +41,8 @@ None of these is the data. Each is a claim about the data, small enough to hold 
 compare with someone else's claim.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-01-flow.png" alt="Diagram: messy individual answers pass through a statistical summary and come out as a visible pattern" width="1040" height="514" loading="lazy">
-  <figcaption>One direction only. The summary is what makes the pattern visible, and the pattern is what makes a claim possible.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-01-histogram.png" alt="Histogram of 1,000 responses to a five-point career anxiety item, with the mean marked at 3.21" width="1040" height="410" loading="lazy">
+  <figcaption>One thousand answers to a single item, and the one number a paper would print. Everything the bars say about individual respondents is gone by the time you reach the mean.</figcaption>
 </figure>
 
 ::: note The compression is lossy on purpose
@@ -93,11 +93,6 @@ The second is inference. It treats the sample as evidence about a population tha
 measured, and it therefore has to carry an estimate of its own error. That is why inferential results
 arrive with a confidence interval or a p-value, and why the honest version of the sentence always
 contains a hedge.
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-01-two-questions.png" alt="Two panels: descriptive statistics summarise the sample, inferential statistics generalise from the sample to a population" width="1040" height="485" loading="lazy">
-  <figcaption>The same dataset, two different promises. One describes the room you measured; the other makes a claim about the building.</figcaption>
-</figure>
 
 Almost everything you meet later belongs to the second question. The t-test compares two group means.
 ANOVA compares three or more. Correlation and regression describe how variables move together and how

@@ -5,10 +5,10 @@ deck: "One describes what you measured; the other is what you are willing to cla
 category: statistics
 date: 2026-12-02
 image: assets/img/og-stat-02.png
-hero: assets/img/fig-stat-02-two-jobs.png
-cover: assets/img/cover-stat-02.png
+hero: assets/img/fig-stat-02-class.png
+cover: assets/img/cover-stat-02.jpg
 image_alt: "Title card: descriptive and inferential statistics"
-cover_alt: "Cover: a class report and a school-wide guess"
+cover_alt: "Cover illustration: a small dish of thirty pebbles in front of a pebble beach that stands for the population"
 tags: descriptive statistics, inferential statistics, statistics basics, p-value, thesis writing
 ---
 
@@ -28,6 +28,11 @@ out in a column they tell you almost nothing, because your eye cannot average.
 Descriptive statistics turn the column into sentences. The mean is 72. The lowest score is 51 and
 the highest is 94. Half the class is between 66 and 80. Nine students scored in the eighties. Each of
 those is a statement about the thirty people who took the test, and about nobody else.
+
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-02-class.png" alt="Dot plot of thirty test scores running from 51 to 94, with the mean marked at 72" width="1040" height="235" loading="lazy">
+  <figcaption>Thirty scores, one mean, one range. Every sentence this figure supports is about these thirty people and nobody else.</figcaption>
+</figure>
 
 Everything in that paragraph is description: means, standard deviations, ranges, percentages,
 frequencies, and the histogram you drew before deciding to trust any of it. The first table of nearly
@@ -52,14 +57,14 @@ an interval: something like 68 to 76, with a stated confidence level. The interv
 sample is small or the scores are spread out, which is exactly the information a point estimate
 throws away.
 
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-02-sample-pop.png" alt="The class of thirty shown beneath the school-wide distribution, with the class mean and its 95 percent confidence interval" width="1040" height="440" loading="lazy">
+  <figcaption>The thirty scores against the school they stand for. The interval is the width of the stand-in's honesty: 69 to 75, rather than 72 exactly.</figcaption>
+</figure>
+
 **Hypothesis testing** answers a yes or no question with a probability attached. Is the difference
 between two classes real, or the kind of gap that appears by chance when you sample thirty people
 twice? The t-test, ANOVA, chi-square, correlation, and regression all live here.
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-02-two-jobs.png" alt="Two panels: descriptive statistics summarise the observed sample, inferential statistics estimate and test claims about the population" width="1040" height="534" loading="lazy">
-  <figcaption>Left: the whole job is to summarise. Right: the sample is evidence, and the error has to be carried along with it.</figcaption>
-</figure>
 
 Inference always carries error, because a sample is never the population. That is why inferential
 results come with a confidence interval or a p-value, and why they are worded with more caution than
@@ -104,11 +109,6 @@ is inference, and it is where the paper earns its claims.
 The discussion then does the part that neither table can do alone: it moves from "in this sample" to
 "for students like these", and names the limits of that move. When you write your own discussion,
 that is the sentence to draft carefully.
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-02-sample-pop.png" alt="Diagram: a sample of 30 drawn from a population of thousands, with a confidence interval showing the uncertainty of the estimate" width="1040" height="560" loading="lazy">
-  <figcaption>Thirty people standing in for several thousand. The interval is the size of that stand-in's honesty.</figcaption>
-</figure>
 
 ## Three misreadings that blur the line
 

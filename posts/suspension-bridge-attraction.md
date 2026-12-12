@@ -6,8 +6,8 @@ category: psychology
 date: 2026-12-12
 image: assets/img/og-suspension-bridge.png
 cover: assets/img/cover-bridge.jpg
-cover_alt: "Cover: Why a frightening bridge made a stranger more attractive. The 1974 suspension bridge study."
-hero: assets/img/fig-bridge-two-bridges.png
+cover_alt: "Illustration: a narrow wooden suspension bridge with wire cables crossing a misty forested canyon above white rapids"
+hero: assets/img/fig-bridge-two-bridges.jpg
 image_alt: "Two bridges over the Capilano River: the swaying suspension bridge and the solid cedar bridge upstream"
 tags: attraction, misattribution of arousal, social psychology, field experiment, research methods
 ---
@@ -58,8 +58,8 @@ walked very slowly and carefully, gripping the handrail. That is what the rest o
 on: not a story about fear, but a bridge where fear was measurable.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-bridge-two-bridges.png" alt="Two panels: the Capilano suspension bridge with 65 self-rated fear, and the upstream cedar bridge with 3" width="1040" height="808" loading="lazy">
-  <figcaption>The two sites, as the paper describes them. The fear ratings come from thirty men who had just crossed, fifteen at each bridge.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-bridge-two-bridges.jpg" alt="Illustration of the two sites: in the foreground a narrow plank suspension bridge sags over a deep gorge and rapids, and upstream a wide solid timber bridge crosses the same river above a calm bank" width="1672" height="941" loading="lazy">
+  <figcaption>The two sites as the paper describes them: the wooden suspension bridge over the canyon, and the heavy cedar bridge further upriver. Illustration.</figcaption>
 </figure>
 
 ## The cover story, the drawing, and the number
@@ -85,8 +85,8 @@ That torn corner is the part of the design I like most. The number was not the m
 bait for the measure, which was the phone that might ring later that evening.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-bridge-setup.png" alt="Four steps: approach, questionnaire, story from one picture, and a phone number from a torn corner" width="1040" height="604" loading="lazy">
-  <figcaption>The routine, in order. Agreement was high in both conditions: 23 of 33 on the suspension bridge, 22 of 33 on the cedar bridge.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-bridge-setup.jpg" alt="Illustration: a young woman holding a clipboard offers a sheet of paper to a young man who has just stepped off the suspension bridge, summer afternoon, 1974" width="1672" height="941" loading="lazy">
+  <figcaption>The routine, in order: approach, questionnaire, a story written from one drawing, and a phone number torn from the corner. Agreement was high in both conditions: 23 of 33 on the suspension bridge, 22 of 33 on the cedar bridge. Illustration.</figcaption>
 </figure>
 
 ## What came back
@@ -125,8 +125,8 @@ illustration.
 :::
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-bridge-results.png" alt="Bar charts: sexual imagery 2.47 against 1.41, calls back 50 per cent against 12.5 per cent, and no difference with a male interviewer" width="1040" height="631" loading="lazy">
-  <figcaption>Two measures, one afternoon. The bottom strip is the control that changes how the top two should be read.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-bridge-results.png" alt="Two bar charts: of the men who took the interviewer's number, 50 per cent from the suspension bridge called back against 12.5 per cent from the cedar bridge; with a male interviewer the rates are 28.6 and 16.7 per cent. Sexual imagery in the stories scored 2.47 against 1.41 with the female interviewer, 0.80 against 0.61 with the male interviewer" width="1670" height="936" loading="lazy">
+  <figcaption>Two measures, one afternoon. Bars are percentages of those who accepted the number (a), and mean imagery scores on the 1 to 5 scale (b); the male interviewer on the right is the control that changes how the left half should be read.</figcaption>
 </figure>
 
 ## The condition people forget

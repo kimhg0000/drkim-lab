@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-05
 image: assets/img/og-stat-05.png
 hero: assets/img/fig-stat-05-normal-bands.png
-cover: assets/img/cover-stat-05.png
+cover: assets/img/cover-stat-05.jpg
 image_alt: "Title card: the normal distribution and z-scores"
-cover_alt: "Cover: the same ten-point gap, two different distances"
+cover_alt: "Cover illustration: a bell-shaped hill on a plinth with a brass plumb line dropped from its peak"
 tags: normal distribution, z-score, standardization, percentile, statistics basics
 ---
 
@@ -37,7 +37,7 @@ z-score is a value on that curve, and every normal curve can be turned into it b
 and dividing by the standard deviation.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-05-normal-bands.png" alt="A normal curve with shaded bands at one, two and three standard deviations from the mean, labelled 68, 95 and 99.7 percent" width="1040" height="641" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-05-normal-bands.png" alt="A normal curve with shaded bands at one, two and three standard deviations, labelled 68.3, 95.4 and 99.7 percent" width="1040" height="420" loading="lazy">
   <figcaption>One curve, three bands. The percentages hold for any normal distribution, whatever its mean and standard deviation.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Subtract the mean, divide by the standard deviation. For the history score: (80 
 chemistry: (70 − 60) / 5 = +2.00.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-05-z-compare.png" alt="Two normal curves, one for history and one for chemistry, with the 80 and 70 scores marked and their z-scores of 1.00 and 2.00" width="1040" height="562" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-05-z-compare.png" alt="Two normal curves, history and chemistry, with the 80 and 70 scores marked and the top 15.9 and 2.3 percent shaded" width="1040" height="410" loading="lazy">
   <figcaption>Both students are ten points above the class mean. Only one of them is far above the class.</figcaption>
 </figure>
 

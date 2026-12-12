@@ -357,7 +357,10 @@ def cover_default():
     return grain(c.img, 4)
 
 
-JOBS = [("cover-a", cover_a), ("cover-b", cover_b), ("cover-bridge", cover_bridge), ("cover-default", cover_default)]
+# cover-a, cover-b and cover-bridge were the typographic cards for the Gemini Notebook,
+# Nano Banana 3 and suspension bridge posts; those posts now use photographs and
+# editorial illustrations, so the cards are no longer generated here.
+JOBS = [("cover-default", cover_default)]
 
 
 def main():

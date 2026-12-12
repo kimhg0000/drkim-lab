@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-09
 image: assets/img/og-stat-09.png
 hero: assets/img/fig-stat-09-signal-noise.png
-cover: assets/img/cover-stat-09.png
-image_alt: "Title card: t tests, two means and one ratio"
-cover_alt: "Cover: t tests, part 9 of 12. Signal, noise, and the four checks."
+cover: assets/img/cover-stat-09.jpg
+image_alt: "Two hand-drawn distribution curves overlapping above a scatter of ink dots"
+cover_alt: "Two hand-drawn distribution curves overlapping above a scatter of ink dots"
 tags: t test, independent samples, paired samples, Welch test, effect size, APA results
 ---
 
@@ -23,7 +23,7 @@ The numerator is the difference between the two means. The denominator is the st
 Five points between two groups is not a finding. Five points against a standard error of 1.25 is a finding, because a gap that large is unlikely to appear by accident. Five points against a standard error of 4.1 is not, because the same gap is well within the range that sampling alone produces.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-09-signal-noise.png" alt="Two panels with the same five-point gap: narrow distributions giving t = 4.02, and wide distributions giving t = 1.23" width="1040" height="638" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-09-signal-noise.png" alt="Two panels with the same five-point gap: narrow distributions giving t = 4.02, and wide distributions giving t = 1.23" width="1040" height="490" loading="lazy">
   <figcaption>Same gap, same group sizes, different spread. Only the denominator changed, and it changed the conclusion.</figcaption>
 </figure>
 
@@ -37,14 +37,14 @@ Once you have t, the p value follows the way it did in part 8. A large t sits fa
 
 Two groups is a description of the data, not of the design. The same phrase covers two situations that need different tests.
 
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-09-independent-paired.png" alt="Diagram of independent samples with two separate groups, and paired samples with the same six people measured before and after" width="1040" height="618" loading="lazy">
-  <figcaption>Left: different people in each group. Right: the same people, twice. The pairing carries information that the independent test throws away.</figcaption>
-</figure>
-
 **Independent samples** compare different people. A treatment group against a control group, one department against another, students who chose the elective against students who did not. Each person appears in one group only, and the degrees of freedom are n<sub>1</sub> + n<sub>2</sub> - 2.
 
 **Paired samples** compare the same people twice, or matched pairs. Depression scores before and after counselling, twins, a husband and wife. The test first computes a difference score for each pair, then asks whether the average of those differences is zero. The degrees of freedom are the number of pairs minus one.
+
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-09-paired-slopegraph.png" alt="Slopegraph of 24 participants' depression scores before and after counselling, one line per person, with the mean falling from 70.1 to 64.2" width="1040" height="550" loading="lazy">
+  <figcaption>Twenty-four people, one line each. The paired test reads the thick line, and it can do that only because each thin line joins a person to themselves.</figcaption>
+</figure>
 
 There is also a **one-sample** test, for a single mean against a fixed value: whether the average of your 30 students differs from the national average of 50.
 

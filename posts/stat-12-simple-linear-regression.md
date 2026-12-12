@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-12
 image: assets/img/og-stat-12.png
 hero: assets/img/fig-stat-12-scatter-and-line.png
-cover: assets/img/cover-stat-12.png
-image_alt: "Title card: simple regression, one hour and 2.40 points"
-cover_alt: "Cover: simple regression, part 12 of 12. The scatter and the four numbers."
+cover: assets/img/cover-stat-12.jpg
+image_alt: "An open notebook with a rising pencil line through scattered dots, a pencil resting on the page"
+cover_alt: "An open notebook with a rising pencil line through scattered dots, a pencil resting on the page"
 tags: regression, OLS, slope, R squared, standardized coefficient, APA tables
 ---
 
@@ -39,7 +39,7 @@ Two rows in that table matter more than the rest. The first is symmetry: correla
 ## The equation is a line
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-12-scatter-and-line.png" alt="Scatterplot of 40 students' weekly self-study hours against achievement, with a fitted line of slope 2.40 and one student's residual marked" width="1040" height="634" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-12-scatter-and-line.png" alt="Scatterplot of 40 students' weekly self-study hours against achievement, with a fitted line of slope 2.40 and one student's residual marked" width="1040" height="610" loading="lazy">
   <figcaption>Forty students, one line, and one student 23 points above where the model placed them. The dashed segment is that student's residual.</figcaption>
 </figure>
 
@@ -70,11 +70,6 @@ One property of the solution is worth remembering. The least-squares line always
 > Least squares is the rule that picks the line with the smallest squared residuals. Removing the sign and penalising large misses are the two reasons it is squared, not a mathematical decoration.
 
 ## Four numbers in the table
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-12-table-four-places.png" alt="Regression results table with B, standard error, beta, t and p for the intercept and for self-study hours, annotated with the four numbers to read" width="1040" height="533" loading="lazy">
-  <figcaption>Four numbers, in the order a reader will look for them: the model's fit, the model's test, the slope, and whether the slope is zero.</figcaption>
-</figure>
 
 A regression table looks busy the first time. In a simple regression there are four things to read.
 

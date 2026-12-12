@@ -6,9 +6,9 @@ category: ai-workflows
 date: 2026-12-11
 image: assets/img/og-gemini-notebook.png
 hero: assets/img/fig-gemini-three-panes.png
-cover: assets/img/cover-a.jpg
+cover: assets/img/cover-gemini-notebook.jpg
 image_alt: "Title card: Gemini Notebook, five prompts that actually work"
-cover_alt: "Cover: Five prompts that actually work. The five prompt slots: source, role, request, format, grounding."
+cover_alt: "Illustration: a researcher's desk in late afternoon light, with a laptop, tabbed papers, an open notebook and a mug"
 tags: Gemini Notebook, NotebookLM, prompt guide, research tools, Google AI
 ---
 
@@ -47,8 +47,8 @@ Open a notebook and you see sources on the left, chat in the middle, Studio on t
 three panes are the whole product. You can ignore the rest of the menu for months.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-gemini-three-panes.png" alt="Diagram of the Gemini Notebook screen: sources on the left, cited chat in the middle, Studio on the right" width="1040" height="604" loading="lazy">
-  <figcaption>The three panes are put, ask, pull. Notebooks do not see each other, so keep one project per notebook.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-gemini-three-panes.png" alt="Gemini Notebook open on a public notebook: the source list on the left, a chat question and answer in the middle, the Studio panel on the right" width="1276" height="572" loading="lazy">
+  <figcaption>A public featured notebook from Google Research, opened in December 2026: sources left, chat in the middle, Studio right. The question in the chat was typed in to show the middle pane at work; the answer comes from that notebook's own 24 sources. Screenshot: Gemini Notebook.</figcaption>
 </figure>
 
 **Sources** takes PDF, Word, plain text, Markdown, CSV, PowerPoint, ePub, images, and audio files.
@@ -79,10 +79,15 @@ itself, and it fills them differently every time.
 
 Five slots fix it. Fill them once and the same source starts giving you answers you can use.
 
-<figure>
-  <img src="{{ROOT}}assets/img/fig-gemini-five-slots.png" alt="The five prompt slots: source, role, request, format, grounding" width="1040" height="476" loading="lazy">
-  <figcaption>Source, role, request, format, grounding. Only the bracketed parts change between projects.</figcaption>
-</figure>
+| Slot | What it decides | Example |
+| --- | --- | --- |
+| `[SOURCE]` | Which files the answer may use | The three attached papers, A, B and C |
+| `[ROLE]` | Whose judgment the answer sounds like | A reviewer for an educational psychology journal |
+| `[REQUEST]` | The one task you want done | Compare the designs and list the limitations they share |
+| `[FORMAT]` | The shape of the answer | One table plus a five-sentence summary |
+| `[GROUNDING]` | How claims attach to sources | A citation number after every claim |
+
+Only the bracketed parts change between projects. The five labels stay.
 
 ```text
 [SOURCE] Use only the three attached papers (files: A, B, C).
@@ -202,8 +207,8 @@ The default is Deep Dive, two hosts talking at length. It is the right choice fo
 the wrong choice for a walk to the station.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-gemini-audio-formats.png" alt="Four audio overview formats: deep dive, brief, critique, debate" width="1040" height="410" loading="lazy">
-  <figcaption>Deep dive, brief, critique, debate. Format, language, and instruction are all set before generation.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-gemini-commute.jpg" alt="Illustration of a passenger in a wool coat by a train window, listening through over-ear headphones with her eyes closed" width="1672" height="941" loading="lazy">
+  <figcaption>Brief is the format for this ride: one host, two minutes, the core only. Format, language and instruction are all set before the audio is generated.</figcaption>
 </figure>
 
 - **Deep dive**: two hosts connect the material across the source set. Best for several papers at once.

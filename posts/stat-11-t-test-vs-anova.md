@@ -5,10 +5,10 @@ deck: "Two groups through ANOVA is a t test squared. The p value does not move, 
 category: statistics
 date: 2026-12-11
 image: assets/img/og-stat-11.png
-hero: assets/img/fig-stat-11-choose-a-test.png
-cover: assets/img/cover-stat-11.png
-image_alt: "Title card: t test or ANOVA, the same test twice"
-cover_alt: "Cover: t test or ANOVA, part 11 of 12. A four-card decision flow."
+hero: assets/img/fig-stat-11-t2-is-f.png
+cover: assets/img/cover-stat-11.jpg
+image_alt: "Two roads of different width arriving at the same wooden gate, with an open toolbox in the foreground"
+cover_alt: "Two roads of different width arriving at the same wooden gate, with an open toolbox in the foreground"
 tags: t test, ANOVA, F test, ANCOVA, effect size, choosing a statistical test
 ---
 
@@ -21,11 +21,6 @@ Both worries come from the same place. The two procedures are one procedure with
 Both tests ask whether the differences between group means are larger than the differences you would expect from sampling alone. Both build a ratio with the signal on top and the noise underneath. Both reject when that ratio lands far enough into a tail.
 
 What changes is how many groups sit in the numerator. Two groups give t. Three or more give F.
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-11-choose-a-test.png" alt="Decision flow for choosing a test: two groups and independent gives a t test, the same people twice gives a paired test, three or more groups gives ANOVA, and a covariate leads to ANCOVA" width="1040" height="627" loading="lazy">
-  <figcaption>Two questions decide almost every case: how many groups, and whether the same person appears in more than one of them.</figcaption>
-</figure>
 
 The degrees of freedom follow the same split. A t test has one, usually N - 2. An F test has two, one for the numerator and one for the denominator, because F is a ratio of two variances and each variance needs its own count.
 
@@ -68,8 +63,8 @@ A one-way ANOVA on the same 64 students gives <i>F</i>(1, 62) = 6.25, <i>p</i> =
 Square 2.50 and you get 6.25. The degrees of freedom changed shape, from 62 to (1, 62), and nothing else moved.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-11-f-equals-t2.png" alt="Two results tables side by side: t(62) = 2.50 with p = .015 and d = 0.63, and F(1, 62) = 6.25 with p = .015 and eta squared = .092, with 2.50 squared equals 6.25 between them" width="1040" height="509" loading="lazy">
-  <figcaption>One data set, two outputs. F is the t with the sign removed, and the p value is the same in both tables.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-11-t2-is-f.png" alt="Two panels of p value curves: the two-tailed t distribution read at t = 2.50 and the upper tail of F(1, 62) read at F = 6.25, both crossing the 5 percent line at their critical values and both giving p = .015" width="1040" height="490" loading="lazy">
+  <figcaption>One data set, two statistics. The t test and the ANOVA read the same tail at 2.50 and 6.25, which is why the p value does not move.</figcaption>
 </figure>
 
 The reason is in the definitions. With two groups, the between-group variance is proportional to the squared difference between the two means, and the within-group variance is the noise. So F is t with the sign dropped: t². A negative t, which only means the second group was higher, becomes a positive F, and the direction comes back from the group means in the descriptive table.

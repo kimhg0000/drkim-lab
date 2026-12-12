@@ -3,6 +3,13 @@
 
     python3 tools/make-stat-figures-07-12.py
 
+SUPERSEDED for posts 07-12: the slide-style figures this script draws were
+replaced in December 2026 by plain matplotlib charts in
+`tools/make-stat-charts-07-12.py`, and the card figures it writes (court
+comparison, five moves, three myths, choose-a-test, results tables) are no
+longer used by any post. Kept for the 01-06 figures it shares helpers with;
+run the charts script instead for anything in 07-12.
+
 Everything is CSS and inline SVG, so a figure can be corrected by editing a
 string here and re-running. Writes PNGs into assets/img/ and the HTML into
 .render/ (gitignored).

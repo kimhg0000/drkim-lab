@@ -482,11 +482,9 @@ JOBS = {
         panel_title="The six slots",
         facts=["Six slots, no blanks", "Seven paste-ready templates", "The line that protects an edit"],
     ),
-    "fig-gemini-three-panes": three_panes,
-    "fig-gemini-five-slots": five_slots,
-    "fig-gemini-audio-formats": audio_formats,
-    "fig-nano-six-slots": six_slots,
-    "fig-nano-edit-rule": edit_rule,
+    # fig-gemini-three-panes is now a product screenshot; fig-gemini-five-slots,
+    # fig-gemini-audio-formats, fig-nano-six-slots and fig-nano-edit-rule were
+    # replaced by markdown tables, an illustration and generated example images.
 }
 
 

@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-08
 image: assets/img/og-stat-08.png
 hero: assets/img/fig-stat-08-coin-tail.png
-cover: assets/img/cover-stat-08.png
-image_alt: "Title card: p values and what .05 really means"
-cover_alt: "Cover: p values, part 8 of 12. Three myths and one fair coin."
+cover: assets/img/cover-stat-08.jpg
+image_alt: "A single coin caught in mid-air above a dark table, a bell-shaped curve drawn behind it"
+cover_alt: "A single coin caught in mid-air above a dark table, a bell-shaped curve drawn behind it"
 tags: p value, significance level, statistical significance, effect size, p-hacking, graduate statistics
 ---
 
@@ -33,7 +33,7 @@ Nothing in that sentence says how large the effect is, how likely the null is, o
 ## The coin that came up heads nine times
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-08-coin-tail.png" alt="Bar chart of the probability of each number of heads in ten flips of a fair coin, with nine and ten heads highlighted in the tail" width="1040" height="668" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-08-coin-tail.png" alt="Bar chart of the probability of each number of heads in ten flips of a fair coin, with nine and ten heads highlighted in the tail" width="1040" height="510" loading="lazy">
   <figcaption>Every run of ten flips is one of 1,024 equally likely sequences. Nine heads or ten accounts for 11 of them.</figcaption>
 </figure>
 
@@ -55,6 +55,11 @@ And the 1.1 percent includes the world where a fair coin really did produce nine
 
 The line is a convention. Ronald Fisher proposed 5 percent in the 1920s as a convenient limit for judging whether a deviation deserved attention, in a handbook meant for working scientists rather than for mathematicians. It was a practical threshold, not a derived one, and it spread because it was easy to compute by hand and neither very strict nor very loose.
 
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-08-threshold.png" alt="A normal curve with the two 2.5 percent tails shaded outside plus and minus 1.96, and the area for an observed p of .03 hatched inside the right tail" width="1040" height="484" loading="lazy">
+  <figcaption>The 5 percent is a position on the curve, not a property of the data. The hatched sliver is one result at p = .03, and a slightly weaker result would have fallen on the other side of the line.</figcaption>
+</figure>
+
 The convention has a cost that is easy to see and hard to avoid. A result at <i>p</i> = .049 and a result at <i>p</i> = .051 carry almost the same evidence. One is publishable and the other is a file-drawer study. The discontinuity is a property of the line, not of the data, and it has been criticised for as long as the line has existed.
 
 Fields with expensive false positives set the line lower. Medical trials often use .01, and large genetic studies go far below that. Particle physics famously asks for five sigma, which is a p value of about 3 in 10 million. None of these numbers is more correct than another. What matters is that the choice is stated and justified.
@@ -62,11 +67,6 @@ Fields with expensive false positives set the line lower. Medical trials often u
 If you settled on .05 before collecting data, say so. If you changed it after looking, say that too, and say why. A reader can work with a stated rule. A reader cannot work with a rule that moved.
 
 ## Three sentences a p value cannot say
-
-<figure>
-  <img src="{{ROOT}}assets/img/fig-stat-08-three-myths.png" alt="Three common misreadings of a p value, each paired with what the number actually supports" width="1040" height="606" loading="lazy">
-  <figcaption>Each myth asks the number a question it was never given. The correction changes what the result means, not just how it is worded.</figcaption>
-</figure>
 
 **"p = .03 means there is a 3 percent chance the null is true."** The null was assumed true to compute the p value. A quantity that begins by assuming something cannot price it. To get the probability that the null is true, you need a prior over hypotheses, and a single test does not carry one.
 

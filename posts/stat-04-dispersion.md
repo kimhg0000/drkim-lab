@@ -6,9 +6,9 @@ category: statistics
 date: 2026-12-04
 image: assets/img/og-stat-04.png
 hero: assets/img/fig-stat-04-same-mean.png
-cover: assets/img/cover-stat-04.png
+cover: assets/img/cover-stat-04.jpg
 image_alt: "Title card: range, variance and standard deviation"
-cover_alt: "Cover: two classes with the same mean and different spread"
+cover_alt: "Cover illustration: two mountain peaks of equal height, one narrow and one broad"
 tags: standard deviation, variance, range, dispersion, statistics basics
 ---
 
@@ -74,8 +74,8 @@ like a 20-point deviation. Squaring penalises distance: a value 20 points from t
 off the average is a bigger problem than one 5 points off.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-04-deviation-steps.png" alt="Steps from raw scores to mean, deviations, squared deviations, variance, and standard deviation" width="1040" height="434" loading="lazy">
-  <figcaption>Four scores, one route: deviations, squares, mean of the squares, square root. The last step is what makes the number readable.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-04-deviation.png" alt="The scores 2, 4, 6 and 8 drawn as deviations from the mean of 5: minus 3, minus 1, plus 1 and plus 3" width="1040" height="380" loading="lazy">
+  <figcaption>Deviations from the mean, drawn to scale. They are the right sizes and they add up to nothing: the mean is the balance point.</figcaption>
 </figure>
 
 Square the four deviations: 9, 1, 1, 9. The sum is 20. Divide by 4 and you get 5. That is the
@@ -125,8 +125,8 @@ within one SD of the mean, about 95% within two, and about 99.7% within three. S
 statement of where most of the group is, and also a quiet claim that the group is not badly skewed.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-04-same-mean.png" alt="Two dot plots with identical means of 70, one tightly clustered and one widely spread, with SD bars" width="1040" height="618" loading="lazy">
-  <figcaption>Identical centres, different lives. The bar under each strip is one standard deviation either side of the mean.</figcaption>
+  <img src="{{ROOT}}assets/img/fig-stat-04-same-mean.png" alt="Dot plots with identical means of 70, class A tightly clustered between 65 and 75 and class B running from 30 to 100, with a standard deviation bar under each" width="1040" height="390" loading="lazy">
+  <figcaption>Identical centres, different lives. The bar under each strip is one standard deviation either side of the mean: 2.9 points for class A, 22.4 for class B.</figcaption>
 </figure>
 
 <table>
