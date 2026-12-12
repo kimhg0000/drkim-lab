@@ -118,20 +118,34 @@ The organic label is applied to the whole store, not a single menu item: beans, 
     <svg viewBox="0 0 720 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
       <rect class="np-bg" width="720" height="200"></rect>
       <g class="np-block">
-        <rect x="10" y="8" width="128" height="80" rx="3"></rect>
-        <rect x="166" y="8" width="248" height="80" rx="3"></rect>
-        <rect x="446" y="8" width="148" height="80" rx="3"></rect>
-        <rect x="626" y="8" width="84" height="80" rx="3"></rect>
-        <rect x="10" y="116" width="128" height="76" rx="3"></rect>
-        <rect x="166" y="116" width="248" height="76" rx="3"></rect>
-        <rect x="446" y="116" width="148" height="76" rx="3"></rect>
-        <rect x="626" y="116" width="84" height="76" rx="3"></rect>
+        <rect x="0" y="0" width="100" height="54" rx="4"></rect>
+        <rect x="0" y="78" width="100" height="80" rx="4"></rect>
+        <rect x="0" y="180" width="100" height="20" rx="3"></rect>
+        <rect x="122" y="0" width="336" height="54" rx="4"></rect>
+        <rect x="122" y="78" width="152" height="80" rx="4"></rect>
+        <rect x="290" y="78" width="168" height="80" rx="4"></rect>
+        <rect x="122" y="180" width="336" height="20" rx="3"></rect>
+        <rect x="480" y="0" width="132" height="54" rx="4"></rect>
+        <rect x="634" y="0" width="86" height="54" rx="4"></rect>
+        <rect x="634" y="78" width="86" height="80" rx="4"></rect>
+        <rect x="480" y="180" width="240" height="20" rx="3"></rect>
       </g>
-      <rect class="np-park" x="462" y="126" width="116" height="56" rx="6"></rect>
-      <g class="np-road" stroke-width="12"><path d="M0 101 H720"></path></g>
-      <g class="np-road" stroke-width="10"><path d="M152 0 V200"></path><path d="M434 0 V200"></path><path d="M612 0 V200"></path></g>
-      <g class="np-street" stroke-width="4"><path d="M0 52 H720"></path><path d="M0 156 H720"></path><path d="M300 0 V200"></path><path d="M530 0 V200"></path></g>
-      <path class="np-main" stroke-width="15" d="M0 74 C 190 92, 360 128, 720 132"></path>
+      <rect class="np-park" x="480" y="78" width="132" height="80" rx="6"></rect>
+      <g class="np-bldg">
+        <rect x="140" y="12" width="34" height="18" rx="2"></rect>
+        <rect x="184" y="12" width="52" height="18" rx="2"></rect>
+        <rect x="380" y="12" width="30" height="18" rx="2"></rect>
+        <rect x="140" y="94" width="38" height="24" rx="2"></rect>
+        <rect x="190" y="94" width="54" height="24" rx="2"></rect>
+        <rect x="140" y="130" width="90" height="14" rx="2"></rect>
+        <rect x="312" y="94" width="42" height="22" rx="2"></rect>
+        <rect x="366" y="94" width="66" height="22" rx="2"></rect>
+        <rect x="650" y="94" width="52" height="22" rx="2"></rect>
+        <rect x="650" y="128" width="40" height="14" rx="2"></rect>
+      </g>
+      <g class="np-road" stroke-width="9"><path d="M112 0 V200"></path><path d="M470 0 V200"></path></g>
+      <g class="np-street" stroke-width="6"><path d="M0 66 H720"></path><path d="M0 170 H720"></path><path d="M624 0 V200"></path></g>
+      <path class="np-main" stroke-width="14" d="M0 130 C 190 112, 300 96, 720 74"></path>
     </svg>
     <span class="naver-place__badge"><span class="n">N</span>Naver Place</span>
     <span class="naver-place__pin">

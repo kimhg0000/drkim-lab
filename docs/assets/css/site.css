@@ -667,13 +667,15 @@ html[data-theme="dark"] .code-block.prompt code{color:#EDE7D7;}
 /* Naver serves its place pages with X-Frame-Options: DENY, so the block is a card
    with a drawn map preview that links out to the real Place and Map pages. */
 .naver-place{
-  --np-map:#ECEFE8;--np-block:#E1E6DD;--np-road:#FAFBF7;--np-main:#F6E3C2;
+  --np-map:#ECEFE8;--np-block:#E2E7DE;--np-bldg:#D7DDD1;--np-park:#D8E6D2;
+  --np-road:#FAFBF7;--np-main:#F5E2C0;
   --np-green:#03C75A;--np-chip:#FFFFFF;--np-chip-ink:#1F2A22;
   margin:2.5em 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;
   background:var(--surface);box-shadow:var(--shadow-card);font-family:var(--sans);
 }
 html[data-theme="dark"] .naver-place{
-  --np-map:#191D1A;--np-block:#222825;--np-road:#2C332E;--np-main:#3B3628;
+  --np-map:#1B211C;--np-block:#252D27;--np-bldg:#2F3831;--np-park:#213225;
+  --np-road:#39423B;--np-main:#41473A;
   --np-green:#28D07A;--np-chip:#20261F;--np-chip-ink:#E8E4D8;
 }
 .naver-place__map{position:relative;display:block;height:152px;overflow:hidden;
@@ -683,7 +685,8 @@ html[data-theme="dark"] .naver-place{
 .naver-place__map svg{display:block;width:100%;height:100%;}
 .np-bg{fill:var(--np-map);}
 .np-block{fill:var(--np-block);}
-.np-park{fill:var(--np-block);opacity:.75;}
+.np-park{fill:var(--np-park);}
+.np-bldg{fill:var(--np-bldg);}
 .np-road{stroke:var(--np-road);fill:none;stroke-linecap:square;}
 .np-street{stroke:var(--np-road);fill:none;stroke-linecap:square;opacity:.85;}
 .np-main{stroke:var(--np-main);fill:none;stroke-linecap:square;}
