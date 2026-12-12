@@ -26,15 +26,15 @@ except ImportError:  # pragma: no cover
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "docs"
-ASSET_V = "20261211a"          # cache-buster for site.css / site.js
+ASSET_V = "20261212a"          # cache-buster for site.css / site.js
 
 # --------------------------------------------------------------------------
 # Site settings — edit these, then run the build again.
 # --------------------------------------------------------------------------
 SITE = {
     "name": "Dr. Kim's Lab",
-    "short": "Notes on social-science statistics, AI workflows, and psychology.",
-    "tagline": "Field notes on statistics, AI workflows, and psychology.",
+    "short": "Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.",
+    "tagline": "Field notes on statistics, AI workflows, psychology, and eating and walking in Korea.",
     "author": "Dr. Kim",
     "author_full": "Dr. Kim",
     "author_role": "Researcher in educational counseling, Daegu, Korea",
@@ -52,6 +52,9 @@ SITE = {
     "adsense_client": "",         # ca-pub-0000000000000000
     "twitter": "",                # @handle for twitter:site
 }
+
+NUM_WORD = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six",
+            7: "seven", 8: "eight", 9: "nine", 10: "ten"}
 
 CATEGORIES = [
     {
@@ -75,11 +78,26 @@ CATEGORIES = [
         "order": "03",
         "lede": "Counseling theory and supervision, and research on career psychology, written for practitioners rather than reviewers.",
     },
+    {
+        "slug": "korea-travel",
+        "name": "Korea Travel",
+        "blurb": "Neighbourhood guides for visitors: which exit, which hour, which queue to join.",
+        "order": "04",
+        "lede": "Seoul and Daegu on foot, the way I would walk a friend through them: the exit, the hour, the queue, and the price before you commit.",
+    },
+    {
+        "slug": "korean-food",
+        "name": "Korean Food",
+        "blurb": "Meals I paid for myself, with the menu, the prices, and what to order first.",
+        "order": "05",
+        "lede": "Restaurants, bars, and the occasional chain, recorded as a customer: what it cost, what came out of the kitchen, and whether I would go back.",
+    },
 ]
 CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
+THREADS_WORD = NUM_WORD.get(len(CATEGORIES), str(len(CATEGORIES)))
+THREADS_WORD_CAP = THREADS_WORD.capitalize()
 
 FEED_LIMIT = 20
-
 
 # --------------------------------------------------------------------------
 # Helpers
@@ -420,6 +438,8 @@ def site_header(root, active=""):
         naver("category/ai-workflows/", "AI Workflows"),
         naver("category/statistics/", "Statistics"),
         naver("category/psychology/", "Psychology"),
+        naver("category/korea-travel/", "Korea Travel"),
+        naver("category/korean-food/", "Korean Food"),
         naver("about/", "About"),
     ]
     return f"""<header class="site-head" id="site-head">
@@ -718,7 +738,7 @@ def build_home(posts):
   <div class="shell">
     <div class="section-title">
       <div class="title-group">
-        <p class="eyebrow">Three running threads</p>
+        <p class="eyebrow">{THREADS_WORD_CAP} running threads</p>
         <h2>What this lab works on</h2>
       </div>
       <a class="title-link" href="{root}about/">About the lab {ICON['arrow']}</a>
@@ -1009,7 +1029,7 @@ def build_about(posts):
         <p class="about-first">I am {esc(SITE['author_full'])}, a researcher in educational counseling. I finished my PhD in
         August 2025 and now work at a university teaching-and-learning center in Daegu, Korea, where I
         study how students make career decisions and what teaching support actually helps them.</p>
-        <p>This site is the English counterpart of a Korean blog I have kept for years. It collects three
+        <p>This site is the English counterpart of a Korean blog I have kept for years. It collects five
         kinds of notes:</p>
         <ul>
           <li><strong>Statistics</strong>: the tests, tables, and sentences that social-science graduate
@@ -1018,6 +1038,10 @@ def build_about(posts):
           documentation and demo material, with prompts you can paste.</li>
           <li><strong>Psychology</strong>: counseling theory and supervision, and research on career
           psychology, written for practitioners.</li>
+          <li><strong>Korea Travel</strong>: neighbourhood guides for visitors, with the exit, the hour,
+          and the queue worked out in advance.</li>
+          <li><strong>Korean Food</strong>: meals I paid for myself, with the menu, the prices, and what
+          to order first.</li>
         </ul>
         <p>Two rules apply to everything here. Every tool claim is checked against primary sources, and
         anything I have not tested is labelled as documentation rather than experience. I do not run
@@ -1039,7 +1063,7 @@ def build_about(posts):
     </section>
 
     <section class="about-sections">
-      <div class="section-title"><div class="title-group"><p class="eyebrow">The archive</p><h2>{total:02d} notes across three threads</h2></div></div>
+      <div class="section-title"><div class="title-group"><p class="eyebrow">The archive</p><h2>{total:02d} notes across {THREADS_WORD} threads</h2></div></div>
       <div class="thread-grid">{section_cards(root, posts)}</div>
     </section>
 
@@ -1065,7 +1089,7 @@ def build_about(posts):
     }
     return page(
         f"About · {SITE['name']}",
-        f"About {SITE['author']}: a researcher in educational counseling writing about statistics, AI workflows, and psychology.",
+        f"About {SITE['author']}: a researcher in educational counseling writing about statistics, AI workflows, psychology, Korean food, and travel.",
         SITE["url"] + "/about/",
         root,
         body,
@@ -1211,7 +1235,7 @@ def copy_assets():
 def markdown_docs():
     return f"""# {SITE['name']}
 
-English notes on social-science statistics, AI workflows, and psychology.
+English notes on social-science statistics, AI workflows, psychology, Korean food, and travel.
 Live site: {SITE['url']}/
 
 ## Build
@@ -1231,7 +1255,7 @@ Output lands in `docs/`, which GitHub Pages serves from the `main` branch
 title: "A title that says what the piece delivers"
 slug: your-slug
 deck: "One or two sentences for cards, search results, and the RSS feed."
-category: ai-workflows     # ai-workflows | statistics | psychology
+category: ai-workflows     # ai-workflows | statistics | psychology | korea-travel | korean-food
 date: 2026-12-20
 image: assets/img/og-your-piece.png      # 1200×630 social card
 cover: assets/img/cover-your-piece.png   # 1200×750 article/card cover

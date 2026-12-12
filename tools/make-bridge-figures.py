@@ -270,7 +270,7 @@ FIG3 = f"""
     <span class="kick" style="letter-spacing:.14em;">Female interviewer</span>
   </div>
   <div style="position:relative;margin-top:24px;">
-    <h1>Almost everyone took the number.<br>The <span class="mark">calls</span> were different.</h1>
+    <h1>Most men took the number.<br>The <span class="mark">calls</span> were different.</h1>
     <div class="deck">Two measures, same afternoon. The first is what the men wrote. The second is what they did, hours later.</div>
   </div>
   <div style="position:relative;display:flex;flex-direction:column;gap:12px;margin-top:20px;">

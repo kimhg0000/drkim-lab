@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var s=localStorage.getItem('dkl-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js');}catch(e){document.documentElement.classList.add('js');}})();</script>
+<title>The Normal Distribution and Z-Scores: Where One Score Sits · Dr. Kim&#x27;s Lab</title>
+<meta name="description" content="An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.">
+<meta name="author" content="Dr. Kim">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0D10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="../../assets/fonts/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Dr. Kim&#x27;s Lab · RSS" href="../../rss.xml">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Kim&#x27;s Lab">
+<meta property="og:title" content="The Normal Distribution and Z-Scores: Where One Score Sits · Dr. Kim&#x27;s Lab">
+<meta property="og:description" content="An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.">
+<meta property="og:url" content="https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/">
+<meta property="og:image" content="https://kimhg0000.github.io/drkim-lab/assets/img/og-stat-05.png">
+<meta property="og:image:alt" content="The Normal Distribution and Z-Scores: Where One Score Sits · Dr. Kim&#x27;s Lab">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Normal Distribution and Z-Scores: Where One Score Sits · Dr. Kim&#x27;s Lab">
+<meta name="twitter:description" content="An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.">
+<meta name="twitter:image" content="https://kimhg0000.github.io/drkim-lab/assets/img/og-stat-05.png">
+<meta property="article:published_time" content="2026-12-05T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-05T09:00:00+09:00">
+<meta property="article:tag" content="normal distribution, z-score, standardization, percentile, statistics basics">
+<!-- Google Search Console: paste your HTML-tag token into SITE['gsc_verification']
+     in build.py and rebuild, or uncomment the tag below. -->
+<!-- <meta name="google-site-verification" content="PASTE_GSC_TOKEN_HERE"> -->
+<!-- Google AdSense: paste your publisher id into SITE['adsense_client'] in build.py.
+     The script tag and ads.txt line then switch on for every page. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261212a">
+<script src="../../assets/js/site.js?v=20261212a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "The Normal Distribution and Z-Scores: Where One Score Sits", "description": "An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.", "image": ["https://kimhg0000.github.io/drkim-lab/assets/img/og-stat-05.png"], "datePublished": "2026-12-05", "dateModified": "2026-12-05", "wordCount": 1550, "inLanguage": "en", "articleSection": "Statistics", "keywords": "normal distribution, z-score, standardization, percentile, statistics basics", "author": {"@type": "Person", "name": "Dr. Kim", "url": "https://kimhg0000.github.io/drkim-lab/about/", "jobTitle": "Researcher, educational counseling"}, "publisher": {"@type": "Organization", "name": "Dr. Kim's Lab", "logo": {"@type": "ImageObject", "url": "https://kimhg0000.github.io/drkim-lab/assets/img/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/"}, "isAccessibleForFree": true}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Notes", "item": "https://kimhg0000.github.io/drkim-lab/"}, {"@type": "ListItem", "position": 2, "name": "Statistics", "item": "https://kimhg0000.github.io/drkim-lab/category/statistics/"}, {"@type": "ListItem", "position": 3, "name": "The Normal Distribution and Z-Scores: Where One Score Sits", "item": "https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/"}]}]}</script>
+
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" id="site-head">
+  <div class="head-inner shell">
+    <a class="brand" href="../../index.html" aria-label="Dr. Kim&#x27;s Lab — home">
+      <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+      <span class="brand-text">
+        <span class="brand-name">Dr. Kim&#x27;s Lab</span>
+        <span class="brand-sub">Field notes · est. 2026</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="nav-link" href="../../index.html">All notes</a><a class="nav-link" href="../../category/ai-workflows/">AI Workflows</a><a class="nav-link" href="../../category/statistics/" aria-current="page">Statistics</a><a class="nav-link" href="../../category/psychology/">Psychology</a><a class="nav-link" href="../../category/korea-travel/">Korea Travel</a><a class="nav-link" href="../../category/korean-food/">Korean Food</a><a class="nav-link" href="../../about/">About</a></nav>
+    <div class="head-tools">
+      <button class="tool tool-search" type="button" data-search-open aria-label="Search notes" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg><span class="tool-text">Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="ico-sun"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" stroke-linecap="round"/></svg></span><span class="ico-moon"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16.4 12.3A6.8 6.8 0 0 1 7.7 3.6a6.8 6.8 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg></span>
+      </button>
+      <a class="tool tool-rss" href="../../rss.xml" aria-label="RSS feed" title="RSS feed"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16h.01" stroke-linecap="round" stroke-width="2.4"/><path d="M4 11.4a4.6 4.6 0 0 1 4.6 4.6M4 6.6a9.4 9.4 0 0 1 9.4 9.4" stroke-linecap="round"/></svg></a>
+    </div>
+  </div>
+  <div class="head-rule"><span class="head-progress" id="progress"></span></div>
+</header>
+<main id="main">
+<article class="article" data-slug="stat-05-normal-and-z-scores">
+  <div class="shell">
+    <header class="article-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Notes</a><span class="crumb-sep" aria-hidden="true">/</span><span>Statistics</span></nav>
+      <div class="article-kicker">
+        <a class="chip" data-cat="statistics" href="../../category/statistics/"><span class="chip-dot" aria-hidden="true"></span>Statistics</a>
+        <span class="article-date"><time datetime="2026-12-05">5 December 2026</time></span>
+        
+      </div>
+      <h1>The Normal Distribution and Z-Scores: Where One Score Sits</h1>
+      <p class="article-deck">An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">DK</span>
+        <span class="byline-text"><b>Dr. Kim</b><span>7 min read · Statistics</span></span>
+        <div class="byline-tools">
+          <button class="icon-btn" type="button" data-copy-link aria-label="Copy link to this note"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8.4 11.6a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-1.3 1.3" stroke-linecap="round"/><path d="M11.6 8.4a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l1.3-1.3" stroke-linecap="round"/></svg><span class="tip">Copy link</span></button>
+        </div>
+      </div>
+    </header>
+    <details class="toc-mobile">
+      <summary>
+        <span class="toc-mobile-label">On this page</span>
+        <span class="toc-mobile-count">8 sections</span>
+      </summary>
+      <ol class="toc-list"><li><a href="#the-shape-that-makes-comparison-possible"><span class="toc-n">01</span><span class="toc-t">The shape that makes comparison possible</span></a></li><li><a href="#68-95-997"><span class="toc-n">02</span><span class="toc-t">68, 95, 99.7</span></a></li><li><a href="#z-x-m-sd"><span class="toc-n">03</span><span class="toc-t">Z = (X − M) / SD</span></a></li><li><a href="#reading-the-sign-and-the-size"><span class="toc-n">04</span><span class="toc-t">Reading the sign and the size</span></a></li><li><a href="#three-places-z-scores-appear-in-a-paper"><span class="toc-n">05</span><span class="toc-t">Three places z-scores appear in a paper</span></a></li><li><a href="#three-misreadings"><span class="toc-n">06</span><span class="toc-t">Three misreadings</span></a></li><li><a href="#what-this-buys-you"><span class="toc-n">07</span><span class="toc-t">What this buys you</span></a></li><li><a href="#sources"><span class="toc-n">08</span><span class="toc-t">Sources</span></a></li></ol>
+    </details>
+    <div class="article-body">
+      <nav class="toc-rail" id="toc" aria-label="On this page">
+      <p class="toc-label">On this page</p>
+      <ol class="toc-list"><li><a href="#the-shape-that-makes-comparison-possible"><span class="toc-n">01</span><span class="toc-t">The shape that makes comparison possible</span></a></li><li><a href="#68-95-997"><span class="toc-n">02</span><span class="toc-t">68, 95, 99.7</span></a></li><li><a href="#z-x-m-sd"><span class="toc-n">03</span><span class="toc-t">Z = (X − M) / SD</span></a></li><li><a href="#reading-the-sign-and-the-size"><span class="toc-n">04</span><span class="toc-t">Reading the sign and the size</span></a></li><li><a href="#three-places-z-scores-appear-in-a-paper"><span class="toc-n">05</span><span class="toc-t">Three places z-scores appear in a paper</span></a></li><li><a href="#three-misreadings"><span class="toc-n">06</span><span class="toc-t">Three misreadings</span></a></li><li><a href="#what-this-buys-you"><span class="toc-n">07</span><span class="toc-t">What this buys you</span></a></li><li><a href="#sources"><span class="toc-n">08</span><span class="toc-t">Sources</span></a></li></ol>
+      <div class="toc-foot">
+        <span class="toc-pct" id="toc-pct">0%</span>
+        <span class="toc-track"><span class="toc-bar" id="toc-bar"></span></span>
+      </div>
+      <a class="toc-top" href="#top"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4.5M5 9.5 10 4.5l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to top</a>
+    </nav>
+      <div class="prose" id="prose">
+        <p>A student scores 80 in history and 70 in chemistry and wants to know which result is better. The raw
+numbers say history. The context says something else.</p>
+<p>History was marked out of 100 with a class mean of 70 and a standard deviation of 10. Chemistry had a
+mean of 60 and a standard deviation of 5. Both scores sit ten points above their class average, and
+those ten points are not the same size.</p>
+<p>In history, ten points is one standard deviation above the mean. In chemistry, it is two. The chemistry
+score is the stronger result by a wide margin, and the raw marks could not have told you that.</p>
+<h2 id="the-shape-that-makes-comparison-possible">The shape that makes comparison possible</h2>
+<p>The normal distribution is the symmetric bell: values pile up around the mean and thin out toward both
+ends, with long tails that never quite touch the axis. Heights, weights, measurement errors, and most
+exam scores in a large population come close to this shape.</p>
+<p>Two numbers define the whole curve. The mean sets where it sits, and the standard deviation sets how
+wide it is. Change the mean and the bell slides along the axis; change the standard deviation and it
+flattens or narrows. Nothing else is needed, which is why the distribution is written as N(mean, SD).</p>
+<p>The version with a mean of 0 and a standard deviation of 1 is the standard normal distribution. Every
+z-score is a value on that curve, and every normal curve can be turned into it by subtracting the mean
+and dividing by the standard deviation.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-05-normal-bands.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-05-normal-bands.png" alt="A normal curve with shaded bands at one, two and three standard deviations from the mean, labelled 68, 95 and 99.7 percent" width="1040" height="641" loading="lazy"></a>
+  <figcaption>One curve, three bands. The percentages hold for any normal distribution, whatever its mean and standard deviation.</figcaption>
+</figure>
+
+<h2 id="68-95-997">68, 95, 99.7</h2>
+<p>The empirical rule is the useful part of the bell, and it is worth knowing by eye rather than as a
+memorised sentence.</p>
+<p>About 68% of values fall within one standard deviation of the mean, about 95% within two, and about
+99.7% within three. In a distribution with a mean of 100 and a standard deviation of 15, which is how
+most IQ tests are built, that means roughly 68% of people score between 85 and 115, and about 95%
+between 70 and 130.</p>
+<p>The rule comes with a condition, and it is the condition people skip. It holds when the distribution
+is close to normal. A five-point satisfaction scale where nearly everyone answers 4 or 5 is not
+normal, and income is famously not normal. On those variables the 68 and the 95 are simply wrong, and
+quoting them is a mistake a reviewer will catch.</p>
+<p>This is why papers check normality before using tests that assume it. Skewness and kurtosis are
+reported, and with smaller samples a formal test such as Shapiro-Wilk is added.</p>
+<h2 id="z-x-m-sd">Z = (X − M) / SD</h2>
+<p>A z-score converts a raw value into the number of standard deviations it sits from its own mean.</p>
+<p>Subtract the mean, divide by the standard deviation. For the history score: (80 − 70) / 10 = +1.00. For
+chemistry: (70 − 60) / 5 = +2.00.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-05-z-compare.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-05-z-compare.png" alt="Two normal curves, one for history and one for chemistry, with the 80 and 70 scores marked and their z-scores of 1.00 and 2.00" width="1040" height="562" loading="lazy"></a>
+  <figcaption>Both students are ten points above the class mean. Only one of them is far above the class.</figcaption>
+</figure>
+
+<p>The conversion removes the unit. Points, centimetres, and Likert responses all become &ldquo;standard
+deviations from the mean&rdquo;, which means values that could not be compared can now be placed on one
+scale. A personality score and a satisfaction score, measured on instruments with nothing in common,
+become comparable once standardised.</p>
+<div class="callout callout--tip">
+<p class="callout-title">The unit disappears, the shape does not</p>
+<p>Standardising is a linear transformation: it shifts and rescales, and linear transformations preserve
+the shape of a distribution. Skewness, ceiling effects, and clumps of identical answers survive the
+conversion untouched. A z-score makes a variable comparable, not normal.</p>
+</div>
+<h2 id="reading-the-sign-and-the-size">Reading the sign and the size</h2>
+<p>The sign gives direction. Zero is the mean, positive is above it, negative is below it. The magnitude
+gives distance: +1.00 is one standard deviation above, +2.00 is two.</p>
+<p>If the distribution is roughly normal, z can be turned into a percentile.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>z</th><th>Percentile</th><th>Plain reading</th></tr></thead>
+<tbody>
+<tr><td>0.00</td><td>50.0%</td><td>Exactly average</td></tr>
+<tr><td>+1.00</td><td>84.1%</td><td>Top 16%</td></tr>
+<tr><td>+1.96</td><td>97.5%</td><td>Top 2.5%</td></tr>
+<tr><td>+2.00</td><td>97.7%</td><td>Top 2.3%</td></tr>
+<tr><td>+3.00</td><td>99.87%</td><td>Top 0.1%</td></tr>
+<tr><td>−1.00</td><td>15.9%</td><td>Bottom 16%</td></tr>
+</tbody>
+</table></div>
+
+<p>The odd value in that table is 1.96. It is the cut that leaves 2.5% in each tail, which is why it shows
+up whenever a 95% interval or a two-tailed test at .05 is computed. It is not a magic number; it is the
+place where the tail area happens to equal 2.5%.</p>
+<p>A negative z is not a bad score. It means below the mean of that group, and nothing more. On a scale
+where higher is worse, such as anxiety or response time, a low z is the good result.</p>
+<p>Negative numbers and decimals bother people enough that alternative scales exist. The T-score is
+T = 50 + 10z, giving a mean of 50 and a standard deviation of 10, which is why psychological test
+manuals report T-scores rather than z-scores. Most national standardised tests do the same thing with
+different constants: convert to z, then rescale to a friendlier mean and spread.</p>
+<h2 id="three-places-z-scores-appear-in-a-paper">Three places z-scores appear in a paper</h2>
+<p><strong>Outlier screening.</strong> A case with |z| above 3 on a variable is flagged as a candidate outlier. Under
+normality that is about 0.3% of cases, so a value further out than that is worth a look.</p>
+<p>Flagging is not deleting. The first question is whether the value is a data entry error or a genuine
+rare case, and either way the decision belongs in the methods section. In large samples, values beyond
+three standard deviations exist routinely, and a rule applied mechanically will remove real people.</p>
+<p><strong>Combining scales.</strong> When items measured on 5-point and 7-point scales are combined, standardising
+first stops the wider scale from dominating the total. Centring each item at a mean of zero means no
+single item&rsquo;s raw range decides the sum.</p>
+<p><strong>Standardised regression coefficients.</strong> Run a regression on standardised variables and the
+coefficients become β. Because the units are gone, β values can be compared with each other: a
+predictor with β = .41 moves the outcome more, in standard deviation terms, than one with β = .18.</p>
+<p>The unstandardised coefficient B answers a different question: how many points the outcome changes
+when the predictor rises by one of its own units. B is for prediction within the study&rsquo;s measures; β is
+for comparing influence across them. Reporting one and interpreting it as the other is a common slip.</p>
+<p>In SPSS, the z-scores are one checkbox away: Descriptives, with &ldquo;Save standardized values as
+variables&rdquo; ticked. The β column appears in the regression output without any extra step.</p>
+<h2 id="three-misreadings">Three misreadings</h2>
+<p><strong>&ldquo;A high z means a high performer.&rdquo;</strong> A z-score is a position inside one group. Two groups with
+different means and spreads produce z-scores that are not comparable with each other, so a z of +2 in
+one school and a z of +2 in another do not describe equivalent people.</p>
+<p><strong>&ldquo;z-scores only exist for normal data.&rdquo;</strong> The calculation works on any distribution. What requires
+normality is the interpretation: percentile conversion and the 68 and 95 rule.</p>
+<p><strong>&ldquo;Standardising fixes a badly shaped variable.&rdquo;</strong> It removes the unit and leaves the shape. Skew and
+ceiling effects are still there, and a transformed variable still needs to be described honestly
+before it is used in a model.</p>
+<h2 id="what-this-buys-you">What this buys you</h2>
+<p>The normal distribution gives you a shape with two parameters, and the z-score turns any value into a
+statement about its distance from the centre in units of spread. Together they let you compare scores
+from different instruments, screen outliers with a rule rather than a hunch, and read a standardised
+coefficient as a comparison instead of a mystery.</p>
+<p>The next note in this series is about two variables at once. When two things move together,
+the number that describes it is the correlation, and the mistake that follows it almost everywhere is
+treating it as a cause:
+<a href="../../posts/stat-06-correlation-and-spurious/">correlation and spurious correlation</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (2nd ed.). Lawrence Erlbaum Associates.</li>
+<li>Tabachnick, B. G., &amp; Fidell, L. S. (2019). <em>Using multivariate statistics</em> (7th ed.). Pearson.</li>
+</ul>
+      </div>
+    </div>
+    <div class="post-end">
+      <div class="post-tags"><span class="tag">normal distribution</span><span class="tag">z-score</span><span class="tag">standardization</span><span class="tag">percentile</span><span class="tag">statistics basics</span></div>
+      <aside class="author-card">
+        <span class="avatar avatar--lg" aria-hidden="true">DK</span>
+        <div class="author-text">
+          <p class="author-role">Written by</p>
+          <h2>Dr. Kim</h2>
+          <p>I finished my PhD in educational counseling in August 2025 and work at a university teaching-and-learning center in Daegu, Korea. I write down the method after I have actually used it: the prompts, the numbers, and the parts that did not work.</p>
+          <div class="author-links">
+            <a href="../../about/">About the lab <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">GitHub</a>
+            <a href="../../rss.xml">RSS</a>
+          </div>
+        </div>
+      </aside>
+      <section class="read-next">
+      <div class="read-next-head"><h2>Read next</h2><a href="../../index.html">All notes <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="read-next-grid"><article class="card card--featured" data-cat="statistics" data-text="simple regression: one hour, 2.40 points correlation says the two variables move together. a slope says how far, in the units the reader already understands, and that is the sentence a paper can use. regression ols slope r squared standardized coefficient apa tables">
+  <a class="card-link" href="../../posts/stat-12-simple-linear-regression/" aria-label="Simple Regression: One Hour, 2.40 Points">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-12.png" alt="Cover: simple regression, part 12 of 12. The scatter and the four numbers." loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">01</span>
+      </div>
+      <h3 class="card-title">Simple Regression: One Hour, 2.40 Points</h3>
+      <p class="card-deck">Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.</p>
+      <div class="card-foot">
+        <span class="card-meta">12 December 2026<span class="midot">·</span>9 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">regression</span><span class="tag tag--sm">OLS</span><span class="tag tag--sm">slope</span></span>
+      </div>
+    </div>
+  </a>
+</article><article class="card card--featured" data-cat="statistics" data-text="t test or anova: the same test in two costumes two groups through anova is a t test squared. the p value does not move, the power does not move, and the only thing that changed is the name. t test anova f test ancova effect size choosing a statistical test">
+  <a class="card-link" href="../../posts/stat-11-t-test-vs-anova/" aria-label="t Test or ANOVA: The Same Test in Two Costumes">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-11.png" alt="Cover: t test or ANOVA, part 11 of 12. A four-card decision flow." loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">02</span>
+      </div>
+      <h3 class="card-title">t Test or ANOVA: The Same Test in Two Costumes</h3>
+      <p class="card-deck">Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.</p>
+      <div class="card-foot">
+        <span class="card-meta">11 December 2026<span class="midot">·</span>6 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">t test</span><span class="tag tag--sm">ANOVA</span><span class="tag tag--sm">F test</span></span>
+      </div>
+    </div>
+  </a>
+</article></div>
+    </section>
+      <div class="pager"><a class="pager-cell" rel="prev" href="../../posts/stat-04-dispersion/"><span class="pager-lbl">← Previous</span><span class="pager-ttl">Range, Variance, and Standard Deviation: Two Classes With the Same Mean</span></a><a class="pager-cell pager-cell--next" rel="next" href="../../posts/stat-06-correlation-and-spurious/"><span class="pager-lbl">Next →</span><span class="pager-ttl">Correlation and Spurious Correlation: Moving Together Is Not Cause</span></a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand brand--foot" href="../../index.html" aria-label="Dr. Kim&#x27;s Lab — home">
+          <span class="brand-mark" aria-hidden="true"><span>K</span></span>
+          <span class="brand-text">
+            <span class="brand-name">Dr. Kim&#x27;s Lab</span>
+            <span class="brand-sub">Field notes · est. 2026</span>
+          </span>
+        </a>
+        <p>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.<br>Written by Dr. Kim, a researcher in educational counseling in Daegu, Korea.</p>
+        <div class="foot-feed">
+          <a class="btn btn--line btn--sm" href="../../rss.xml"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16h.01" stroke-linecap="round" stroke-width="2.4"/><path d="M4 11.4a4.6 4.6 0 0 1 4.6 4.6M4 6.6a9.4 9.4 0 0 1 9.4 9.4" stroke-linecap="round"/></svg> RSS feed</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Sections</h4>
+        <a href="../../category/ai-workflows/">AI Workflows</a><a href="../../category/statistics/">Statistics</a><a href="../../category/psychology/">Psychology</a><a href="../../category/korea-travel/">Korea Travel</a><a href="../../category/korean-food/">Korean Food</a>
+      </div>
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="../../about/">About this site</a>
+        <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">Source on GitHub</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+      </div>
+      <div class="foot-col">
+        <h4>Colophon</h4>
+        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no trackers, no sponsored posts.</p>
+        <p class="foot-note">Corrections are welcome and made in place.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Dr. Kim. All notes are my own.</span>
+      <span class="foot-meta">Daegu, Korea · <a href="../../rss.xml">RSS</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+<div class="search" id="search" hidden>
+  <div class="search-scrim" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title">Search the notes</h2>
+    <div class="search-field">
+      <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" aria-label="Search the notes" placeholder="Search notes — prompts, statistics, psychology" autocomplete="off" spellcheck="false">
+      <button class="search-esc" type="button" data-search-close aria-label="Close search">Esc</button>
+    </div>
+    <div class="search-body" id="search-results" role="listbox" aria-label="Results"></div>
+    <div class="search-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> to move</span>
+      <span><kbd>↵</kbd> to open</span>
+      <span><kbd>esc</kbd> to close</span>
+      <span class="search-count" id="search-count"></span>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="search-index">[{"t":"Why a Frightening Bridge Made a Stranger More Attractive","d":"The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.","u":"../../posts/suspension-bridge-attraction/","c":"Psychology","s":"psychology","k":"attraction misattribution of arousal social psychology field experiment research methods","m":"12 December 2026","r":9},{"t":"Simple Regression: One Hour, 2.40 Points","d":"Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.","u":"../../posts/stat-12-simple-linear-regression/","c":"Statistics","s":"statistics","k":"regression OLS slope R squared standardized coefficient APA tables","m":"12 December 2026","r":9},{"t":"Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue","d":"Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.","u":"../../posts/seongsu-dong-guide/","c":"Korea Travel","s":"korea-travel","k":"Seongsu-dong Seoul Seoul Forest Korea travel Korean cafe etiquette T-money","m":"12 December 2026","r":10},{"t":"KFC Chicken All Day: how Korea turns 1+1 into a whole day, every 11th of the month","d":"Every night from nine to ten KFC Korea sells two pieces for the price of one. On the 11th it does it from four in the morning to midnight, and the drumstick menu is the one to order.","u":"../../posts/food-05-kfc-chicken-all-day/","c":"Korean Food","s":"korean-food","k":"korean food kfc korea chicken all day korean fried chicken korea travel tips fast food","m":"12 December 2026","r":7},{"t":"Goshgosh: a 12,900-won spicy demi-glace katsu near Sookmyung Women's University","d":"A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.","u":"../../posts/food-04-goshgosh-yongsan-katsu/","c":"Korean Food","s":"korean-food","k":"korean food seoul restaurant yongsan katsu solo dining japanese food in korea","m":"12 December 2026","r":7},{"t":"The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu","d":"A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.","u":"../../posts/food-03-the-ludy-gyodong-cocktail-bar/","c":"Korean Food","s":"korean-food","k":"korean food daegu bar cocktail bar highball gyodong korean nightlife","m":"12 December 2026","r":10},{"t":"Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake","d":"Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.","u":"../../posts/food-02-dakdonggari-suseong-lake/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant korean fried chicken pojangmacha suseong lake odeng tang","m":"12 December 2026","r":7},{"t":"Cheongsong: a student-era pocha in Daegu where a plate still costs 6,000 won","d":"Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.","u":"../../posts/food-01-cheongsong-daegu-pocha/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant pojangmacha perilla leaf pancake grilled eel korean drinking food","m":"12 December 2026","r":7},{"t":"t Test or ANOVA: The Same Test in Two Costumes","d":"Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.","u":"../../posts/stat-11-t-test-vs-anova/","c":"Statistics","s":"statistics","k":"t test ANOVA F test ANCOVA effect size choosing a statistical test","m":"11 December 2026","r":6},{"t":"Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work","d":"The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.","u":"../../posts/gemini-notebook-5-prompts/","c":"AI Workflows","s":"ai-workflows","k":"Gemini Notebook NotebookLM prompt guide research tools Google AI","m":"11 December 2026","r":10},{"t":"ANOVA: Three Groups, One Test","d":"Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.","u":"../../posts/stat-10-anova/","c":"Statistics","s":"statistics","k":"ANOVA one-way ANOVA post hoc F test eta squared graduate statistics","m":"10 December 2026","r":8},{"t":"Nano Banana 3 Prompt Formula: Fill Six Slots and You're Done","d":"Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.","u":"../../posts/nano-banana-3-prompt-formula/","c":"AI Workflows","s":"ai-workflows","k":"Nano Banana 3 Gemini AI images prompt guide image editing","m":"10 December 2026","r":8},{"t":"t Tests: Two Means, One Ratio","d":"A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.","u":"../../posts/stat-09-t-tests/","c":"Statistics","s":"statistics","k":"t test independent samples paired samples Welch test effect size APA results","m":"9 December 2026","r":7},{"t":"p Values: What .05 Actually Means","d":"The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.","u":"../../posts/stat-08-p-values/","c":"Statistics","s":"statistics","k":"p value significance level statistical significance effect size p-hacking graduate statistics","m":"8 December 2026","r":9},{"t":"Hypothesis Testing: Why the Null Comes First","d":"A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.","u":"../../posts/stat-07-hypothesis-testing/","c":"Statistics","s":"statistics","k":"hypothesis testing null hypothesis p value Type I error statistical power graduate statistics","m":"7 December 2026","r":8},{"t":"Correlation and Spurious Correlation: Moving Together Is Not Cause","d":"Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.","u":"../../posts/stat-06-correlation-and-spurious/","c":"Statistics","s":"statistics","k":"correlation spurious correlation causation confounding statistics basics","m":"6 December 2026","r":8},{"t":"The Normal Distribution and Z-Scores: Where One Score Sits","d":"An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.","u":"../../posts/stat-05-normal-and-z-scores/","c":"Statistics","s":"statistics","k":"normal distribution z-score standardization percentile statistics basics","m":"5 December 2026","r":7},{"t":"Range, Variance, and Standard Deviation: Two Classes With the Same Mean","d":"Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.","u":"../../posts/stat-04-dispersion/","c":"Statistics","s":"statistics","k":"standard deviation variance range dispersion statistics basics","m":"4 December 2026","r":7},{"t":"Mean, Median, and Mode: When the Average Lies","d":"Ten people, one dinner bill, and a mean that nearly doubles while nobody's spending changes. How to pick the summary your distribution can survive.","u":"../../posts/stat-03-central-tendency/","c":"Statistics","s":"statistics","k":"central tendency mean median mode skewness statistics basics","m":"3 December 2026","r":7},{"t":"Descriptive and Inferential Statistics: A Class Report and a School-Wide Guess","d":"One describes what you measured; the other is what you are willing to claim. Where the two sit in a thesis, and the three misreadings that blur them.","u":"../../posts/stat-02-descriptive-vs-inferential/","c":"Statistics","s":"statistics","k":"descriptive statistics inferential statistics statistics basics p-value thesis writing","m":"2 December 2026","r":6},{"t":"What Statistics Is Actually For in Social Science","d":"The Greek letters on the whiteboard are the smallest part of the job. What a thousand surveys turn into on the way to a finding, and the two questions every method answers.","u":"../../posts/stat-01-what-is-statistics/","c":"Statistics","s":"statistics","k":"statistics basics research methods descriptive statistics inferential statistics graduate school","m":"1 December 2026","r":7}]</script>
+</body>
+</html>

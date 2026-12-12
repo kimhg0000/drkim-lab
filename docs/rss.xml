@@ -4,10 +4,82 @@
     <title>Dr. Kim&#x27;s Lab</title>
     <link>https://kimhg0000.github.io/drkim-lab/</link>
     <atom:link href="https://kimhg0000.github.io/drkim-lab/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Notes on social-science statistics, AI workflows, and psychology.</description>
+    <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:11:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:46:40 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Why a Frightening Bridge Made a Stranger More Attractive</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/suspension-bridge-attraction/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/suspension-bridge-attraction/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.</description>
+    </item>
+    <item>
+      <title>Simple Regression: One Hour, 2.40 Points</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-12-simple-linear-regression/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-12-simple-linear-regression/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.</description>
+    </item>
+    <item>
+      <title>Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/seongsu-dong-guide/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/seongsu-dong-guide/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.</description>
+    </item>
+    <item>
+      <title>KFC Chicken All Day: how Korea turns 1+1 into a whole day, every 11th of the month</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/food-05-kfc-chicken-all-day/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/food-05-kfc-chicken-all-day/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Food</category>
+      <description>Every night from nine to ten KFC Korea sells two pieces for the price of one. On the 11th it does it from four in the morning to midnight, and the drumstick menu is the one to order.</description>
+    </item>
+    <item>
+      <title>Goshgosh: a 12,900-won spicy demi-glace katsu near Sookmyung Women&#x27;s University</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/food-04-goshgosh-yongsan-katsu/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/food-04-goshgosh-yongsan-katsu/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Food</category>
+      <description>A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.</description>
+    </item>
+    <item>
+      <title>The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/food-03-the-ludy-gyodong-cocktail-bar/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/food-03-the-ludy-gyodong-cocktail-bar/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Food</category>
+      <description>A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.</description>
+    </item>
+    <item>
+      <title>Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/food-02-dakdonggari-suseong-lake/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/food-02-dakdonggari-suseong-lake/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Food</category>
+      <description>Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.</description>
+    </item>
+    <item>
+      <title>Cheongsong: a student-era pocha in Daegu where a plate still costs 6,000 won</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/food-01-cheongsong-daegu-pocha/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/food-01-cheongsong-daegu-pocha/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Food</category>
+      <description>Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.</description>
+    </item>
+    <item>
+      <title>t Test or ANOVA: The Same Test in Two Costumes</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-11-t-test-vs-anova/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-11-t-test-vs-anova/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.</description>
+    </item>
     <item>
       <title>Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work</title>
       <link>https://kimhg0000.github.io/drkim-lab/posts/gemini-notebook-5-prompts/</link>
@@ -17,12 +89,84 @@
       <description>The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.</description>
     </item>
     <item>
+      <title>ANOVA: Three Groups, One Test</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-10-anova/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-10-anova/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.</description>
+    </item>
+    <item>
       <title>Nano Banana 3 Prompt Formula: Fill Six Slots and You&#x27;re Done</title>
       <link>https://kimhg0000.github.io/drkim-lab/posts/nano-banana-3-prompt-formula/</link>
       <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/nano-banana-3-prompt-formula/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.</description>
+    </item>
+    <item>
+      <title>t Tests: Two Means, One Ratio</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-09-t-tests/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-09-t-tests/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.</description>
+    </item>
+    <item>
+      <title>p Values: What .05 Actually Means</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-08-p-values/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-08-p-values/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.</description>
+    </item>
+    <item>
+      <title>Hypothesis Testing: Why the Null Comes First</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-07-hypothesis-testing/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-07-hypothesis-testing/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.</description>
+    </item>
+    <item>
+      <title>Correlation and Spurious Correlation: Moving Together Is Not Cause</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-06-correlation-and-spurious/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-06-correlation-and-spurious/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.</description>
+    </item>
+    <item>
+      <title>The Normal Distribution and Z-Scores: Where One Score Sits</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-05-normal-and-z-scores/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.</description>
+    </item>
+    <item>
+      <title>Range, Variance, and Standard Deviation: Two Classes With the Same Mean</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-04-dispersion/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-04-dispersion/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.</description>
+    </item>
+    <item>
+      <title>Mean, Median, and Mode: When the Average Lies</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-03-central-tendency/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-03-central-tendency/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Ten people, one dinner bill, and a mean that nearly doubles while nobody&#x27;s spending changes. How to pick the summary your distribution can survive.</description>
+    </item>
+    <item>
+      <title>Descriptive and Inferential Statistics: A Class Report and a School-Wide Guess</title>
+      <link>https://kimhg0000.github.io/drkim-lab/posts/stat-02-descriptive-vs-inferential/</link>
+      <guid isPermaLink="true">https://kimhg0000.github.io/drkim-lab/posts/stat-02-descriptive-vs-inferential/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>One describes what you measured; the other is what you are willing to claim. Where the two sit in a thesis, and the three misreadings that blur them.</description>
     </item>
   </channel>
 </rss>
