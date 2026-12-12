@@ -287,6 +287,52 @@ def cover_b():
 
 
 # ---------------------------------------------------------------- default
+def cover_bridge():
+    """Psychology note: 'Fear, misplaced.' (2026-12-12)"""
+    c = Canvas(INK)
+    c.glow(W * 0.93, H * -0.02, W * 0.58, H * 0.78, AMBER, 0.26)
+    c.hairlines(CREAM, 118, 13)
+    c.line(56, 80, 1144, 80, CREAM + (28,))
+    c.line(56, 650, 1144, 650, CREAM + (36,))
+    c.rect(56, 250, 94, 252, fill=AMBER)
+
+    rows = [("Called her back", "50% / 12.5%"),
+            ("Imagery score (1-5)", "2.47 / 1.41"),
+            ("Male interviewer", "no effect")]
+    pw, ph, gap = 306, 46, 8
+    x0 = 1144 - pw
+    y0 = 566 - (len(rows) * ph + (len(rows) - 1) * gap)
+    c.line(x0, y0 - 10, 1144, y0 - 10, AMBER + (95,))
+    for i in range(len(rows)):
+        by = y0 + i * (ph + gap)
+        c.rect(x0, by, 1144, by + ph, fill=(232, 181, 17, 14), outline=AMBER + (72,))
+    c.flush()
+
+    d = c.d
+    kicker(d, (56, 44), "Psychology   \u00b7   Field note 03", AMBER)
+    kicker(d, (1144, 44), "Dr. Kim's Lab", CREAM + (120,), anchor="ra")
+
+    title = font("serif", 84, weight=500, opsz=72)
+    text(d, (54, 276), "Fear,", title, CREAM)
+    text(d, (54, 376), "misplaced.", font("serif-i", 84, opsz=72), AMBER)
+
+    deck = font("sans", 15.5, weight=400)
+    dy = 508
+    for line in wrap("Why a frightening bridge made a stranger more attractive, and what the 1974 paper actually reported.", deck, 430):
+        text(d, (56, dy), line, deck, CREAM + (168,))
+        dy += 25
+
+    kicker(d, (x0, y0 - 34), "The paper in three numbers", CREAM + (105,), 9)
+    for i, (label, value) in enumerate(rows):
+        by = y0 + i * (ph + gap)
+        text(d, (x0 + 13, by + 3), value, font("serif", 20, weight=500, opsz=32), AMBER)
+        text(d, (x0 + 13, by + 27), label, font("sans", 10.5, 400), CREAM + (160,))
+
+    kicker(d, (56, 668), "Dutton & Aron, 1974 \u00b7 JPSP 30(4)", CREAM + (115,), 9)
+    kicker(d, (1144, 668), "Dec 2026", AMBER, 9, anchor="ra")
+    return grain(c.img, 4)
+
+
 def cover_default():
     c = Canvas(INK)
     c.glow(W * 0.84, H * 0.0, W * 0.54, H * 0.7, AMBER, 0.26)
@@ -311,7 +357,7 @@ def cover_default():
     return grain(c.img, 4)
 
 
-JOBS = [("cover-a", cover_a), ("cover-b", cover_b), ("cover-default", cover_default)]
+JOBS = [("cover-a", cover_a), ("cover-b", cover_b), ("cover-bridge", cover_bridge), ("cover-default", cover_default)]
 
 
 def main():
