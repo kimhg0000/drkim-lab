@@ -664,48 +664,26 @@ html[data-theme="dark"] .code-block.prompt code{color:#EDE7D7;}
   margin-top:10px;max-width:78%;}
 
 /* ---------- place card (Naver Place block, as on a Naver blog) ---------- */
-/* Naver serves its place pages with X-Frame-Options: DENY, so the block is a card
-   with a drawn map preview that links out to the real Place and Map pages. */
+/* Naver serves its place pages with X-Frame-Options: DENY, so the card carries a
+   live Google Maps embed (that one does allow framing) and links out to both maps. */
 .naver-place{
-  --np-map:#ECEFE8;--np-block:#E2E7DE;--np-bldg:#D7DDD1;--np-park:#D8E6D2;
-  --np-road:#FAFBF7;--np-main:#F5E2C0;
-  --np-green:#03C75A;--np-chip:#FFFFFF;--np-chip-ink:#1F2A22;
+  --np-map:#ECEFE8;
   margin:2.5em 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;
   background:var(--surface);box-shadow:var(--shadow-card);font-family:var(--sans);
 }
 html[data-theme="dark"] .naver-place{
-  --np-map:#1B211C;--np-block:#252D27;--np-bldg:#2F3831;--np-park:#213225;
-  --np-road:#39423B;--np-main:#41473A;
-  --np-green:#28D07A;--np-chip:#20261F;--np-chip-ink:#E8E4D8;
+  --np-map:#1B211C;
 }
-.naver-place__map{position:relative;display:block;height:152px;overflow:hidden;
-  border-bottom:1px solid var(--line);background:var(--np-map);}
-.prose .naver-place__map{border-bottom:1px solid var(--line);color:inherit;text-decoration:none;padding-bottom:0;}
-.prose .naver-place__map:hover{border-bottom-color:var(--line);color:inherit;}
-.naver-place__map svg{display:block;width:100%;height:100%;}
-.np-bg{fill:var(--np-map);}
-.np-block{fill:var(--np-block);}
-.np-park{fill:var(--np-park);}
-.np-bldg{fill:var(--np-bldg);}
-.np-road{stroke:var(--np-road);fill:none;stroke-linecap:square;}
-.np-street{stroke:var(--np-road);fill:none;stroke-linecap:square;opacity:.85;}
-.np-main{stroke:var(--np-main);fill:none;stroke-linecap:square;}
-.np-pin{fill:var(--np-green);}
-.naver-place__pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);}
-.naver-place__pin svg{display:block;width:25px;height:33px;filter:drop-shadow(0 3px 4px rgba(12,20,15,.28));}
-.naver-place__chip{position:absolute;left:50%;top:calc(50% + 7px);transform:translateX(-50%);
-  padding:3px 9px 4px;border-radius:999px;
-  background:var(--np-chip);border:1px solid var(--line);color:var(--np-chip-ink);
-  font-size:10.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;
-  box-shadow:0 1px 3px rgba(12,20,15,.14);}
-.naver-place__badge{position:absolute;left:12px;top:11px;display:inline-flex;align-items:center;gap:6px;
-  padding:4px 8px 4px 6px;border-radius:4px;background:var(--np-chip);
-  font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--np-chip-ink);box-shadow:0 1px 3px rgba(12,20,15,.16);}
-.naver-place__badge .n{display:grid;place-items:center;width:13px;height:13px;border-radius:3px;
-  background:var(--np-green);color:#fff;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:0;}
-.naver-place__scale{position:absolute;right:11px;bottom:8px;color:var(--faint);
-  font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.85;}
+.place-embed{position:relative;height:300px;background:var(--np-map);
+  border-bottom:1px solid var(--line);}
+.place-embed::after{content:"";position:absolute;inset:0;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(12,20,15,.05);}
+html[data-theme="dark"] .place-embed::after{box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);}
+.place-embed-frame{display:block;width:100%;height:100%;border:0;background:var(--np-map);
+  color-scheme:light;filter:saturate(.96);}
+html[data-theme="dark"] .place-embed-frame{
+  filter:invert(.92) hue-rotate(180deg) saturate(.72) brightness(.94) contrast(.9);
+}
 .naver-place__body{padding:18px 20px 20px;}
 .naver-place__name{margin:0;font-family:var(--serif);font-size:20px;line-height:1.28;
   font-weight:500;letter-spacing:-.018em;color:var(--ink);text-wrap:balance;}
@@ -1020,8 +998,7 @@ html[data-theme="dark"] .search-scrim{background:rgba(0,0,0,.62);}
   .code-block pre{padding:14px 14px 16px;}
   .prose table{font-size:12.5px;}
   .prose thead th,.prose tbody td{padding-left:12px;padding-right:12px;}
-  .naver-place__map{height:132px;}
-  .naver-place__scale{display:none;}
+  .place-embed{height:240px;}
   .naver-place__body{padding:16px 16px 17px;}
   .naver-place__name{font-size:18.5px;}
   .naver-place__links{gap:7px;}

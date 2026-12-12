@@ -113,47 +113,10 @@ On the Saturday evening I sat there, the room was quiet at half past six and the
 
 The organic label is applied to the whole store, not a single menu item: beans, milk, baguette, and the groceries on the shelf all sit under the same rule. The coffee is not flashy, but it is honest and cheap enough to drink every day. If you are in Hwanggeum-dong and want a quiet table for twenty minutes, this is the one I would walk back to.
 
-<aside class="naver-place" role="group" aria-label="Café Rully Organic Hwanggeum on Naver Place">
-  <a class="naver-place__map" href="https://map.naver.com/p/entry/place/2035003405" target="_blank" rel="noopener" aria-label="Open Café Rully Organic Hwanggeum in Naver Map">
-    <svg viewBox="0 0 720 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-      <rect class="np-bg" width="720" height="200"></rect>
-      <g class="np-block">
-        <rect x="0" y="0" width="100" height="54" rx="4"></rect>
-        <rect x="0" y="78" width="100" height="80" rx="4"></rect>
-        <rect x="0" y="180" width="100" height="20" rx="3"></rect>
-        <rect x="122" y="0" width="336" height="54" rx="4"></rect>
-        <rect x="122" y="78" width="152" height="80" rx="4"></rect>
-        <rect x="290" y="78" width="168" height="80" rx="4"></rect>
-        <rect x="122" y="180" width="336" height="20" rx="3"></rect>
-        <rect x="480" y="0" width="132" height="54" rx="4"></rect>
-        <rect x="634" y="0" width="86" height="54" rx="4"></rect>
-        <rect x="634" y="78" width="86" height="80" rx="4"></rect>
-        <rect x="480" y="180" width="240" height="20" rx="3"></rect>
-      </g>
-      <rect class="np-park" x="480" y="78" width="132" height="80" rx="6"></rect>
-      <g class="np-bldg">
-        <rect x="140" y="12" width="34" height="18" rx="2"></rect>
-        <rect x="184" y="12" width="52" height="18" rx="2"></rect>
-        <rect x="380" y="12" width="30" height="18" rx="2"></rect>
-        <rect x="140" y="94" width="38" height="24" rx="2"></rect>
-        <rect x="190" y="94" width="54" height="24" rx="2"></rect>
-        <rect x="140" y="130" width="90" height="14" rx="2"></rect>
-        <rect x="312" y="94" width="42" height="22" rx="2"></rect>
-        <rect x="366" y="94" width="66" height="22" rx="2"></rect>
-        <rect x="650" y="94" width="52" height="22" rx="2"></rect>
-        <rect x="650" y="128" width="40" height="14" rx="2"></rect>
-      </g>
-      <g class="np-road" stroke-width="9"><path d="M112 0 V200"></path><path d="M470 0 V200"></path></g>
-      <g class="np-street" stroke-width="6"><path d="M0 66 H720"></path><path d="M0 170 H720"></path><path d="M624 0 V200"></path></g>
-      <path class="np-main" stroke-width="14" d="M0 130 C 190 112, 300 96, 720 74"></path>
-    </svg>
-    <span class="naver-place__badge"><span class="n">N</span>Naver Place</span>
-    <span class="naver-place__pin">
-      <svg viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.28 0 11.8 0 20.4 12 32 12 32s12-11.6 12-20.2C24 5.28 18.63 0 12 0Z" class="np-pin"></path><circle cx="12" cy="11.6" r="4.3" fill="#fff"></circle></svg>
-    </span>
-    <span class="naver-place__chip">카페룰리오가닉 황금점</span>
-    <span class="naver-place__scale">Locator map, not to scale</span>
-  </a>
+<aside class="naver-place" role="group" aria-label="Café Rully Organic, Hwanggeum branch: map and directions">
+  <div class="place-embed">
+    <iframe class="place-embed-frame" src="https://www.google.com/maps?q=35.840268,128.622770&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of Café Rully Organic, Hwanggeum branch"></iframe>
+  </div>
   <div class="naver-place__body">
     <p class="naver-place__name">Café Rully Organic, Hwanggeum branch</p>
     <p class="naver-place__ko">카페룰리오가닉 황금점</p>
@@ -161,7 +124,8 @@ The organic label is applied to the whole store, not a single menu item: beans, 
     <p class="naver-place__addr">131 Cheongsu-ro, Suseong-gu, Daegu<span>대구 수성구 청수로 131</span></p>
     <p class="naver-place__facts">Open <b>daily 08:00 to 22:00</b> · <b>4 min</b> from Hwanggeum station, Exit 1</p>
     <div class="naver-place__links">
-      <a class="primary" href="https://map.naver.com/p/entry/place/2035003405" target="_blank" rel="noopener">Naver Place <span class="ext" aria-hidden="true">↗</span></a>
+      <a class="primary" href="https://www.google.com/maps/search/?api=1&amp;query=35.840268,128.622770" target="_blank" rel="noopener">Google Maps <span class="ext" aria-hidden="true">↗</span></a>
+      <a href="https://map.naver.com/p/entry/place/2035003405" target="_blank" rel="noopener">Naver Place <span class="ext" aria-hidden="true">↗</span></a>
       <a href="https://naver.me/GuC3M0MU" target="_blank" rel="noopener">Naver Map <span class="ext" aria-hidden="true">↗</span></a>
     </div>
   </div>

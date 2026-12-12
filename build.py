@@ -26,7 +26,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = ROOT / "docs"
-ASSET_V = "20261212a"          # cache-buster for site.css / site.js
+ASSET_V = "20261212b"          # cache-buster for site.css / site.js
 
 # --------------------------------------------------------------------------
 # Site settings — edit these, then run the build again.
