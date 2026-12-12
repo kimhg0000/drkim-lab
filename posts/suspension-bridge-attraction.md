@@ -113,7 +113,7 @@ eighteen from the suspension bridge called it. Two of sixteen from the cedar bri
 cent against 12.5 per cent, chi-square 5.7, p < .02.
 
 Then look at the column in between, because that is where the popular version of the story usually
-goes wrong. Almost everyone accepted the number: eighteen of twenty-three, sixteen of twenty-two.
+goes wrong. Most men accepted the number: eighteen of twenty-three, sixteen of twenty-two.
 The bridges did not produce different amounts of politeness, or different amounts of curiosity. A
 phone number on a scrap of paper costs nothing to accept. The difference appeared at the point
 where a man had to decide to pick up a phone and speak to her again.
