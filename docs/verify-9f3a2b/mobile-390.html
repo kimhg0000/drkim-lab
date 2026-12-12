@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Rully place card, phone width check</title>
+<style>
+  html,body{margin:0;background:#ddd;font:12px/1.4 system-ui,sans-serif;}
+  .row{display:flex;gap:16px;padding:16px;}
+  .col{width:390px;}
+  .cap{margin:0 0 6px;font-weight:600;}
+  iframe{width:390px;height:844px;border:0;background:#fff;display:block;}
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="col"><p class="cap">390px, light</p><iframe id="light" src="../posts/food-06-cafe-rully-organic-hwanggeum/?v=check1"></iframe></div>
+  <div class="col"><p class="cap">390px, dark</p><iframe id="dark" src="../posts/food-06-cafe-rully-organic-hwanggeum/?v=check2"></iframe></div>
+</div>
+<script>
+  function prep(frame, theme) {
+    frame.addEventListener('load', function () {
+      try {
+        var d = frame.contentDocument;
+        d.documentElement.setAttribute('data-theme', theme);
+        var card = d.querySelector('.naver-place');
+        if (card) { d.documentElement.scrollTop = 0; card.scrollIntoView(); }
+      } catch (e) { document.title = 'prep failed: ' + e; }
+    });
+  }
+  prep(document.getElementById('light'), 'light');
+  prep(document.getElementById('dark'), 'dark');
+</script>
+</body>
+</html>
