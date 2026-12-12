@@ -663,6 +663,70 @@ html[data-theme="dark"] .code-block.prompt code{color:#EDE7D7;}
 .prose figcaption{font-family:var(--sans);font-size:13px;line-height:1.6;color:var(--muted);
   margin-top:10px;max-width:78%;}
 
+/* ---------- place card (Naver Place block, as on a Naver blog) ---------- */
+/* Naver serves its place pages with X-Frame-Options: DENY, so the block is a card
+   with a drawn map preview that links out to the real Place and Map pages. */
+.naver-place{
+  --np-map:#ECEFE8;--np-block:#E1E6DD;--np-road:#FAFBF7;--np-main:#F6E3C2;
+  --np-green:#03C75A;--np-chip:#FFFFFF;--np-chip-ink:#1F2A22;
+  margin:2.5em 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  background:var(--surface);box-shadow:var(--shadow-card);font-family:var(--sans);
+}
+html[data-theme="dark"] .naver-place{
+  --np-map:#191D1A;--np-block:#222825;--np-road:#2C332E;--np-main:#3B3628;
+  --np-green:#28D07A;--np-chip:#20261F;--np-chip-ink:#E8E4D8;
+}
+.naver-place__map{position:relative;display:block;height:152px;overflow:hidden;
+  border-bottom:1px solid var(--line);background:var(--np-map);}
+.prose .naver-place__map{border-bottom:1px solid var(--line);color:inherit;text-decoration:none;padding-bottom:0;}
+.prose .naver-place__map:hover{border-bottom-color:var(--line);color:inherit;}
+.naver-place__map svg{display:block;width:100%;height:100%;}
+.np-bg{fill:var(--np-map);}
+.np-block{fill:var(--np-block);}
+.np-park{fill:var(--np-block);opacity:.75;}
+.np-road{stroke:var(--np-road);fill:none;stroke-linecap:square;}
+.np-street{stroke:var(--np-road);fill:none;stroke-linecap:square;opacity:.85;}
+.np-main{stroke:var(--np-main);fill:none;stroke-linecap:square;}
+.np-pin{fill:var(--np-green);}
+.naver-place__pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);}
+.naver-place__pin svg{display:block;width:25px;height:33px;filter:drop-shadow(0 3px 4px rgba(12,20,15,.28));}
+.naver-place__chip{position:absolute;left:50%;top:calc(50% + 7px);transform:translateX(-50%);
+  padding:3px 9px 4px;border-radius:999px;
+  background:var(--np-chip);border:1px solid var(--line);color:var(--np-chip-ink);
+  font-size:10.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;
+  box-shadow:0 1px 3px rgba(12,20,15,.14);}
+.naver-place__badge{position:absolute;left:12px;top:11px;display:inline-flex;align-items:center;gap:6px;
+  padding:4px 8px 4px 6px;border-radius:4px;background:var(--np-chip);
+  font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--np-chip-ink);box-shadow:0 1px 3px rgba(12,20,15,.16);}
+.naver-place__badge .n{display:grid;place-items:center;width:13px;height:13px;border-radius:3px;
+  background:var(--np-green);color:#fff;font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:0;}
+.naver-place__scale{position:absolute;right:11px;bottom:8px;color:var(--faint);
+  font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.85;}
+.naver-place__body{padding:18px 20px 20px;}
+.naver-place__name{margin:0;font-family:var(--serif);font-size:20px;line-height:1.28;
+  font-weight:500;letter-spacing:-.018em;color:var(--ink);text-wrap:balance;}
+.naver-place__ko{margin:3px 0 0;font-size:13px;line-height:1.5;color:var(--muted);letter-spacing:0;}
+.naver-place__meta{margin:11px 0 0;font-family:var(--mono);font-size:8.5px;font-weight:500;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--accent-ink);}
+.naver-place__addr{margin:7px 0 0;font-size:13px;line-height:1.6;color:var(--ink-2);}
+.naver-place__addr span{display:block;color:var(--muted);}
+.naver-place__facts{margin:9px 0 0;font-size:12.5px;line-height:1.6;color:var(--muted);}
+.naver-place__facts b{font-weight:600;color:var(--ink-2);}
+.naver-place__links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;
+  padding-top:15px;border-top:1px solid var(--line-soft);}
+.naver-place__links a{display:inline-flex;align-items:center;gap:7px;
+  padding:8px 14px;border-radius:999px;border:1px solid var(--line-strong);
+  font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.005em;
+  color:var(--ink);text-decoration:none;background:transparent;
+  transition:background-color .16s,border-color .16s,color .16s;}
+.naver-place__links a:hover{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-wash);}
+.naver-place__links a.primary{background:var(--ink);border-color:var(--ink);color:var(--paper);}
+html[data-theme="dark"] .naver-place__links a.primary{background:var(--band-ink);border-color:var(--band-ink);color:#16151A;}
+.naver-place__links a.primary:hover{background:var(--accent);border-color:var(--accent);color:#16151A;}
+.naver-place__links .ext{opacity:.55;font-size:11px;line-height:1;}
+.naver-place__links a.primary .ext{opacity:.8;}
+
 /* ---------- post end ---------- */
 .post-end{max-width:var(--measure);margin:0 auto;}
 .post-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:56px;padding-top:22px;border-top:1px solid var(--line-strong);}
@@ -953,6 +1017,12 @@ html[data-theme="dark"] .search-scrim{background:rgba(0,0,0,.62);}
   .code-block pre{padding:14px 14px 16px;}
   .prose table{font-size:12.5px;}
   .prose thead th,.prose tbody td{padding-left:12px;padding-right:12px;}
+  .naver-place__map{height:132px;}
+  .naver-place__scale{display:none;}
+  .naver-place__body{padding:16px 16px 17px;}
+  .naver-place__name{font-size:18.5px;}
+  .naver-place__links{gap:7px;}
+  .naver-place__links a{flex:1 1 auto;justify-content:center;padding:9px 12px;}
   .author-card{grid-template-columns:minmax(0,1fr);gap:14px;padding:22px;}
   .read-next-grid{grid-template-columns:minmax(0,1fr);}
   .pager{grid-template-columns:minmax(0,1fr);}
@@ -970,8 +1040,8 @@ html[data-theme="dark"] .search-scrim{background:rgba(0,0,0,.62);}
 
 /* wide prose elements break out of the text column on desktop */
 @media (min-width:1181px){
-  .prose > figure,.prose > .code-block,.prose > .callout,.prose > .table-wrap{max-width:none;}
-  .prose figure,.prose .code-block,.prose .callout,.prose .table-wrap{
+  .prose > figure,.prose > .code-block,.prose > .callout,.prose > .table-wrap,.prose > .naver-place{max-width:none;}
+  .prose figure,.prose .code-block,.prose .callout,.prose .table-wrap,.prose .naver-place{
     position:relative;left:50%;transform:translateX(-50%);
     width:min(820px,calc(100vw - 120px));
   }

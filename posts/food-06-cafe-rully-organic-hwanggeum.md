@@ -38,7 +38,6 @@ Both visits were paid for out of pocket. No café, brand, or platform paid for t
 <tr><td>Morning set</td><td>Open until 10:30. Coffee set or soup set with an organic baguette sandwich</td></tr>
 <tr><td>Parking</td><td>Free use of the building car park behind the café</td></tr>
 <tr><td>Seating</td><td>Small tables along the window, a long communal table, a group table at the back, a private room. Kids menu available</td></tr>
-<tr><td>Phone</td><td>053&#8209;242&#8209;3196</td></tr>
 </tbody>
 </table>
 
@@ -113,3 +112,43 @@ On the Saturday evening I sat there, the room was quiet at half past six and the
 ## The short version
 
 The organic label is applied to the whole store, not a single menu item: beans, milk, baguette, and the groceries on the shelf all sit under the same rule. The coffee is not flashy, but it is honest and cheap enough to drink every day. If you are in Hwanggeum-dong and want a quiet table for twenty minutes, this is the one I would walk back to.
+
+<aside class="naver-place" role="group" aria-label="Café Rully Organic Hwanggeum on Naver Place">
+  <a class="naver-place__map" href="https://map.naver.com/p/entry/place/2035003405" target="_blank" rel="noopener" aria-label="Open Café Rully Organic Hwanggeum in Naver Map">
+    <svg viewBox="0 0 720 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <rect class="np-bg" width="720" height="200"></rect>
+      <g class="np-block">
+        <rect x="10" y="8" width="128" height="80" rx="3"></rect>
+        <rect x="166" y="8" width="248" height="80" rx="3"></rect>
+        <rect x="446" y="8" width="148" height="80" rx="3"></rect>
+        <rect x="626" y="8" width="84" height="80" rx="3"></rect>
+        <rect x="10" y="116" width="128" height="76" rx="3"></rect>
+        <rect x="166" y="116" width="248" height="76" rx="3"></rect>
+        <rect x="446" y="116" width="148" height="76" rx="3"></rect>
+        <rect x="626" y="116" width="84" height="76" rx="3"></rect>
+      </g>
+      <rect class="np-park" x="462" y="126" width="116" height="56" rx="6"></rect>
+      <g class="np-road" stroke-width="12"><path d="M0 101 H720"></path></g>
+      <g class="np-road" stroke-width="10"><path d="M152 0 V200"></path><path d="M434 0 V200"></path><path d="M612 0 V200"></path></g>
+      <g class="np-street" stroke-width="4"><path d="M0 52 H720"></path><path d="M0 156 H720"></path><path d="M300 0 V200"></path><path d="M530 0 V200"></path></g>
+      <path class="np-main" stroke-width="15" d="M0 74 C 190 92, 360 128, 720 132"></path>
+    </svg>
+    <span class="naver-place__badge"><span class="n">N</span>Naver Place</span>
+    <span class="naver-place__pin">
+      <svg viewBox="0 0 24 32" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.28 0 11.8 0 20.4 12 32 12 32s12-11.6 12-20.2C24 5.28 18.63 0 12 0Z" class="np-pin"></path><circle cx="12" cy="11.6" r="4.3" fill="#fff"></circle></svg>
+    </span>
+    <span class="naver-place__chip">카페룰리오가닉 황금점</span>
+    <span class="naver-place__scale">Locator map, not to scale</span>
+  </a>
+  <div class="naver-place__body">
+    <p class="naver-place__name">Café Rully Organic, Hwanggeum branch</p>
+    <p class="naver-place__ko">카페룰리오가닉 황금점</p>
+    <p class="naver-place__meta">Café · Daegu</p>
+    <p class="naver-place__addr">131 Cheongsu-ro, Suseong-gu, Daegu<span>대구 수성구 청수로 131</span></p>
+    <p class="naver-place__facts">Open <b>daily 08:00 to 22:00</b> · <b>4 min</b> from Hwanggeum station, Exit 1</p>
+    <div class="naver-place__links">
+      <a class="primary" href="https://map.naver.com/p/entry/place/2035003405" target="_blank" rel="noopener">Naver Place <span class="ext" aria-hidden="true">↗</span></a>
+      <a href="https://naver.me/GuC3M0MU" target="_blank" rel="noopener">Naver Map <span class="ext" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</aside>
