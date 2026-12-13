@@ -40,7 +40,7 @@ SITE = {
     "author_role": "Researcher in educational counseling, Daegu, Korea",
     "author_bio": (
         "I finished my PhD in educational counseling in August 2025 and work at a "
-        "university teaching-and-learning center in Daegu, Korea. I write down the method "
+        "university Center for Teaching and Learning in Daegu, Korea. I write down the method "
         "after I have actually used it: the prompts, the numbers, and the parts that did not work."
     ),
     "url": "https://deskinkorea.com",   # no trailing slash
@@ -1023,7 +1023,7 @@ def build_about(posts):
         <p class="profile-role">Researcher, educational counseling<br>Daegu, Korea</p>
         <dl class="profile-facts">
           <div><dt>PhD</dt><dd>Educational counseling · 2025</dd></div>
-          <div><dt>Day job</dt><dd>University teaching &amp; learning center</dd></div>
+          <div><dt>Day job</dt><dd>Center for Teaching and Learning</dd></div>
           <div><dt>Writes about</dt><dd>Career psychology, statistics, AI tools</dd></div>
           <div><dt>Language</dt><dd>English (second) · Korean (first)</dd></div>
         </dl>
@@ -1035,7 +1035,7 @@ def build_about(posts):
 
       <div class="about-body prose">
         <p class="about-first">I am {esc(SITE['author_full'])}, a researcher in educational counseling. I finished my PhD in
-        August 2025 and now work at a university teaching-and-learning center in Daegu, Korea, where I
+        August 2025 and now work at a university Center for Teaching and Learning in Daegu, Korea, where I
         study how students make career decisions and what teaching support actually helps them.</p>
         <p>This site is the English counterpart of a Korean blog I have kept for years. It collects five
         kinds of notes:</p>
