@@ -53,6 +53,7 @@ SITE = {
     "gsc_verification": "",       # Search Console HTML-tag token
     "adsense_client": "",         # ca-pub-0000000000000000
     "ga4_id": "G-92BTXKR418",     # Google Analytics 4 measurement id (Desk in Korea stream)
+    "cf_beacon": "86a5bd15854c45f5aab914e3f5f87e2d",  # Cloudflare Web Analytics site token
     "twitter": "",                # @handle for twitter:site
 }
 
@@ -374,6 +375,11 @@ def head_tags(title, description, canonical, root, page_type="website",
             "gtag('js',new Date());"
             f"gtag('config','{ga_id}');</script>",
         ])
+    if SITE["cf_beacon"]:
+        seo_placeholders.append(
+            "<script defer src='https://static.cloudflareinsights.com/beacon.min.js'"
+            f" data-cf-beacon='{{\"token\": \"{esc(SITE['cf_beacon'])}\"}}'></script>"
+        )
 
     ld = ""
     if jsonld:
@@ -1180,6 +1186,9 @@ def build_privacy(posts):
         <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out
         add-on</a>, and the site still works exactly the same.</li>
       </ul>
+      <p>A second, lighter counter runs alongside it: Cloudflare Web Analytics, which records page
+      views without cookies, without a fingerprint and without following anyone from site to site.
+      It only counts visits and page load speed, and its data stays with Cloudflare.</p>
 
       <h2>Advertising</h2>
       <p>The site is supported by advertising served by Google AdSense. When ads are shown, Google
