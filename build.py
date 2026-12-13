@@ -555,7 +555,7 @@ def site_footer(root):
       </div>
       <div class="foot-col">
         <h4>Colophon</h4>
-        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no trackers, no sponsored posts.</p>
+        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no sponsored posts, two quiet page counters.</p>
         <p class="foot-note">Corrections are welcome and made in place.</p>
       </div>
     </div>
@@ -668,7 +668,7 @@ def subscribe_block(root):
       <div class="sub-copy">
         <p class="eyebrow eyebrow--light">Stay in the loop</p>
         <h2>Read it as it lands.</h2>
-        <p>New notes land here as they are written: prompts, statistics walkthroughs, and counseling theory. No newsletter sign-up, no tracking. The RSS feed is the whole list.</p>
+        <p>New notes land here as they are written: prompts, statistics walkthroughs, and counseling theory. No newsletter sign-up, no accounts, just the page counters described in the privacy policy. The RSS feed is the whole list.</p>
         <div class="sub-actions">
           <a class="btn btn--accent" href="{root}rss.xml">{ICON['rss']} Subscribe by RSS</a>
           <button class="btn btn--ghost" type="button" data-copy-feed="{SITE['url']}/rss.xml">{ICON['link']} Copy feed URL</button>
