@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:12:38 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
@@ -15,6 +15,14 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.</description>
+    </item>
+    <item>
+      <title>Half the Questions, Almost All the Reliability</title>
+      <link>https://deskinkorea.com/posts/psych-01-career-decision-self-efficacy/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/psych-01-career-decision-self-efficacy/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>The 25-item CDMSE-SF cut a fifty-item scale in half and kept the alphas. Three decades of use later, what it supports is a total score, not five tidy subscales.</description>
     </item>
     <item>
       <title>Why a Frightening Bridge Made a Stranger More Attractive</title>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.</description>
-    </item>
-    <item>
-      <title>Range, Variance, and Standard Deviation: Two Classes With the Same Mean</title>
-      <link>https://deskinkorea.com/posts/stat-04-dispersion/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-04-dispersion/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.</description>
     </item>
   </channel>
 </rss>
