@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var s=localStorage.getItem('dkl-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js');}catch(e){document.documentElement.classList.add('js');}})();</script>
+<title>Regression, Three Ways: A Slope, a Stack, an S-Curve · Desk in Korea</title>
+<meta name="description" content="Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.">
+<meta name="author" content="Dr. Kim">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://deskinkorea.com/posts/stat-13-regression-types/">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0D10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="../../assets/fonts/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Desk in Korea · RSS" href="../../rss.xml">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Desk in Korea">
+<meta property="og:title" content="Regression, Three Ways: A Slope, a Stack, an S-Curve · Desk in Korea">
+<meta property="og:description" content="Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.">
+<meta property="og:url" content="https://deskinkorea.com/posts/stat-13-regression-types/">
+<meta property="og:image" content="https://deskinkorea.com/assets/img/og-stat-13.png">
+<meta property="og:image:alt" content="Regression, Three Ways: A Slope, a Stack, an S-Curve · Desk in Korea">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Regression, Three Ways: A Slope, a Stack, an S-Curve · Desk in Korea">
+<meta name="twitter:description" content="Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.">
+<meta name="twitter:image" content="https://deskinkorea.com/assets/img/og-stat-13.png">
+<meta property="article:published_time" content="2026-12-13T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-13T09:00:00+09:00">
+<meta property="article:tag" content="multiple regression, hierarchical regression, logistic regression, odds ratio, VIF, APA tables">
+<!-- Google Search Console: paste your HTML-tag token into SITE['gsc_verification']
+     in build.py and rebuild, or uncomment the tag below. -->
+<!-- <meta name="google-site-verification" content="PASTE_GSC_TOKEN_HERE"> -->
+<!-- Google AdSense: paste your publisher id into SITE['adsense_client'] in build.py.
+     The script tag and ads.txt line then switch on for every page. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261213a">
+<script src="../../assets/js/site.js?v=20261213a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Regression, Three Ways: A Slope, a Stack, an S-Curve", "description": "Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.", "image": ["https://deskinkorea.com/assets/img/og-stat-13.png"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "wordCount": 2344, "inLanguage": "en", "articleSection": "Statistics", "keywords": "multiple regression, hierarchical regression, logistic regression, odds ratio, VIF, APA tables", "author": {"@type": "Person", "name": "Dr. Kim", "url": "https://deskinkorea.com/about/", "jobTitle": "Researcher, educational counseling"}, "publisher": {"@type": "Organization", "name": "Desk in Korea", "logo": {"@type": "ImageObject", "url": "https://deskinkorea.com/assets/img/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://deskinkorea.com/posts/stat-13-regression-types/"}, "isAccessibleForFree": true}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Notes", "item": "https://deskinkorea.com/"}, {"@type": "ListItem", "position": 2, "name": "Statistics", "item": "https://deskinkorea.com/category/statistics/"}, {"@type": "ListItem", "position": 3, "name": "Regression, Three Ways: A Slope, a Stack, an S-Curve", "item": "https://deskinkorea.com/posts/stat-13-regression-types/"}]}]}</script>
+
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" id="site-head">
+  <div class="head-inner shell">
+    <a class="brand" href="../../index.html" aria-label="Desk in Korea — home">
+      <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+      <span class="brand-text">
+        <span class="brand-name">Desk in Korea</span>
+        <span class="brand-sub">Field notes · est. 2026</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="nav-link" href="../../index.html">All notes</a><a class="nav-link" href="../../category/ai-workflows/">AI Workflows</a><a class="nav-link" href="../../category/statistics/" aria-current="page">Statistics</a><a class="nav-link" href="../../category/psychology/">Psychology</a><a class="nav-link" href="../../category/korea-travel/">Korea Travel</a><a class="nav-link" href="../../category/korean-food/">Korean Food</a><a class="nav-link" href="../../about/">About</a></nav>
+    <div class="head-tools">
+      <button class="tool tool-search" type="button" data-search-open aria-label="Search notes" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg><span class="tool-text">Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="ico-sun"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" stroke-linecap="round"/></svg></span><span class="ico-moon"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16.4 12.3A6.8 6.8 0 0 1 7.7 3.6a6.8 6.8 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg></span>
+      </button>
+      <a class="tool tool-rss" href="../../rss.xml" aria-label="RSS feed" title="RSS feed"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16h.01" stroke-linecap="round" stroke-width="2.4"/><path d="M4 11.4a4.6 4.6 0 0 1 4.6 4.6M4 6.6a9.4 9.4 0 0 1 9.4 9.4" stroke-linecap="round"/></svg></a>
+    </div>
+  </div>
+  <div class="head-rule"><span class="head-progress" id="progress"></span></div>
+</header>
+<main id="main">
+<article class="article" data-slug="stat-13-regression-types">
+  <div class="shell">
+    <header class="article-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Notes</a><span class="crumb-sep" aria-hidden="true">/</span><span>Statistics</span></nav>
+      <div class="article-kicker">
+        <a class="chip" data-cat="statistics" href="../../category/statistics/"><span class="chip-dot" aria-hidden="true"></span>Statistics</a>
+        <span class="article-date"><time datetime="2026-12-13">13 December 2026</time></span>
+        
+      </div>
+      <h1>Regression, Three Ways: A Slope, a Stack, an S-Curve</h1>
+      <p class="article-deck">Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">DK</span>
+        <span class="byline-text"><b>Dr. Kim</b><span>11 min read · Statistics</span></span>
+        <div class="byline-tools">
+          <button class="icon-btn" type="button" data-copy-link aria-label="Copy link to this note"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8.4 11.6a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-1.3 1.3" stroke-linecap="round"/><path d="M11.6 8.4a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l1.3-1.3" stroke-linecap="round"/></svg><span class="tip">Copy link</span></button>
+        </div>
+      </div>
+    </header>
+    <details class="toc-mobile">
+      <summary>
+        <span class="toc-mobile-label">On this page</span>
+        <span class="toc-mobile-count">9 sections</span>
+      </summary>
+      <ol class="toc-list"><li><a href="#two-forks-three-names"><span class="toc-n">01</span><span class="toc-t">Two forks, three names</span></a></li><li><a href="#multiple-regression-what-holding-constant-means"><span class="toc-n">02</span><span class="toc-t">Multiple regression: what holding constant means</span></a></li><li><a href="#when-the-predictors-are-too-alike"><span class="toc-n">03</span><span class="toc-t">When the predictors are too alike</span></a></li><li><a href="#hierarchical-regression-the-same-arithmetic-in-blocks"><span class="toc-n">04</span><span class="toc-t">Hierarchical regression: the same arithmetic in blocks</span></a></li><li><a href="#logistic-regression-when-the-outcome-is-yes-or-no"><span class="toc-n">05</span><span class="toc-t">Logistic regression: when the outcome is yes or no</span></a></li><li><a href="#the-names-that-come-after"><span class="toc-n">06</span><span class="toc-t">The names that come after</span></a></li><li><a href="#three-habits-that-get-a-regression-section-returned"><span class="toc-n">07</span><span class="toc-t">Three habits that get a regression section returned</span></a></li><li><a href="#the-short-version"><span class="toc-n">08</span><span class="toc-t">The short version</span></a></li><li><a href="#sources"><span class="toc-n">09</span><span class="toc-t">Sources</span></a></li></ol>
+    </details>
+    <div class="article-body">
+      <nav class="toc-rail" id="toc" aria-label="On this page">
+      <p class="toc-label">On this page</p>
+      <ol class="toc-list"><li><a href="#two-forks-three-names"><span class="toc-n">01</span><span class="toc-t">Two forks, three names</span></a></li><li><a href="#multiple-regression-what-holding-constant-means"><span class="toc-n">02</span><span class="toc-t">Multiple regression: what holding constant means</span></a></li><li><a href="#when-the-predictors-are-too-alike"><span class="toc-n">03</span><span class="toc-t">When the predictors are too alike</span></a></li><li><a href="#hierarchical-regression-the-same-arithmetic-in-blocks"><span class="toc-n">04</span><span class="toc-t">Hierarchical regression: the same arithmetic in blocks</span></a></li><li><a href="#logistic-regression-when-the-outcome-is-yes-or-no"><span class="toc-n">05</span><span class="toc-t">Logistic regression: when the outcome is yes or no</span></a></li><li><a href="#the-names-that-come-after"><span class="toc-n">06</span><span class="toc-t">The names that come after</span></a></li><li><a href="#three-habits-that-get-a-regression-section-returned"><span class="toc-n">07</span><span class="toc-t">Three habits that get a regression section returned</span></a></li><li><a href="#the-short-version"><span class="toc-n">08</span><span class="toc-t">The short version</span></a></li><li><a href="#sources"><span class="toc-n">09</span><span class="toc-t">Sources</span></a></li></ol>
+      <div class="toc-foot">
+        <span class="toc-pct" id="toc-pct">0%</span>
+        <span class="toc-track"><span class="toc-bar" id="toc-bar"></span></span>
+      </div>
+      <a class="toc-top" href="#top"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4.5M5 9.5 10 4.5l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to top</a>
+    </nav>
+      <div class="prose" id="prose">
+        <p>Part 12 ended with one line through a scatterplot and a slope of 2.40 points per hour. That is the last time a regression section in a social-science thesis is that simple.</p>
+<p>Open a results chapter and you meet a table with three columns labelled Model 1, Model 2 and Model 3, then a second table where every coefficient has been replaced by something called an odds ratio. Nothing went wrong. Those are the same procedure wearing three names, and the names are decided by two questions that are usually answered in the design, not in the software.</p>
+<h2 id="two-forks-three-names">Two forks, three names</h2>
+<p>The first fork is the outcome. If it is continuous, a score or a count or minutes, the family you want is linear regression, and the model is the one from Part 12 with more terms on the right-hand side. If the outcome has two categories, attended or did not, passed or failed, linear regression cannot be used at all: the line is free to leave the interval where a probability exists.</p>
+<p>The second fork is how the predictors go in. Enter every predictor at once and you have multiple regression. Group them by theory and enter the groups in sequence and you have hierarchical regression. The arithmetic is identical; what changes is that the hierarchical table reports what each block added, which is often the actual research question.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Linear (simple, multiple, hierarchical)</th>
+<th>Logistic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Outcome</td>
+<td>Continuous: scores, hours, counts</td>
+<td>Binary: attended or not, passed or not</td>
+</tr>
+<tr>
+<td>Equation</td>
+<td>Y = a + bX + e</td>
+<td>ln(p / (1 - p)) = a + bX</td>
+</tr>
+<tr>
+<td>The coefficient</td>
+<td>Change in Y per one unit of X</td>
+<td>Change in log-odds per one unit of X</td>
+</tr>
+<tr>
+<td>What the table reports</td>
+<td>B, β, R², F</td>
+<td>B, odds ratio, Nagelkerke R²</td>
+</tr>
+<tr>
+<td>The sentence it supports</td>
+<td>One point higher was 6.32 points higher</td>
+<td>One point higher multiplied the odds by 6.22</td>
+</tr>
+<tr>
+<td>The usual mistake</td>
+<td>A causal verb without a causal design</td>
+<td>Reading an odds ratio as a probability</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two rows are worth more than the rest. The outcome row decides which table you will be writing. The coefficient row decides which sentence you are allowed to write, and it is the row that gets ignored most often.</p>
+<h2 id="multiple-regression-what-holding-constant-means">Multiple regression: what holding constant means</h2>
+<p>Multiple regression is linear regression with more than one predictor. The equation keeps its shape and grows a term:</p>
+<blockquote>
+<p>Y = a + b₁X₁ + b₂X₂ + e</p>
+</blockquote>
+<p>The coefficient b₁ is not &ldquo;the effect of X₁&rdquo;. It is the change in Y for a one-unit increase in X₁ among people who have the same value of X₂. Every other predictor is held constant, which in practice means the coefficient is computed from the part of X₁ that the other predictors cannot explain.</p>
+<p>Take a sample of 180 university students. The outcome is career preparation behaviour on a 0 to 60 scale. The main predictor is career decision self-efficacy on a 1 to 5 scale. On its own, self-efficacy has a slope of 7.05 points per point, <i>B</i> = 7.05, <i>SE</i> = 0.80, <i>t</i>(178) = 8.87, <i>p</i> &lt; .001, <i>R</i>² = .31.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-13-slopes.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-13-slopes.png" alt="Left: 180 students' self-efficacy against preparation behaviour with a fitted line of slope 7.05. Right: the same pairs after barriers, sex and year are partialled out, with a fitted slope of 6.32" width="1040" height="630" loading="lazy"></a>
+  <figcaption>Left: one predictor, slope 7.05. Right: the same 180 pairs after the three controls are removed from both variables, slope 6.32. The cloud is thinner because the control variables took their share.</figcaption>
+</figure>
+
+<p>Add perceived career barriers, sex and year of study, and the self-efficacy coefficient falls to 6.32, <i>B</i> = 6.32, <i>SE</i> = 0.79, <i>t</i>(175) = 8.00, <i>p</i> &lt; .001, 95% CI [4.76, 7.88]. The model explains 42 percent of the variance, <i>R</i>² = .417, <i>F</i>(4, 175) = 31.34, <i>p</i> &lt; .001.</p>
+<p>That drop is not an error, and it is worth understanding rather than reporting. Students who perceive high barriers tend to score lower on self-efficacy and lower on preparation behaviour. Leave the barrier out of the model and its contribution is attributed to self-efficacy, because the two move together. The unadjusted slope was never purely about self-efficacy.</p>
+<p>The right-hand panel of the figure is what the multiple regression actually sees. Both variables have had the control variables regressed out of them, and the slope through the residuals is the coefficient in the table. This is why the phrase is &ldquo;holding constant&rdquo; and not &ldquo;controlling for&rdquo; in the loose sense people use at lunch.</p>
+<p>Which predictor matters most is a different question from which coefficient is largest, because the predictors are measured in different units. The standardised coefficient, β, rescales both variables to standard deviation units. Here self-efficacy is β = .50, year of study β = .25, barriers β = -.22 and sex β = -.12. A year of study is worth half of what a standard deviation of self-efficacy is worth, and no more can be said without knowing what a year of study costs.</p>
+<h2 id="when-the-predictors-are-too-alike">When the predictors are too alike</h2>
+<p>Multiple regression breaks down quietly when two predictors carry the same information. The coefficients are still printed, but their standard errors inflate, the estimates jump between samples, and a sign can flip. The model explains the outcome perfectly well while telling you nothing about which variable did it.</p>
+<p>The diagnostic is the variance inflation factor. A VIF of 1 means a predictor is uncorrelated with the others; 10 is the conventional alarm, and 5 is the level at which people start looking. In the model above the largest VIF is 1.16, so nothing is being shared.</p>
+<p>Now put a scale&rsquo;s total score and one of its subscales into the same model. The two correlate at .92, and the VIF rises to 6.55. The total model fit barely moves. You have not added information, you have added a synonym.</p>
+<p>The fixes are unglamorous: keep one of the two, put subscales in separate models, or use the total only. The question to ask first is not &ldquo;is the VIF above 10&rdquo; but &ldquo;are these two variables measuring the same thing&rdquo;, and a correlation matrix answers it before any regression runs.</p>
+<h2 id="hierarchical-regression-the-same-arithmetic-in-blocks">Hierarchical regression: the same arithmetic in blocks</h2>
+<p>A table of Model 1, Model 2 and Model 3 is hierarchical regression. The predictors are grouped by theory and entered in a planned order: demographics first, then the main predictor, then whatever the study is actually arguing about. Each block is a multiple regression, and the table reports what the block added.</p>
+<p>The numbers to read are ΔR², the increase in explained variance, and ΔF, the test of whether that increase is larger than chance. With the same 180 students: sex and year entered first reach <i>R</i>² = .048, <i>F</i>(2, 177) = 4.48, <i>p</i> = .013. Self-efficacy entered second takes the model to <i>R</i>² = .375, Δ<i>R</i>² = .327, Δ<i>F</i>(1, 176) = 92.06, <i>p</i> &lt; .001. Barriers entered third add <i>R</i>² = .417, Δ<i>R</i>² = .042, Δ<i>F</i>(1, 175) = 12.69, <i>p</i> &lt; .001.</p>
+<p>The order is the argument. A variable entered last gets credit only for what the earlier blocks left unexplained, and the same variable entered first would take a much larger ΔR². That is not a flaw to hide. It is the reason to state the order and its justification in the method section, and the reason a reviewer may ask for the reversed order as a robustness check.</p>
+<div class="callout callout--note">
+<p class="callout-title">What ΔR² is not</p>
+<p>ΔR² is not a measure of a variable&rsquo;s importance in the world. It is the share of variance that variable adds after the specific set of variables that came before it.</p>
+<p>Two studies with different entry orders can report different ΔR² for the same variable and both be correct. Report the order, then the number.</p>
+</div>
+<h2 id="logistic-regression-when-the-outcome-is-yes-or-no">Logistic regression: when the outcome is yes or no</h2>
+<p>Take the same students and ask whether they attended a career programme. The outcome is now 0 or 1, and the line from Part 12 fails in a way you can see. Fitting a straight line to the 0/1 outcome gives predicted values of -0.22 at a self-efficacy of 1.5 and 1.12 at 5.0. A probability of -0.22 cannot be explained to a reader.</p>
+<p>Logistic regression changes the scale instead of the line. It models the odds, which is the probability of the event divided by the probability of no event: a probability of .60 is odds of .60 / .40 = 1.5. Take the natural log and the result, the log-odds, runs from minus to plus infinity, so a straight line finally fits.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-13-logistic.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-13-logistic.png" alt="Scatterplot of 180 students coded 0 or 1 for attendance, with a dashed straight fitted line leaving the 0 to 1 range and a red logistic curve staying inside it, crossing 0.5 at a self-efficacy of 3.39" width="1040" height="640" loading="lazy"></a>
+  <figcaption>Each dot is one student at 0 or 1. The dashed line is the linear fit to the same 0/1 outcome: it predicts less than no probability at the low end and more than certainty at the high end. The curve is logistic regression on the same data.</figcaption>
+</figure>
+
+<p>The coefficient is a change in log-odds, which nobody can read at a glance, so software also prints the exponentiated coefficient, the odds ratio. In this sample, one point of self-efficacy multiplies the odds of attending by 6.22, <i>OR</i> = 6.22, 95% CI [3.09, 12.51], and one point of perceived barriers multiplies them by 0.40, <i>OR</i> = 0.40, 95% CI [0.23, 0.71]. Nagelkerke <i>R</i>² = .39 and 72.8 percent of students were classified correctly.</p>
+<p>One unit on a five-point scale is larger than it sounds: the standard deviation here is 0.65, so an odds ratio of 6.22 per point is roughly 3.3 per standard deviation. Reporting the scale&rsquo;s spread next to the odds ratio saves the reader that arithmetic, and in Korean survey scales summed to 100 points it is often easier to report the OR per 10 points instead.</p>
+<p>The mistake that survives peer review most often is reading an odds ratio as a probability ratio. An OR of 6.22 does not mean the probability is 6.22 times higher. When the baseline probability is low the probability rises by much less than the odds ratio suggests, and when the baseline is high it rises by more. If the sentence needs a probability, report predicted probabilities or average marginal effects, and keep &ldquo;odds&rdquo; in the sentence that reports the odds ratio.</p>
+<p>The other logistic-specific check is the number of events. Coefficients become unstable when the events are few relative to the predictors, and the usual rule of thumb is ten events per predictor. Five predictors and thirty attendees is not a model to trust, whatever the software prints.</p>
+<h2 id="the-names-that-come-after">The names that come after</h2>
+<p>Three more names appear in the same family and are worth recognising even before their own note.</p>
+<p>A dummy variable turns a category into 0 and 1. Two groups need one dummy, four year levels need three, and one category is left as the reference. A polynomial regression adds X² and fits a curve when the relationship is not straight. A moderation test multiplies two predictors together and asks who the relationship is stronger for; a mediation model asks whether X reaches Y through M. Moderation and mediation each get their own part in this series, and neither is a different kind of regression: both are linear models with a specific term.</p>
+<h2 id="three-habits-that-get-a-regression-section-returned">Three habits that get a regression section returned</h2>
+<p><strong>Adding models until R² looks good.</strong> R² rises whenever a predictor is added, including a random one. Adjusted R², ΔR² and a theoretical reason for each block are what a reader can actually evaluate.</p>
+<p><strong>Writing the verb the design cannot carry.</strong> &ldquo;Predicted&rdquo; and &ldquo;was associated with&rdquo; survive a cross-sectional survey. &ldquo;Increased&rdquo; and &ldquo;led to&rdquo; need the predictor to have been manipulated or measured before the outcome, and Part 12&rsquo;s rule has not changed.</p>
+<p><strong>Reporting the table and never looking at the data.</strong> A curve, a cluster or one extreme case bends the line without leaving a trace in R². Plot the raw relationship first and the residuals after, and for logistic models check the event count and the classification table.</p>
+<h2 id="the-short-version">The short version</h2>
+<blockquote>
+<p><strong>1.</strong> The outcome decides the family. Continuous outcomes go to linear regression, binary outcomes to logistic regression. Inside the linear family, entering predictors at once gives multiple regression, and entering them in theoretical blocks gives hierarchical regression.</p>
+<p><strong>2.</strong> Read B and β for the slopes, ΔR² and ΔF for the blocks, and the odds ratio for the logistic model. Keep the causal verb out of the sentence, and do not read an odds ratio as a probability.</p>
+</blockquote>
+<p>Part 14 turns this list into a decision: given a research question, which of these analyses is the one to run, and in what order do you decide. The question&rsquo;s shape, the outcome&rsquo;s type and the number of groups settle most of it before the data are opened.</p>
+<p>All thirteen notes are collected under <a href="../../category/statistics/">statistics</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Cohen, J., Cohen, P., West, S. G., &amp; Aiken, L. S. (2003). <em>Applied multiple regression/correlation analysis for the behavioral sciences</em> (3rd ed.). Lawrence Erlbaum Associates.</li>
+<li>Field, A. (2018). <em>Discovering statistics using IBM SPSS Statistics</em> (5th ed.). SAGE.</li>
+<li>Hosmer, D. W., Lemeshow, S., &amp; Sturdivant, R. X. (2013). <em>Applied logistic regression</em> (3rd ed.). Wiley.</li>
+</ul>
+      </div>
+    </div>
+    <div class="post-end">
+      <div class="post-tags"><span class="tag">multiple regression</span><span class="tag">hierarchical regression</span><span class="tag">logistic regression</span><span class="tag">odds ratio</span><span class="tag">VIF</span><span class="tag">APA tables</span></div>
+      <aside class="author-card">
+        <span class="avatar avatar--lg" aria-hidden="true">DK</span>
+        <div class="author-text">
+          <p class="author-role">Written by</p>
+          <h2>Dr. Kim</h2>
+          <p>I finished my PhD in educational counseling in August 2025 and work at the Center for Teaching and Learning at a university in Daegu, Korea. I write down the method after I have actually used it: the prompts, the numbers, and the parts that did not work.</p>
+          <div class="author-links">
+            <a href="../../about/">About this site <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">GitHub</a>
+            <a href="../../rss.xml">RSS</a>
+          </div>
+        </div>
+      </aside>
+      <section class="read-next">
+      <div class="read-next-head"><h2>Read next</h2><a href="../../index.html">All notes <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="read-next-grid"><article class="card card--featured" data-cat="statistics" data-text="simple regression: one hour, 2.40 points correlation says the two variables move together. a slope says how far, in the units the reader already understands, and that is the sentence a paper can use. regression ols slope r squared standardized coefficient apa tables">
+  <a class="card-link" href="../../posts/stat-12-simple-linear-regression/" aria-label="Simple Regression: One Hour, 2.40 Points">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-12.jpg" alt="An open notebook with a rising pencil line through scattered dots, a pencil resting on the page" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">01</span>
+      </div>
+      <h3 class="card-title">Simple Regression: One Hour, 2.40 Points</h3>
+      <p class="card-deck">Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.</p>
+      <div class="card-foot">
+        <span class="card-meta">12 December 2026<span class="midot">·</span>8 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">regression</span><span class="tag tag--sm">OLS</span><span class="tag tag--sm">slope</span></span>
+      </div>
+    </div>
+  </a>
+</article><article class="card card--featured" data-cat="statistics" data-text="t test or anova: the same test in two costumes two groups through anova is a t test squared. the p value does not move, the power does not move, and the only thing that changed is the name. t test anova f test ancova effect size choosing a statistical test">
+  <a class="card-link" href="../../posts/stat-11-t-test-vs-anova/" aria-label="t Test or ANOVA: The Same Test in Two Costumes">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-11.jpg" alt="Two roads of different width arriving at the same wooden gate, with an open toolbox in the foreground" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">02</span>
+      </div>
+      <h3 class="card-title">t Test or ANOVA: The Same Test in Two Costumes</h3>
+      <p class="card-deck">Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.</p>
+      <div class="card-foot">
+        <span class="card-meta">11 December 2026<span class="midot">·</span>6 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">t test</span><span class="tag tag--sm">ANOVA</span><span class="tag tag--sm">F test</span></span>
+      </div>
+    </div>
+  </a>
+</article></div>
+    </section>
+      <div class="pager pager--one"><a class="pager-cell" rel="prev" href="../../posts/suspension-bridge-attraction/"><span class="pager-lbl">← Previous</span><span class="pager-ttl">Why a Frightening Bridge Made a Stranger More Attractive</span></a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand brand--foot" href="../../index.html" aria-label="Desk in Korea — home">
+          <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+          <span class="brand-text">
+            <span class="brand-name">Desk in Korea</span>
+            <span class="brand-sub">Field notes · est. 2026</span>
+          </span>
+        </a>
+        <p>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.<br>Written by Dr. Kim, a researcher in educational counseling in Daegu, Korea.</p>
+        <div class="foot-feed">
+          <a class="btn btn--line btn--sm" href="../../rss.xml"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16h.01" stroke-linecap="round" stroke-width="2.4"/><path d="M4 11.4a4.6 4.6 0 0 1 4.6 4.6M4 6.6a9.4 9.4 0 0 1 9.4 9.4" stroke-linecap="round"/></svg> RSS feed</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Sections</h4>
+        <a href="../../category/ai-workflows/">AI Workflows</a><a href="../../category/statistics/">Statistics</a><a href="../../category/psychology/">Psychology</a><a href="../../category/korea-travel/">Korea Travel</a><a href="../../category/korean-food/">Korean Food</a>
+      </div>
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="../../about/">About this site</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy policy</a>
+        <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">Source on GitHub</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+      </div>
+      <div class="foot-col">
+        <h4>Colophon</h4>
+        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no trackers, no sponsored posts.</p>
+        <p class="foot-note">Corrections are welcome and made in place.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Dr. Kim. All notes are my own.</span>
+      <span class="foot-meta">Daegu, Korea · <a href="../../privacy/">Privacy</a> · <a href="../../contact/">Contact</a> · <a href="../../rss.xml">RSS</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+<div class="search" id="search" hidden>
+  <div class="search-scrim" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title">Search the notes</h2>
+    <div class="search-field">
+      <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" aria-label="Search the notes" placeholder="Search notes — prompts, statistics, psychology" autocomplete="off" spellcheck="false">
+      <button class="search-esc" type="button" data-search-close aria-label="Close search">Esc</button>
+    </div>
+    <div class="search-body" id="search-results" role="listbox" aria-label="Results"></div>
+    <div class="search-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> to move</span>
+      <span><kbd>↵</kbd> to open</span>
+      <span><kbd>esc</kbd> to close</span>
+      <span class="search-count" id="search-count"></span>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="search-index">[{"t":"Regression, Three Ways: A Slope, a Stack, an S-Curve","d":"Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.","u":"../../posts/stat-13-regression-types/","c":"Statistics","s":"statistics","k":"multiple regression hierarchical regression logistic regression odds ratio VIF APA tables","m":"13 December 2026","r":11},{"t":"Why a Frightening Bridge Made a Stranger More Attractive","d":"The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.","u":"../../posts/suspension-bridge-attraction/","c":"Psychology","s":"psychology","k":"attraction misattribution of arousal social psychology field experiment research methods","m":"12 December 2026","r":10},{"t":"Simple Regression: One Hour, 2.40 Points","d":"Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.","u":"../../posts/stat-12-simple-linear-regression/","c":"Statistics","s":"statistics","k":"regression OLS slope R squared standardized coefficient APA tables","m":"12 December 2026","r":8},{"t":"Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue","d":"Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.","u":"../../posts/seongsu-dong-guide/","c":"Korea Travel","s":"korea-travel","k":"Seongsu-dong Seoul Seoul Forest Korea travel Korean cafe etiquette T-money","m":"12 December 2026","r":10},{"t":"Café Rully Organic, Daegu: a 3,900-won latte from the roastery that sells beans to Costco","d":"Rully Coffee has roasted in Daegu since 2014 and now supplies Costco and Chick-fil-A. Its small-format organic brand puts a 2,900-won americano, a 3,900-won latte and a shelf of BIO groceries in a Hwanggeum-dong storefront.","u":"../../posts/food-06-cafe-rully-organic-hwanggeum/","c":"Korean Food","s":"korean-food","k":"korean food daegu cafe organic coffee korean coffee specialty coffee korea hwanggeum-dong","m":"12 December 2026","r":8},{"t":"KFC Chicken All Day: how Korea turns 1+1 into a whole day, every 11th of the month","d":"Every night from nine to ten KFC Korea sells two pieces for the price of one. On the 11th it does it from four in the morning to midnight, and the drumstick menu is the one to order.","u":"../../posts/food-05-kfc-chicken-all-day/","c":"Korean Food","s":"korean-food","k":"korean food kfc korea chicken all day korean fried chicken korea travel tips fast food","m":"12 December 2026","r":7},{"t":"Goshgosh: a 12,900-won spicy demi-glace katsu near Sookmyung Women's University","d":"A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.","u":"../../posts/food-04-goshgosh-yongsan-katsu/","c":"Korean Food","s":"korean-food","k":"korean food seoul restaurant yongsan katsu solo dining japanese food in korea","m":"12 December 2026","r":7},{"t":"The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu","d":"A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.","u":"../../posts/food-03-the-ludy-gyodong-cocktail-bar/","c":"Korean Food","s":"korean-food","k":"korean food daegu bar cocktail bar highball gyodong korean nightlife","m":"12 December 2026","r":10},{"t":"Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake","d":"Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.","u":"../../posts/food-02-dakdonggari-suseong-lake/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant korean fried chicken pojangmacha suseong lake odeng tang","m":"12 December 2026","r":7},{"t":"Cheongsong: a student-era pocha in Daegu where a plate still costs 6,000 won","d":"Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.","u":"../../posts/food-01-cheongsong-daegu-pocha/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant pojangmacha perilla leaf pancake grilled eel korean drinking food","m":"12 December 2026","r":7},{"t":"t Test or ANOVA: The Same Test in Two Costumes","d":"Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.","u":"../../posts/stat-11-t-test-vs-anova/","c":"Statistics","s":"statistics","k":"t test ANOVA F test ANCOVA effect size choosing a statistical test","m":"11 December 2026","r":6},{"t":"Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work","d":"The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.","u":"../../posts/gemini-notebook-5-prompts/","c":"AI Workflows","s":"ai-workflows","k":"Gemini Notebook NotebookLM prompt guide research tools Google AI","m":"11 December 2026","r":10},{"t":"ANOVA: Three Groups, One Test","d":"Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.","u":"../../posts/stat-10-anova/","c":"Statistics","s":"statistics","k":"ANOVA one-way ANOVA post hoc F test eta squared graduate statistics","m":"10 December 2026","r":8},{"t":"Nano Banana 3 Prompt Formula: Fill Six Slots and You're Done","d":"Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.","u":"../../posts/nano-banana-3-prompt-formula/","c":"AI Workflows","s":"ai-workflows","k":"Nano Banana 3 Gemini AI images prompt guide image editing","m":"10 December 2026","r":8},{"t":"t Tests: Two Means, One Ratio","d":"A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.","u":"../../posts/stat-09-t-tests/","c":"Statistics","s":"statistics","k":"t test independent samples paired samples Welch test effect size APA results","m":"9 December 2026","r":7},{"t":"p Values: What .05 Actually Means","d":"The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.","u":"../../posts/stat-08-p-values/","c":"Statistics","s":"statistics","k":"p value significance level statistical significance effect size p-hacking graduate statistics","m":"8 December 2026","r":9},{"t":"Hypothesis Testing: Why the Null Comes First","d":"A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.","u":"../../posts/stat-07-hypothesis-testing/","c":"Statistics","s":"statistics","k":"hypothesis testing null hypothesis p value Type I error statistical power graduate statistics","m":"7 December 2026","r":8},{"t":"Correlation and Spurious Correlation: Moving Together Is Not Cause","d":"Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.","u":"../../posts/stat-06-correlation-and-spurious/","c":"Statistics","s":"statistics","k":"correlation spurious correlation causation confounding statistics basics","m":"6 December 2026","r":8},{"t":"The Normal Distribution and Z-Scores: Where One Score Sits","d":"An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.","u":"../../posts/stat-05-normal-and-z-scores/","c":"Statistics","s":"statistics","k":"normal distribution z-score standardization percentile statistics basics","m":"5 December 2026","r":7},{"t":"Range, Variance, and Standard Deviation: Two Classes With the Same Mean","d":"Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.","u":"../../posts/stat-04-dispersion/","c":"Statistics","s":"statistics","k":"standard deviation variance range dispersion statistics basics","m":"4 December 2026","r":7},{"t":"Mean, Median, and Mode: When the Average Lies","d":"Ten people, one dinner bill, and a mean that nearly doubles while nobody's spending changes. How to pick the summary your distribution can survive.","u":"../../posts/stat-03-central-tendency/","c":"Statistics","s":"statistics","k":"central tendency mean median mode skewness statistics basics","m":"3 December 2026","r":7},{"t":"Descriptive and Inferential Statistics: A Class Report and a School-Wide Guess","d":"One describes what you measured; the other is what you are willing to claim. Where the two sit in a thesis, and the three misreadings that blur them.","u":"../../posts/stat-02-descriptive-vs-inferential/","c":"Statistics","s":"statistics","k":"descriptive statistics inferential statistics statistics basics p-value thesis writing","m":"2 December 2026","r":6},{"t":"What Statistics Is Actually For in Social Science","d":"The Greek letters on the whiteboard are the smallest part of the job. What a thousand surveys turn into on the way to a finding, and the two questions every method answers.","u":"../../posts/stat-01-what-is-statistics/","c":"Statistics","s":"statistics","k":"statistics basics research methods descriptive statistics inferential statistics graduate school","m":"1 December 2026","r":6}]</script>
+</body>
+</html>

@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:26:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:26:52 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
+      <link>https://deskinkorea.com/posts/stat-13-regression-types/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-13-regression-types/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.</description>
+    </item>
     <item>
       <title>Why a Frightening Bridge Made a Stranger More Attractive</title>
       <link>https://deskinkorea.com/posts/suspension-bridge-attraction/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.</description>
-    </item>
-    <item>
-      <title>Mean, Median, and Mode: When the Average Lies</title>
-      <link>https://deskinkorea.com/posts/stat-03-central-tendency/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-03-central-tendency/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Ten people, one dinner bill, and a mean that nearly doubles while nobody&#x27;s spending changes. How to pick the summary your distribution can survive.</description>
     </item>
   </channel>
 </rss>
