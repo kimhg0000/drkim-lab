@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:24:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:13:35 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Which Analysis Do I Run? Three Questions That Choose It For You</title>
+      <link>https://deskinkorea.com/posts/stat-14-choosing-an-analysis/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-14-choosing-an-analysis/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Thirteen notes on statistics reduce to three questions about your question&#x27;s shape, your outcome&#x27;s scale and your design. Answer them in this order and most theses pick their own test.</description>
+    </item>
     <item>
       <title>Deep research in ChatGPT, used properly: the source list and the plan</title>
       <link>https://deskinkorea.com/posts/deep-research-in-chatgpt/</link>
@@ -159,14 +167,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.</description>
-    </item>
-    <item>
-      <title>Hypothesis Testing: Why the Null Comes First</title>
-      <link>https://deskinkorea.com/posts/stat-07-hypothesis-testing/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-07-hypothesis-testing/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.</description>
     </item>
   </channel>
 </rss>
