@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:18:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:10:40 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Which Analysis Do I Run? Three Questions That Choose It For You</title>
@@ -31,6 +31,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Gyeongbokgung closes on Tuesdays, Changdeokgung on Mondays, and Bukchon&#x27;s alleys are closed to tourists from 5 p.m., with a KRW 100,000 fine. A half-day route with the exits, the coins and the queues.</description>
+    </item>
+    <item>
+      <title>The Week AI Split Three Ways: A Model That Works for a Day, Images as Layers, and a Lab That Paused</title>
+      <link>https://deskinkorea.com/posts/ai-news-2026-12-w2/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/ai-news-2026-12-w2/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>OpenAI shipped a model that keeps working overnight, Google shipped object-level image editing and cheaper transcription, and Anthropic delayed its next frontier training run by six weeks. The numbers each company published, and the ones independent boards measured.</description>
     </item>
     <item>
       <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.</description>
-    </item>
-    <item>
-      <title>p Values: What .05 Actually Means</title>
-      <link>https://deskinkorea.com/posts/stat-08-p-values/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-08-p-values/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.</description>
     </item>
   </channel>
 </rss>
