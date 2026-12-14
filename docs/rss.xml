@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:25:25 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Deep research in ChatGPT, used properly: the source list and the plan</title>
+      <link>https://deskinkorea.com/posts/deep-research-in-chatgpt/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/deep-research-in-chatgpt/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>Search answers in seconds. Deep research reads for twenty minutes and hands back a cited report. Two controls decide whether that report is worth anything, and both come before the first search.</description>
+    </item>
     <item>
       <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
       <link>https://deskinkorea.com/posts/stat-13-regression-types/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.</description>
-    </item>
-    <item>
-      <title>The Normal Distribution and Z-Scores: Where One Score Sits</title>
-      <link>https://deskinkorea.com/posts/stat-05-normal-and-z-scores/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-05-normal-and-z-scores/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.</description>
     </item>
   </channel>
 </rss>
