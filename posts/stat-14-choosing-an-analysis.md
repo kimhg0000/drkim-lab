@@ -55,7 +55,7 @@ The 180-student dataset from Part 13 is still on the desk, so the same rows can 
   <figcaption>Left: two groups, so a t-test, and the two means sit inside each other's intervals. Right: four year groups, so an ANOVA, and the fourth-year mean finally separates. Both panels are the same 180 students.</figcaption>
 </figure>
 
-**Does preparation differ by year of study?** Four groups, so a one-way ANOVA. Year 1 averages 30.0, year 2 33.4, year 3 32.0 and year 4 35.8, <i>F</i>(3, 176) = 4.07, <i>p</i> = .008, η² = .065. Significant, and silent about which year differs from which: that is what the post hoc comparison in [Part 10]({{ROOT}}posts/stat-10-anova/) is for.
+**Does preparation differ by year of study?** Four groups, so a one-way ANOVA. Year 1 averages 30.0, year 2 33.4, year 3 32.0 and year 4 35.8, <i>F</i>(3, 176) = 4.07, <i>p</i> = .008, η² = .06. Significant, and silent about which year differs from which: that is what the post hoc comparison in [Part 10]({{ROOT}}posts/stat-10-anova/) is for.
 
 **Does self-efficacy predict preparation?** Two continuous variables with a direction, so a simple regression. <i>B</i> = 7.05, <i>SE</i> = 0.80, <i>t</i>(178) = 8.87, <i>p</i> < .001, <i>R</i>² = .31. One point of self-efficacy goes with 7.05 points more preparation, and the line accounts for 31 percent of the variance. The verb stays "predicts", for the reason given in [Part 12]({{ROOT}}posts/stat-12-simple-linear-regression/).
 
