@@ -158,7 +158,7 @@ Seochon is the neighbourhood west of the palace, and where I eat: a residential 
 
 **7. Buying palace tickets one by one.** KRW 9,000 separately, KRW 6,000 on the integrated ticket.
 
-**Transport.** Subway KRW 1,550 with a transit card, KRW 1,650 plus a KRW 500 deposit for a single ticket; bus KRW 1,500; taxi KRW 4,800 for the first 1.6 km, with 20 percent added from 22:00 to 23:00 and 02:00 to 04:00, 40 percent from 23:00 to 02:00. The Climate Card tourist pass runs from KRW 5,000 for one day to KRW 20,000 for seven, plus KRW 3,000 for the card; the 30-day version ended on 1 October 2026. Line 1 to 8 machines take foreign cards, with a fee of about 3.7 percent.
+**Transport.** Subway KRW 1,550 with a transit card, KRW 1,650 plus a KRW 500 deposit for a single ticket; bus KRW 1,500; taxi KRW 4,800 for the first 1.6 km, with 20 percent added from 22:00 to 23:00 and 02:00 to 04:00, 40 percent from 23:00 to 02:00. The Climate Card tourist pass runs from KRW 5,000 for one day to KRW 20,000 for seven, plus KRW 3,000 for the card; the 30-day version ended on 1 October 2026. Climate Card machines on Lines 1 to 8 take foreign cards, with a fee of about 3.7 percent.
 
 ## Korean etiquette, without the lecture
 
