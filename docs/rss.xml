@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:25:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:21:08 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Deep research in ChatGPT, used properly: the source list and the plan</title>
@@ -15,6 +15,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Search answers in seconds. Deep research reads for twenty minutes and hands back a cited report. Two controls decide whether that report is worth anything, and both come before the first search.</description>
+    </item>
+    <item>
+      <title>Bukchon, Seochon and Anguk: Two Palaces, One 5 p.m. Curfew</title>
+      <link>https://deskinkorea.com/posts/bukchon-seochon-anguk-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/bukchon-seochon-anguk-guide/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Gyeongbokgung closes on Tuesdays, Changdeokgung on Mondays, and Bukchon&#x27;s alleys are closed to tourists from 5 p.m., with a KRW 100,000 fine. A half-day route with the exits, the coins and the queues.</description>
     </item>
     <item>
       <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
@@ -159,14 +167,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.</description>
-    </item>
-    <item>
-      <title>Correlation and Spurious Correlation: Moving Together Is Not Cause</title>
-      <link>https://deskinkorea.com/posts/stat-06-correlation-and-spurious/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-06-correlation-and-spurious/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.</description>
     </item>
   </channel>
 </rss>
