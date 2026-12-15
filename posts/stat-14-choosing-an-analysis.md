@@ -116,7 +116,7 @@ Parts 9 to 13 are the analyses themselves: two groups, three or more, the compar
 
 The work of this note is not another test. It is getting the thirteen you already know back off the shelf: three questions settle the name of the analysis, and once the name is settled the only work left is reading the table.
 
-Part 15 turns to mediation, the first of the family left standing at the end of Part 13: why a result came out the way it did, told as a pathway.
+Part 15 turns to [mediation]({{ROOT}}posts/stat-15-mediation/), the first of the family left standing at the end of Part 13: why a result came out the way it did, told as a pathway.
 
 > **1.** Three answers pick almost every analysis: is the question a comparison or a prediction, is the outcome continuous or categorical, and how many groups with what design.
 >

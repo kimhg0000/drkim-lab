@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:10:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:19:09 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Mediation: Why Did That Result Come Out That Way?</title>
+      <link>https://deskinkorea.com/posts/stat-15-mediation/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-15-mediation/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A total effect tells you that something happened. A mediation model tells you how much of it travelled through the bridge in the middle, and the bootstrap tells you whether that share is real.</description>
+    </item>
     <item>
       <title>Which Analysis Do I Run? Three Questions That Choose It For You</title>
       <link>https://deskinkorea.com/posts/stat-14-choosing-an-analysis/</link>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.</description>
-    </item>
-    <item>
-      <title>t Tests: Two Means, One Ratio</title>
-      <link>https://deskinkorea.com/posts/stat-09-t-tests/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-09-t-tests/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.</description>
     </item>
   </channel>
 </rss>
