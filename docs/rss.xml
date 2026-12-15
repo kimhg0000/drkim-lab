@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:19:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:21:41 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Mediation: Why Did That Result Come Out That Way?</title>
@@ -15,6 +15,14 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A total effect tells you that something happened. A mediation model tells you how much of it travelled through the bridge in the middle, and the bootstrap tells you whether that share is real.</description>
+    </item>
+    <item>
+      <title>Socratic Questioning in CBT: Asking So the Client Finds It</title>
+      <link>https://deskinkorea.com/posts/socratic-questioning-guided-discovery/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/socratic-questioning-guided-discovery/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>Guided discovery is easy to spot in a transcript and hard to teach. Christine Padesky&#x27;s 1993 lecture on what makes a question Socratic still sets the clearest standard: questions the client can already answer, that turn their attention to what they have not yet noticed, and that end with them re-evaluating the belief they came in with.</description>
     </item>
     <item>
       <title>Which Analysis Do I Run? Three Questions That Choose It For You</title>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.</description>
-    </item>
-    <item>
-      <title>Nano Banana 3 Prompt Formula: Fill Six Slots and You&#x27;re Done</title>
-      <link>https://deskinkorea.com/posts/nano-banana-3-prompt-formula/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/nano-banana-3-prompt-formula/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.</description>
     </item>
   </channel>
 </rss>
