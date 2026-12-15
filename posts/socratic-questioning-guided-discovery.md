@@ -31,8 +31,8 @@ already have and draw a conclusion that they own.
 
 ## The transcript with too many questions
 
-Read the trainee's session again and count. Eleven questions in six minutes, most of them closed.
-The client says "yes" nine times.
+In a session like this one, counting is almost unnecessary. Most of the questions are closed, and
+the client answers yes because yes is the shortest way through.
 
 Two things happen in a session like this. The first is that the client learns what answer the
 therapist wants, which is a skill nobody needs. The second is that the information the client
@@ -195,7 +195,7 @@ choose my next question? Did I come back to the original belief at the end?
 
 It is worth being straight about this, because CBT writing sometimes is not. Clark and Egan reviewed
 the literature on the Socratic method in CBT in 2015 and concluded that although the method is
-described as a core component, there is no direct evidence that it is what makes CBT work. The
+described as a core component, no direct evidence supports the premise that it helps. The
 obstacle is design, not scepticism: questioning is distributed across a whole session, it is hard to
 manipulate independently, and trials of CBT packages cannot isolate it. The evidence for the
 therapist's questioning style, as opposed to the protocol around it, is thinner than the confidence
