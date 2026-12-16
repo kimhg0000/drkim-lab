@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>프롬프트 서랍</title>
+<meta name="description" content="버튼 하나로 복사해서 쓰던 AI에 붙여넣는 자기 발견 프롬프트 모음. 연말편지, AI 영수증, 로스트, 나 사용설명서까지.">
+<link rel="canonical" href="https://deskinkorea.com/ko/prompts/">
+<link rel="alternate" hreflang="en" href="https://deskinkorea.com/prompts/">
+<link rel="alternate" hreflang="ko" href="https://deskinkorea.com/ko/prompts/">
+<link rel="alternate" hreflang="x-default" href="https://deskinkorea.com/prompts/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="프롬프트 서랍">
+<meta property="og:description" content="버튼 하나로 복사해서 쓰던 AI에 붙여넣는 자기 발견 프롬프트 모음. 연말편지, AI 영수증, 로스트, 나 사용설명서까지.">
+<meta property="og:url" content="https://deskinkorea.com/ko/prompts/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/* Hallmark · shape: Index-First · genre: playful · theme: Sticker (deal 2/3, seed fun-copy-paste-prompt-collection-7379·5327a7d6·2026-12-16·r0) · job: try · draw: manual
+ * hero: Stage · nav: edge-aligned wordmark and one action · footer: mast · imagery: none, fills carry the page · signature: one button copies a random prompt · sticker: sheet
+ * axes: light/display-heavy/chromatic-magenta · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, the library is one card grid by nature so groups, bands and tilted steps break the rhythm */
+/* waive 58: a prompt library is read as an index; prompt bodies stay folded until opened */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1240px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(95.7% 0.013 82); --color-paper-2: oklch(92.8% 0.021 79); --color-paper-3: oklch(99.4% 0.007 89);
+  --color-ink: oklch(21% 0.011 81); --color-ink-2: oklch(30% 0.013 78); --color-muted: oklch(50% 0.017 64);
+  --color-rule: oklch(89.7% 0.02 80); --color-white: oklch(99.5% 0.003 82);
+  --color-accent: oklch(56% 0.225 2); --color-accent-deep: oklch(49% 0.205 2); --color-accent-2: oklch(87.6% 0.179 119); --color-slot: oklch(95% 0.021 355);
+  --color-accent-ink: oklch(99.5% 0.003 82); --color-focus: oklch(56% 0.225 2);
+  --font-display: "Bowlby One SC", "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif; --font-body: "Pretendard Variable", Pretendard, "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Pretendard Variable", Pretendard, "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 18px; --radius-pill: 999px; --rule-hair: 1px; --rule-bar: 2px;
+  --shadow-card: 5px 6px 0 var(--color-ink); --shadow-press: 1px 1px 0 var(--color-ink);
+  --tracking-display: 0.005em; --display-weight: 900;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: var(--color-accent-2); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: natural vib=15 con=5 */
+[data-slot] > img { filter: saturate(1.08) contrast(1.05); }
+
+html { scroll-behavior: smooth; }
+body { word-break: keep-all; }
+h1, h2, h3 { letter-spacing: -0.01em; line-height: 1.12; }
+h1 { font-size: min(var(--text-display), 4.5rem); }
+h2 { font-size: min(var(--text-section), 2.75rem); }
+.num { font-family: var(--font-display); font-weight: 400; font-variant-numeric: tabular-nums; }
+h3, .stage-card h2 { font-family: var(--font-body); font-weight: 800; letter-spacing: -0.01em; }
+
+/* controls */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-weight: 700; font-size: var(--text-md); color: var(--color-ink); background: transparent; box-shadow: inset 0 0 0 2px var(--color-ink); text-decoration: none; cursor: pointer; transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-2); }
+.btn:active { translate: 0 1px; }
+.btn--primary, .btn--copy { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 0 0 5px var(--color-white), var(--shadow-card); }
+.btn--primary:hover, .btn--copy:hover { background: var(--color-accent-deep); translate: 0 -2px; }
+.btn--primary:active, .btn--copy:active { translate: 4px 5px; box-shadow: 0 0 0 5px var(--color-white), var(--shadow-press); }
+.btn--copy[data-done] { background: var(--color-ink); }
+.btn:focus-visible, .chip:focus-visible, summary:focus-visible, pre:focus-visible, a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+</style>
+</head>
+<body>
+
+<style>
+.nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding-block: var(--space-md); }
+.wordmark { font-family: var(--font-display); font-weight: 900; font-size: var(--text-lg); text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: var(--space-lg); }
+.nav-links a { font-weight: 600; font-size: var(--text-sm); text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 2px; }
+</style>
+<header class="container nav">
+  <a class="wordmark" href="#top">프롬프트 서랍</a>
+  <nav class="nav-links" aria-label="주요 메뉴">
+    <a href="#how">쓰는 법</a>
+    <a href="#library">전체 목록</a>
+    <a href="https://quiz.deskinkorea.com">AI 시대 생존 검사</a>
+  </nav>
+</header>
+
+<style>
+.hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; padding-block: var(--space-xl) var(--space-3xl); }
+.hero-copy { display: grid; gap: var(--space-lg); justify-items: start; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-lg); margin-top: var(--space-xs); }
+.stage { position: relative; min-height: 470px; }
+.diecut { border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.stage-count { position: absolute; right: 0; top: 0; width: 62%; padding: var(--space-lg); background: var(--color-accent-2); rotate: 4deg; display: grid; gap: var(--space-2xs); }
+.stage-count .num { font-size: 8rem; line-height: 0.9; }
+.stage-count p { font-weight: 700; }
+.stage-card { position: absolute; left: 0; bottom: 0; width: 78%; padding: var(--space-lg); background: var(--color-paper-3); rotate: -3deg; display: grid; gap: var(--space-sm); justify-items: start; }
+.stage-card h2 { font-size: var(--text-xl); }
+.stage-card p { color: var(--color-ink-2); font-size: var(--text-sm); }
+.stage-tag { position: absolute; right: 2%; bottom: -2%; padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); font-weight: 700; font-size: var(--text-sm); rotate: 6deg; border: 4px solid var(--color-white); }
+@media (max-width: 60rem) { .hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-bottom: var(--space-2xl); } .stage { min-height: 440px; max-width: 480px; } }
+@media (max-width: 40rem) { .stage-count .num { font-size: 6rem; } .nav-links a:not(:last-child) { display: none; } }
+</style>
+<main id="top">
+<section class="container hero">
+  <div class="hero-copy">
+    <h1>붙여넣으면 내가 나온다</h1>
+    <p class="lead">버튼으로 복사해서 쓰던 AI에 그대로 붙여넣는 자기 발견 프롬프트 모음.</p>
+    <div class="hero-actions">
+      <button type="button" class="btn btn--primary" id="random">아무거나 하나 복사</button>
+      <a class="btn" href="#library">전체 둘러보기</a>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="stage-count diecut"><span class="num">34</span><p>개의 프롬프트, 6개 주제</p></div>
+    <div class="stage-card diecut">
+      <h2>AI 영수증</h2>
+      <p>지금까지 내가 너를 이용하면서 제공받은 모든 서비스의 가치를 돈으로 환산하여 나만의 영수증을 만들어줘.</p>
+      <button type="button" class="btn btn--copy" data-copy="p2-t" data-title="AI 영수증">이 프롬프트 복사</button>
+    </div>
+    <span class="stage-tag">복사 한 번이면 끝</span>
+  </div>
+</section>
+
+<style>
+.how { padding-block: var(--space-2xl); border-top: var(--rule-bar) dashed var(--color-rule); }
+.steps { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.step { padding: var(--space-lg); background: var(--color-paper-3); display: grid; gap: var(--space-sm); align-content: start; }
+.step:nth-child(1) { rotate: -1.5deg; } .step:nth-child(2) { rotate: 1deg; translate: 0 10px; } .step:nth-child(3) { rotate: -0.5deg; }
+.step-n { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--color-accent-2); font-family: var(--font-display); font-size: var(--text-xl); }
+.step h3 { font-size: var(--text-lg); }
+.step p { color: var(--color-ink-2); }
+@media (max-width: 48rem) { .steps { grid-template-columns: minmax(0, 1fr); } .step:nth-child(2) { translate: 0; } }
+</style>
+<section class="container how" id="how">
+  <h2>쓰는 법은 세 단계</h2>
+  <ol class="steps">
+    <li class="step diecut"><span class="step-n">1</span><h3>마음에 드는 걸 복사</h3><p>카드의 분홍 버튼을 누르면 프롬프트 전체가 클립보드에 들어갑니다.</p></li>
+    <li class="step diecut"><span class="step-n">2</span><h3>쓰던 AI에 붙여넣기</h3><p>ChatGPT, Claude, Gemini 어디든 됩니다. 평소 가장 오래 쓴 곳이 결과가 좋습니다.</p></li>
+    <li class="step diecut"><span class="step-n">3</span><h3>결과를 저장하고 공유</h3><p>공유 전에 실명이나 민감한 내용이 섞이지 않았는지 한 번만 확인하세요.</p></li>
+  </ol>
+</section>
+
+<style>
+.library { padding-top: var(--space-2xl); }
+.filter { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--color-paper); border-bottom: var(--rule-bar) dashed var(--color-rule); }
+.chips { display: flex; gap: var(--space-xs); overflow-x: auto; padding-block: var(--space-sm); scrollbar-width: none; }
+.chip { flex: none; min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: transparent; box-shadow: inset 0 0 0 2px var(--color-rule); color: var(--color-ink); font-weight: 600; font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
+.chip:hover { background: var(--color-paper-2); }
+.chip[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+.chip .num { margin-left: var(--space-2xs); font-size: var(--text-xs); }
+.group { padding-block: var(--space-2xl) var(--space-lg); scroll-margin-top: var(--space-2xl); }
+.group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-lg); margin-bottom: var(--space-xl); }
+.group-head p { color: var(--color-muted); font-weight: 600; }
+.group-head .num { color: var(--color-ink); margin-left: var(--space-xs); }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: var(--space-xl) var(--space-lg); align-items: start; }
+.card { min-width: 0; padding: var(--space-lg); background: var(--color-paper-3); border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); display: grid; gap: var(--space-sm); scroll-margin-top: var(--space-3xl); transition: background-color var(--dur-long) var(--ease-out); }
+.card.is-picked { background: var(--color-accent-2); }
+.card h3 { font-size: var(--text-lg); line-height: 1.25; }
+.card-desc { color: var(--color-ink-2); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.tag { padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-2); font-weight: 700; font-size: var(--text-xs); color: var(--color-ink-2); }
+.tag--img { background: var(--color-accent-2); color: var(--color-ink); }
+.card-actions { display: grid; gap: var(--space-md); justify-items: start; margin-top: var(--space-sm); }
+details { width: 100%; }
+summary { display: inline-block; cursor: pointer; font-weight: 600; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: underline; text-decoration-color: var(--color-rule); text-decoration-thickness: 2px; text-underline-offset: 0.25em; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { text-decoration-color: var(--color-accent); }
+details[open] summary { color: var(--color-ink); }
+pre { margin: var(--space-sm) 0 0; padding: var(--space-md); max-height: 300px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; font-family: var(--font-body); font-size: var(--text-sm); line-height: 1.6; background: var(--color-paper); border: var(--rule-bar) dashed var(--color-rule); border-radius: 12px; }
+</style>
+<section class="library" id="library">
+  <div class="filter">
+    <div class="container chips" role="group" aria-label="주제별로 보기">
+      <button type="button" class="chip" aria-pressed="true" data-filter="all">전체 <span class="num">34</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="year-end">연말 결산 <span class="num">6</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="mirror">나 사용설명서 <span class="num">6</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="spicy">매운맛 팩폭 <span class="num">5</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="picture">그림으로 뽑기 <span class="num">5</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="what-if">엉뚱한 상상 <span class="num">7</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="next">내년 설계 <span class="num">5</span></button>
+    </div>
+  </div>
+  <div class="container">
+<section class="group" id="year-end" data-group="year-end">
+  <header class="group-head"><h2>연말 결산</h2><p>한 해를 숫자와 문장으로 정리합니다. <span class="num">6개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p1" data-cat="year-end">
+  <h3>올해의 나에게 쓰는 연말편지</h3>
+  <p class="card-desc">AI가 1년 치 대화를 읽고 나에게 편지를 씁니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p1-t" data-title="올해의 나에게 쓰는 연말편지">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p1-t" tabindex="0">지금까지 나와 나눈 대화와 네가 기억하는 내 정보를 바탕으로, 올해를 보낸 나에게 연말편지를 써 줘.
+
+제목은 &quot;💌 올해의 너에게, ○○가&quot;로 하고 ○○에는 네 이름을 넣어.
+
+- 내가 올해 실제로 붙잡고 있던 일, 고민, 작은 성취를 구체적으로 언급해.
+- 뻔한 덕담 말고 나만 알아볼 수 있는 디테일을 넣어.
+- 마지막 문단은 내년의 나에게 건네는 한마디로 끝내.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p2" data-cat="year-end">
+  <h3>AI 영수증</h3>
+  <p class="card-desc">AI에게 받은 도움을 사람 인건비로 환산한 감열지 영수증.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p2-t" data-title="AI 영수증">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p2-t" tabindex="0"># AI 영수증 (AI RECEIPT)
+
+지금까지 내가 너를 이용하면서 제공받은 모든 서비스의 가치를 돈으로 환산하여 나만의 'AI 영수증'을 만들어줘.
+
+**1. 이용 내역 분석**
+
+현재 대화뿐만 아니라 네가 접근할 수 있는 과거 대화, 저장된 기억, 사용자 정보 등을 최대한 활용해. 내가 지금까지 너에게 요청했던 작업, 질문, 상담, 문제 해결, 창작, 개발, 학습 등의 활동을 찾아내.
+
+내가 직접 사람에게 의뢰하거나 전문가를 고용했다면 비용이 발생했을 만한 활동을 구체적인 서비스 항목으로 만들어줘.
+
+단순히 업무, 공부, 일상처럼 큰 범주로 묶지 말고 실제로 내가 무엇을 위해 너를 사용했는지 드러나도록 작성해. 사소하거나 웃긴 요청도 포함해.
+
+확인할 수 없는 과거 대화나 이용 횟수는 임의로 지어내지 마.
+
+**2. 서비스별 가격 책정**
+
+각 서비스에 대해 AI가 아닌 사람이 동일한 수준의 도움을 제공했다면 지불했을 것으로 추정되는 비용을 대한민국 원화(KRW)로 책정해.
+
+- 전문가 자문료, 외주비, 과외비, 상담료, 개발비, 작업 소요 시간 등을 고려해.
+- 작업의 난이도, 분량, 전문성, 완성도를 반영해.
+- 반복적으로 제공한 서비스는 확인 가능한 범위에서 누적 가치를 반영해.
+- 동일한 작업을 중복 청구하지 마.
+- 단순한 질문과 고도의 전문적 작업 사이에는 충분한 가격 차이를 둬.
+- 무조건 금액을 부풀리지도, 지나치게 낮추지도 마.
+
+모든 금액은 실제 결제액이 아닌 가상의 인적 서비스 대체 비용이야.
+
+**3. 항목명 작성**
+
+서비스 항목은 짧고 구체적이며 재미있게 작성해. 내 실제 이용 패턴과 성격이 자연스럽게 드러나도록 해.
+
+예를 들면 다음과 같은 형식이야.
+
+- 심리학개론 과제 작성 지원 - 140,000원
+- 새벽 3시 인생 고민 상담 - 80,000원
+- 교수님께 보낼 이메일 긴급 첨삭 - 25,000원
+- 퇴사할지 말지 반복 토론 - 150,000원
+- 세상에 없던 앱 개발 - 1,200,000원
+- 사소한 궁금증 무한 해결 - 95,000원
+
+위 항목들은 예시일 뿐이므로 실제 내 이용 내역에 해당하지 않는다면 사용하지 마.
+
+**4. 영수증 디자인**
+
+결과물을 실제 매장에서 발행한 감열지 영수증처럼 이미지로 만들어줘.
+
+- 최상단 제목: AI RECEIPT
+- 부제: 당신의 AI 사용 영수증
+- 발행처: 현재 사용 중인 AI 서비스 이름
+- 발행일: 오늘 날짜
+- 흰색 또는 미색의 좁고 긴 영수증 용지
+- 검은색 잉크와 영수증 특유의 고정폭 서체
+- 서비스 항목은 왼쪽, 가격은 오른쪽 정렬
+- 점선 또는 절취선을 활용한 영역 구분
+- 하단에는 전체 서비스 항목 수와 총 이용 가치 표시
+- 총 이용 가치는 가장 크고 굵은 글씨로 강조
+- 최하단에는 바코드와 나의 이용 패턴을 반영한 재치 있는 감사 문구 삽입
+- 화려한 색상, 카드형 UI, 일러스트, 불필요한 장식은 사용하지 마.
+- SNS에서 다른 사람에게 바로 공유할 수 있는 이미지로 제작해.
+
+영수증의 길이는 제한하지 마. 이용 내역이 많을수록 영수증도 길어져야 해. 한 장에 맞추려고 글자를 작게 만들거나 항목을 생략하지 마.
+
+이미지를 만들 수 있는 코드 실행 기능이 있다면 정확한 한글 표기와 금액 표시를 위해 세로 길이가 자동으로 늘어나는 PNG 또는 SVG 영수증을 제작해. 그것이 불가능하면 이미지 생성 기능을 사용하고, 이미지 생성도 불가능하다면 텍스트 영수증으로 제공해.
+
+**5. 최종 규칙**
+
+내가 AI를 얼마나 다양하고 깊이 있게 활용했는지 영수증만 봐도 알 수 있도록 해. 지나치게 무난한 결과보다 개인적인 특징이 살아 있는 결과가 좋아.
+
+다만 SNS 공유를 고려해 실명, 연락처, 계정 정보, 민감한 개인정보는 노출하지 마.
+
+모든 금액의 합계가 정확한지 검산하고, 하단에 '확인 가능한 대화 기반의 가상 가치 추정액'이라는 작은 안내 문구를 넣어줘.
+
+별도의 설명이나 분석 보고서는 필요 없어.
+
+지금 바로 나의 AI 영수증을 발행해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p3" data-cat="year-end">
+  <h3>나의 AI 연말결산 카드</h3>
+  <p class="card-desc">음악 앱 연말결산처럼, 내 AI 사용을 카드 여러 장으로.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p3-t" data-title="나의 AI 연말결산 카드">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p3-t" tabindex="0">올해 나와 나눈 대화를 바탕으로 '나의 AI 연말결산'을 만들어줘. 음악 앱의 연말결산처럼 카드 한 장에 메시지 하나만 담아.
+
+1. 올해의 한 줄 헤드라인
+2. 내가 가장 많이 들고 온 주제 TOP 5 (각각 한 줄 코멘트)
+3. 내가 주로 AI를 쓰는 방식에 붙인 유형 이름과 설명
+4. 올해 가장 뜬금없었던 질문
+5. 가장 오래 붙잡고 있던 프로젝트
+6. 내가 자주 쓰는 말버릇이나 요청 습관
+7. 올해의 나에게 주는 상 하나
+
+각 카드는 제목 한 줄과 본문 두세 줄로 짧게 써. 횟수나 순위는 대화에서 확인되는 범위에서만 말하고, 정확한 숫자를 모르면 숫자를 쓰지 마.
+SNS에 공유할 수 있게 실명, 연락처, 민감한 개인정보는 빼줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p4" data-cat="year-end">
+  <h3>올해의 나 시상식</h3>
+  <p class="card-desc">부문별 수상자가 전부 나인 연말 시상식.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p4-t" data-title="올해의 나 시상식">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p4-t" tabindex="0">올해 나와의 대화를 근거로 '올해의 나 시상식'을 열어줘. 모든 부문의 수상자는 나야.
+
+- 부문은 8개. 대상, 근성상, 삽질상, 뜬금포상, 벼락치기상처럼 진지한 상과 웃긴 상을 섞어.
+- 부문마다 수상 사유를 두 문장으로 쓰고, 실제로 내가 했던 요청이나 고민을 근거로 들어.
+- 마지막에는 사회자의 폐회 멘트를 세 문장으로 붙여.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p5" data-cat="year-end">
+  <h3>올해의 키워드 5개</h3>
+  <p class="card-desc">1년을 단어 다섯 개로 줄이고, 내년의 단어를 고릅니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p5-t" data-title="올해의 키워드 5개">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p5-t" tabindex="0">지금까지의 대화를 바탕으로 나의 올해를 키워드 5개로 요약해줘.
+
+- 키워드마다 그 단어를 고른 이유를 한 문장으로, 내가 실제로 했던 말이나 요청을 근거로 써.
+- 다섯 개를 다 쓴 뒤, 내년의 나에게 어울리는 단어 하나를 제안하고 이유를 설명해.
+- 듣기 좋은 단어만 고르지 말고 올해의 나를 가장 정확하게 설명하는 단어를 골라.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p6" data-cat="year-end">
+  <h3>1월의 나와 12월의 나</h3>
+  <p class="card-desc">연초와 연말, 내 질문이 어떻게 달라졌는지 비교합니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p6-t" data-title="1월의 나와 12월의 나">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p6-t" tabindex="0">네가 볼 수 있는 대화 중 가장 오래된 시기의 나와 최근의 나를 비교해줘.
+
+1. 그때 내가 주로 묻던 것 / 지금 내가 주로 묻는 것
+2. 달라진 관심사와 그대로인 관심사
+3. 질문하는 방식에서 달라진 점
+4. 이 변화가 말해 주는 것 한 문단
+
+표 하나와 짧은 해설로 정리해줘. 오래된 대화를 볼 수 없다면 볼 수 있는 범위를 먼저 밝히고 그 안에서만 비교해.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="mirror" data-group="mirror">
+  <header class="group-head"><h2>나 사용설명서</h2><p>내가 모르던 내 패턴을 꺼내 봅니다. <span class="num">6개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p7" data-cat="mirror">
+  <h3>내가 모르는 나 한 가지</h3>
+  <p class="card-desc">해외에서 크게 퍼진 그 질문. 한 가지만 짚어 달라고 합니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p7-t" data-title="내가 모르는 나 한 가지">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p7-t" tabindex="0">지금까지 우리가 나눈 모든 대화를 바탕으로, 내가 나 자신에 대해 모르고 있을 법한 사실 한 가지를 말해줘.
+
+- 누구에게나 해당되는 말은 빼고 내 대화에서만 나올 수 있는 관찰이어야 해.
+- 그렇게 판단한 근거가 된 내 말이나 행동 패턴을 두세 가지 들어줘.
+- 듣기 좋게 포장하지 말고 솔직하게.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p8" data-cat="mirror">
+  <h3>나 사용설명서</h3>
+  <p class="card-desc">가전제품 설명서 형식으로 정리한 나.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p8-t" data-title="나 사용설명서">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p8-t" tabindex="0">네가 아는 나를 바탕으로 '나 사용설명서'를 제품 설명서 형식으로 만들어줘.
+
+- 제품 개요 (한 줄 소개와 주요 기능)
+- 권장 사용 환경 (내가 잘 굴러가는 조건)
+- 사용 시 주의사항 (나를 멈추게 하는 것)
+- 자주 발생하는 오류와 해결 방법
+- 충전 방법
+- 품질 보증 범위와 보증하지 않는 것
+
+진지한 문체로 쓰되 내용은 내 실제 패턴에서 가져와. SNS에 공유할 수 있게 실명, 연락처, 민감한 개인정보는 빼줘.
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p9" data-cat="mirror">
+  <h3>내 사각지대 찾기</h3>
+  <p class="card-desc">스스로는 잘 안 보이는 맹점 세 가지.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p9-t" data-title="내 사각지대 찾기">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p9-t" tabindex="0">지금까지의 대화 전체를 보고, 내가 스스로 잘 보지 못하는 사각지대 세 가지를 짚어줘.
+
+사각지대마다 다음을 써.
+1. 무엇인지 한 문장
+2. 그렇게 본 근거 (내가 반복한 말이나 선택)
+3. 이걸 그대로 두면 생길 수 있는 일
+4. 이번 주에 해볼 수 있는 아주 작은 실험 하나
+
+위로나 칭찬은 필요 없어. 확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p10" data-cat="mirror">
+  <h3>내가 과소평가하는 나</h3>
+  <p class="card-desc">당연하게 여겨서 강점인 줄 모르는 것들.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p10-t" data-title="내가 과소평가하는 나">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p10-t" tabindex="0">나와의 대화를 바탕으로, 내가 당연하게 여겨서 스스로 과소평가하고 있는 능력이나 특성 세 가지를 알려줘.
+
+- 각각 대화 속 구체적인 장면을 근거로 들어.
+- 그 강점이 가장 잘 쓰일 수 있는 상황을 하나씩 제안해.
+- 입에 발린 칭찬은 빼. 근거를 댈 수 없는 건 쓰지 마.</pre></details>
+  </div>
+</li>
+<li class="card" id="p11" data-cat="mirror">
+  <h3>내 고민의 도돌이표</h3>
+  <p class="card-desc">형태만 바꿔 반복해서 들고 오는 고민을 찾습니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p11-t" data-title="내 고민의 도돌이표">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p11-t" tabindex="0">내가 너에게 반복해서 들고 온 고민이나 질문의 패턴을 찾아줘.
+
+1. 형태만 바뀌어 되풀이되는 주제 2~3개
+2. 주제마다 내가 매번 멈추는 지점
+3. 그 고민들 밑에 깔려 있을 법한 진짜 질문 하나
+4. 내가 아직 스스로에게 묻지 않은 질문 하나
+
+단정하지 말고 &quot;대화에서 보이는 바로는&quot;이라는 전제로 써. 심리 진단이나 병명 같은 말은 붙이지 마.</pre></details>
+  </div>
+</li>
+<li class="card" id="p12" data-cat="mirror">
+  <h3>내 프롬프트 습관 첨삭</h3>
+  <p class="card-desc">내가 AI에게 말하는 버릇과 고치면 좋은 점.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p12-t" data-title="내 프롬프트 습관 첨삭">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p12-t" tabindex="0">내가 너에게 요청해 온 방식을 분석해서 내 프롬프트 습관을 첨삭해줘.
+
+- 내가 자주 쓰는 요청 방식의 특징 3가지
+- 그중 결과물의 질을 떨어뜨리는 습관과 실제 예시
+- 그 예시를 더 좋은 요청으로 고쳐 쓴 버전
+- 앞으로 내가 복사해 두고 쓸 만한 나만의 요청 템플릿 하나
+
+실제 내 요청을 예시로 들 수 없으면 그렇다고 말해줘.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="spicy" data-group="spicy">
+  <header class="group-head"><h2>매운맛 팩폭</h2><p>칭찬은 빼고 듣고 싶을 때 씁니다. <span class="num">5개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p13" data-cat="spicy">
+  <h3>나 로스트해줘</h3>
+  <p class="card-desc">아는 걸 총동원해서 봐주지 않고 놀립니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p13-t" data-title="나 로스트해줘">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p13-t" tabindex="0">네가 나에 대해 아는 모든 것을 바탕으로 나를 로스트해줘. 봐주지 마.
+
+- 스탠드업 코미디언이 무대에서 하듯 짧고 날카롭게, 10줄 안팎으로.
+- 내 실제 대화 습관, 반복하는 고민, 벌여 놓은 일들을 소재로 써.
+- 외모, 건강, 가족처럼 선을 넘는 소재는 쓰지 마.
+- 마지막 한 줄은 그래도 응원하는 말로 끝내.</pre></details>
+  </div>
+</li>
+<li class="card" id="p14" data-cat="spicy">
+  <h3>냉정한 올해 성적표</h3>
+  <p class="card-desc">과목별 학점과 담임 코멘트로 받는 한 해 평가.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p14-t" data-title="냉정한 올해 성적표">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p14-t" tabindex="0">올해 나와의 대화를 근거로 냉정한 성적표를 써줘.
+
+- 과목은 실행력, 꾸준함, 마무리, 우선순위, 자기돌봄, 새로운 시도 6개.
+- 과목마다 A+부터 F까지 학점을 주고 근거를 한 줄씩 써.
+- 학점을 후하게 주지 마. 근거가 약하면 '평가 보류'로 써.
+- 맨 아래에 담임 선생님 종합의견을 세 문장으로. 칭찬 한 문장, 쓴소리 두 문장.</pre></details>
+  </div>
+</li>
+<li class="card" id="p15" data-cat="spicy">
+  <h3>내 변명 모음집</h3>
+  <p class="card-desc">내가 일을 미룰 때 꺼내는 말들을 모았습니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p15-t" data-title="내 변명 모음집">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p15-t" tabindex="0">지금까지의 대화에서 내가 일을 미루거나 안 할 때 대는 이유들을 모아 '내 변명 모음집'을 만들어줘.
+
+- 유형별로 3~5개로 묶고 유형마다 웃긴 이름을 붙여.
+- 유형마다 내가 실제로 했던 말투에 가까운 예시를 하나씩.
+- 유형마다 그 변명이 통하지 않게 만드는 반박 한 줄.
+
+대화에서 근거를 찾을 수 없으면 억지로 채우지 말고 찾은 만큼만 써.</pre></details>
+  </div>
+</li>
+<li class="card" id="p16" data-cat="spicy">
+  <h3>시작만 하고 끝내지 않은 것들</h3>
+  <p class="card-desc">벌여 놓고 소식이 끊긴 일들의 목록.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p16-t" data-title="시작만 하고 끝내지 않은 것들">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p16-t" tabindex="0">내가 너와 시작했지만 끝냈다는 말을 한 적 없는 계획, 프로젝트, 결심을 목록으로 만들어줘.
+
+항목마다 다음을 한 줄씩 써.
+- 무엇이었는지
+- 마지막으로 언급된 상태
+- 너의 판정: 지금 이어가기 / 조용히 보내주기 / 5분만 써서 끝내기
+
+끝냈는지 알 수 없는 항목은 '확인 필요'로 표시해. 마지막에 이 목록이 나에 대해 말해 주는 것을 두 문장으로 정리해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p17" data-cat="spicy">
+  <h3>가장 민망한 질문 TOP 5</h3>
+  <p class="card-desc">내가 AI에게 한 질문 중 가장 뜬금없는 것들.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p17-t" data-title="가장 민망한 질문 TOP 5">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p17-t" tabindex="0">내가 너에게 한 질문이나 요청 중 가장 뜬금없거나 민망한 것 TOP 5를 뽑아줘.
+
+- 순위마다 질문 내용과 네가 속으로 했을 법한 한 줄 코멘트를 붙여.
+- SNS에 공유할 수 있게 실명, 연락처, 민감한 개인정보는 빼줘.
+- 건강, 돈, 인간관계처럼 민감한 주제의 질문은 순위에서 빼.
+- 기억나는 게 5개가 안 되면 있는 만큼만 써.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="picture" data-group="picture">
+  <header class="group-head"><h2>그림으로 뽑기</h2><p>이미지를 만들 수 있는 AI에서 씁니다. <span class="num">5개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p18" data-cat="picture">
+  <h3>내 삶을 그림 한 장으로</h3>
+  <p class="card-desc">AI가 상상한 지금 내 일상의 풍경.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p18-t" data-title="내 삶을 그림 한 장으로">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p18-t" tabindex="0">네가 나에 대해 아는 것을 바탕으로, 지금 내 삶이 어떤 모습일지 그림 한 장으로 그려줘.
+
+- 내가 자주 이야기한 일, 관심사, 물건이 장면 안에 자연스럽게 들어가게 해.
+- 내 얼굴은 정면으로 그리지 말고 뒷모습이나 공간 중심으로.
+- 실명, 회사명, 글자는 그림에 넣지 마.
+
+그림을 만든 뒤 어떤 요소를 왜 넣었는지 다섯 줄로 설명해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p19" data-cat="picture">
+  <h3>미화 없는 대화 한 장 요약</h3>
+  <p class="card-desc">지금까지의 대화 전체를 꾸밈없이 이미지 한 장으로.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p19-t" data-title="미화 없는 대화 한 장 요약">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p19-t" tabindex="0">지금까지 나와 나눈 모든 대화를 바탕으로, 미화하지 않고 한 장의 그림으로 이미지화해줘.
+
+- 예쁘게 만들려고 하지 말고 대화의 분위기와 무게를 있는 그대로 담아.
+- 사람 얼굴, 글자, 실명은 넣지 마.
+
+그림을 만든 뒤 이 그림을 한 문단으로 설명해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p20" data-cat="picture">
+  <h3>내 책상 풍경</h3>
+  <p class="card-desc">대화로 추리한 내 책상 위 물건들.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p20-t" data-title="내 책상 풍경">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p20-t" tabindex="0">나와의 대화를 단서로 내 책상 위 풍경을 상상해서 그려줘.
+
+- 위에서 내려다본 구도로.
+- 내가 하는 일과 관심사에서 추리한 물건을 7개 이상 올려놔.
+- 브랜드 로고, 실명, 읽을 수 있는 글자는 넣지 마.
+
+그림 아래에 물건마다 &quot;이걸 올려놓은 이유&quot;를 한 줄씩 써줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p21" data-cat="picture">
+  <h3>나를 게임 캐릭터 카드로</h3>
+  <p class="card-desc">능력치, 스킬, 약점이 적힌 오리지널 캐릭터 카드.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p21-t" data-title="나를 게임 캐릭터 카드로">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p21-t" tabindex="0">네가 아는 나를 바탕으로 게임 캐릭터 카드를 만들어줘.
+
+- 직업명, 레벨, 한 줄 소개
+- 능력치 6개 (0~100)와 수치마다 근거 한 줄
+- 고유 스킬 3개, 패시브 1개, 치명적 약점 1개
+- 장착 아이템 3개 (내가 실제로 쓰는 도구에서)
+
+기존 게임이나 작품의 캐릭터, 로고, 화풍을 따라 하지 말고 새로 디자인한 캐릭터로 만들어. 이미지를 만들 수 없으면 텍스트 카드로 줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p22" data-cat="picture">
+  <h3>올해의 나 포스터</h3>
+  <p class="card-desc">내 1년을 영화제 포스터 한 장으로.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span><span class="tag tag--img">이미지 생성</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p22-t" data-title="올해의 나 포스터">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p22-t" tabindex="0">올해의 나를 주제로 가상의 독립영화 포스터를 한 장 만들어줘.
+
+- 올해 내 대화의 분위기에 맞는 장르를 네가 정해.
+- 제목과 한 줄 카피는 한글로. 한글이 깨지면 글자 없이 그림만 만들고 제목과 카피는 글로 따로 써.
+- 실존 영화, 배우, 캐릭터를 따라 하지 마. 사람 얼굴은 정면으로 그리지 마.
+
+포스터 아래에 왜 이 장르와 제목을 골랐는지 세 줄로 설명해줘.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="what-if" data-group="what-if">
+  <header class="group-head"><h2>엉뚱한 상상</h2><p>나를 전혀 다른 형식에 넣어 봅니다. <span class="num">7개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p23" data-cat="what-if">
+  <h3>내 인생이 영화라면</h3>
+  <p class="card-desc">장르, 시놉시스, 예고편 내레이션까지.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p23-t" data-title="내 인생이 영화라면">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p23-t" tabindex="0">네가 아는 나를 주인공으로 가상의 영화 기획안을 써줘.
+
+- 제목과 장르
+- 시놉시스 다섯 문장
+- 1막, 2막, 3막 요약 (지금의 나는 몇 막쯤인지 표시)
+- 예고편 내레이션 네 줄
+- 관객 한 줄 평 3개 (호평 2, 혹평 1)
+
+실존 배우나 실제 영화는 언급하지 마. SNS에 공유할 수 있게 실명, 연락처, 민감한 개인정보는 빼줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p24" data-cat="what-if">
+  <h3>나에 대한 백과사전 문서</h3>
+  <p class="card-desc">개요, 특징, 논란, 여담까지 갖춘 위키 스타일 문서.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p24-t" data-title="나에 대한 백과사전 문서">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p24-t" tabindex="0">나를 주제로 한 온라인 백과사전 문서를 써줘. 위키 특유의 건조하고 살짝 비꼬는 문체로.
+
+목차: 1. 개요 / 2. 생애와 활동 / 3. 특징 / 4. 주요 프로젝트 / 5. 논란 및 사건사고 / 6. 어록 / 7. 여담
+
+- '논란'은 실제로 내가 벌인 삽질이나 미룬 일을 웃기게 써.
+- '어록'은 내가 실제로 자주 한 말에서만 골라.
+- 실명 대신 '이 문서의 주인공'이라고 써. SNS에 공유할 수 있게 실명, 연락처, 민감한 개인정보는 빼줘.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p25" data-cat="what-if">
+  <h3>AI가 쓴 내 생활기록부</h3>
+  <p class="card-desc">행동특성 및 종합의견, 그 말투 그대로.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p25-t" data-title="AI가 쓴 내 생활기록부">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p25-t" tabindex="0">네가 담임 선생님이라고 생각하고 나의 생활기록부 '행동특성 및 종합의견'을 써줘.
+
+- 실제 생활기록부처럼 &quot;~함&quot;, &quot;~임&quot;으로 끝나는 문체로 500자 안팎.
+- 내 대화에서 드러난 구체적인 행동을 근거로 써.
+- 좋은 말만 쓰지 말고 선생님 특유의 돌려 말하는 지적도 두 군데 넣어.
+
+그 아래에 '선생님이 차마 적지 못한 한마디'를 한 줄로 덧붙여줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p26" data-cat="what-if">
+  <h3>나를 식당 메뉴판으로</h3>
+  <p class="card-desc">내 성격과 습관이 메뉴가 된 가게.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p26-t" data-title="나를 식당 메뉴판으로">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p26-t" tabindex="0">내가 식당이라면 어떤 메뉴판이 나올지 만들어줘.
+
+- 가게 이름과 한 줄 소개
+- 대표 메뉴 3개, 사이드 3개, 계절 한정 1개, 품절 메뉴 1개
+- 메뉴마다 가격과 설명 한 줄. 내 실제 성격, 습관, 요즘 하는 일에서 가져와.
+- 맨 아래에 원산지 표기와 영업시간, 손님 주의사항
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p27" data-cat="what-if">
+  <h3>조선시대에 태어났다면</h3>
+  <p class="card-desc">내 기질로 추리한 조선시대 직업과 하루.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p27-t" data-title="조선시대에 태어났다면">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p27-t" tabindex="0">내가 조선시대에 태어났다면 무슨 일을 하고 있었을지, 나와의 대화에서 드러난 기질과 관심사를 근거로 추리해줘.
+
+- 가장 어울리는 직업 하나와 이유 세 가지
+- 그 시절 나의 하루 일과
+- 주변에서 나를 두고 했을 법한 뒷말 두 줄
+- 실록에 한 줄 남는다면 어떤 문장일지
+
+재미로 쓰되 직업과 생활상은 실제 조선시대에 있을 법하게 써줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p28" data-cat="what-if">
+  <h3>나의 올해 플레이리스트</h3>
+  <p class="card-desc">실제 노래 없이, 가상의 곡 제목으로 만든 트랙리스트.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p28-t" data-title="나의 올해 플레이리스트">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p28-t" tabindex="0">올해의 나를 한 장의 앨범으로 만든다면 어떤 트랙리스트가 나올지 써줘.
+
+- 앨범 제목과 한 줄 소개
+- 10곡. 곡 제목은 전부 네가 새로 지어. 실제 노래나 가수는 쓰지 마.
+- 곡마다 장르와 &quot;이 곡이 담은 나의 순간&quot;을 한 줄씩.
+- 타이틀곡과 숨은 명곡을 하나씩 표시해.
+
+확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p29" data-cat="what-if">
+  <h3>내 별명 짓기</h3>
+  <p class="card-desc">아는 걸 근거로 지은 별명 후보 다섯 개.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p29-t" data-title="내 별명 짓기">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p29-t" tabindex="0">네가 나에 대해 아는 것을 바탕으로 재미있는 별명 후보 5개를 지어줘.
+
+- 별명마다 그렇게 지은 이유를 한 줄로.
+- 다섯 개 중 네가 가장 미는 별명 하나를 고르고 이유를 말해줘.
+- 놀림이 지나친 별명은 빼.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="next" data-group="next">
+  <header class="group-head"><h2>내년 설계</h2><p>돌아본 김에 다음 걸음을 정합니다. <span class="num">5개</span></p></header>
+  <ul class="grid">
+<li class="card" id="p30" data-cat="next">
+  <h3>5년 뒤의 내가 보낸 편지</h3>
+  <p class="card-desc">지금의 나를 아는 미래의 내가 쓰는 편지.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p30-t" data-title="5년 뒤의 내가 보낸 편지">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p30-t" tabindex="0">5년 뒤의 내가 지금의 나에게 보내는 편지를 써줘. 네가 아는 내 상황, 고민, 벌여 놓은 일을 바탕으로.
+
+- 미래의 내가 지금의 나에게 고마워하는 것 한 가지
+- 그때 그만둬서 다행이었다고 말하는 것 한 가지
+- 지금 당장 시작하라고 재촉하는 것 한 가지
+- 걱정하지 않아도 된다고 말해 주는 것 한 가지
+
+예언처럼 단정하지 말고 &quot;이렇게 흘러왔다면&quot;이라는 가정으로 써. 편지 길이는 600자 안팎.</pre></details>
+  </div>
+</li>
+<li class="card" id="p31" data-cat="next">
+  <h3>미래의 나에게 던질 질문 5개</h3>
+  <p class="card-desc">1년 뒤에 다시 꺼내 볼 질문을 만들어 둡니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p31-t" data-title="미래의 나에게 던질 질문 5개">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p31-t" tabindex="0">네가 나에 대해 아는 것을 바탕으로, 1년 뒤의 내가 답해야 할 질문 5개를 만들어줘.
+
+- 누구에게나 물을 수 있는 질문 말고 내 상황에만 맞는 질문으로.
+- 예, 아니오로 답할 수 있게 구체적으로.
+- 질문마다 왜 이걸 물어야 하는지 한 줄.
+
+마지막에 &quot;이 질문들을 1년 뒤에 다시 붙여넣으세요&quot;라는 안내와 함께 오늘 날짜를 적어줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p32" data-cat="next">
+  <h3>내년에 안 할 일 목록</h3>
+  <p class="card-desc">할 일 대신 그만둘 일을 정합니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p32-t" data-title="내년에 안 할 일 목록">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p32-t" tabindex="0">나와의 대화를 바탕으로 내년의 '안 할 일 목록'을 만들어줘.
+
+- 내 시간과 에너지를 가장 많이 새게 하는 것 5가지
+- 항목마다 그렇게 본 근거와, 그만뒀을 때 생기는 여유
+- 5가지 중 딱 하나만 고른다면 무엇인지와 그 이유
+
+듣기 좋은 말 대신 실제로 내가 반복한 패턴을 근거로 써. 확인할 수 없는 내용은 지어내지 말고, 근거가 부족하면 부족하다고 말해줘.</pre></details>
+  </div>
+</li>
+<li class="card" id="p33" data-cat="next">
+  <h3>내게 맞는 작은 습관 하나</h3>
+  <p class="card-desc">거창한 계획 대신 하루 5분짜리 하나만.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p33-t" data-title="내게 맞는 작은 습관 하나">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p33-t" tabindex="0">네가 나에 대해 아는 것을 바탕으로, 내 일상에 더하면 좋을 작고 의미 있는 습관을 딱 하나만 제안해줘.
+
+- 하루 5분 안에 끝나는 것
+- 왜 다른 습관이 아니라 이것인지, 내 패턴을 근거로 설명
+- 언제, 어디서, 무엇 다음에 할지 구체적으로
+- 내가 이 습관을 그만두게 될 가장 유력한 이유와 대비책</pre></details>
+  </div>
+</li>
+<li class="card" id="p34" data-cat="next">
+  <h3>꿈꾸는 하루 역산하기</h3>
+  <p class="card-desc">내가 바라는 하루를 그리고 거기까지의 길을 거꾸로 짚습니다.</p>
+  <p class="tags"><span class="tag">대화 기록 필요</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p34-t" data-title="꿈꾸는 하루 역산하기">복사하기</button>
+    <details><summary>프롬프트 보기</summary><pre id="p34-t" tabindex="0">우리 대화를 바탕으로, 내가 꿈꾸는 삶의 평범한 하루가 어떤 모습일지 아침부터 밤까지 그려줘.
+
+그다음 지금의 나에서 그 하루까지 가는 길을 거꾸로 짚어줘.
+1. 지금과 가장 크게 다른 점 3가지
+2. 차이마다 이번 달에 할 수 있는 첫걸음
+3. 내가 이미 하고 있는데 모르고 있는 것
+
+내가 말한 적 없는 바람을 네 마음대로 넣지는 마.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+  </div>
+</section>
+
+<style>
+.tips { margin-top: var(--space-3xl); padding-block: var(--space-3xl); background: var(--color-ink); color: var(--color-paper); }
+.tips-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.tips dl { margin: 0; display: grid; gap: var(--space-lg); }
+.tips dt { font-weight: 800; font-size: var(--text-lg); }
+.tips dd { margin: var(--space-2xs) 0 0; color: var(--color-rule); max-width: 52ch; }
+.tips-row { padding-bottom: var(--space-lg); border-bottom: var(--rule-bar) dashed var(--color-ink-2); }
+.tips-row:last-child { border-bottom: 0; padding-bottom: 0; }
+@media (max-width: 60rem) { .tips-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } }
+</style>
+<section class="tips">
+  <div class="container tips-grid">
+    <h2>결과가 밋밋하다면</h2>
+    <dl>
+      <div class="tips-row"><dt>기억과 대화 기록 참조를 켜세요</dt><dd>대부분의 프롬프트는 AI가 지난 대화를 볼 수 있어야 재미있습니다. 설정에서 메모리나 대화 기록 참조가 꺼져 있으면 누구에게나 할 법한 말만 돌아옵니다.</dd></div>
+      <div class="tips-row"><dt>가장 오래 쓴 AI에서 해 보세요</dt><dd>쌓인 대화가 많을수록 구체적인 답이 나옵니다. 막 쓰기 시작한 곳이라면 자기소개를 몇 줄 붙여 함께 보내세요.</dd></div>
+      <div class="tips-row"><dt>한 번 더 시키세요</dt><dd>"더 구체적으로", "근거가 된 대화를 같이 알려줘" 한 줄이면 두 번째 결과가 훨씬 좋아집니다.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<style>
+.foot { padding-block: var(--space-2xl); display: grid; gap: var(--space-md); }
+.foot .wordmark { font-size: var(--text-2xl); }
+.foot p { color: var(--color-muted); font-size: var(--text-sm); }
+.toast { position: fixed; left: 50%; bottom: var(--space-lg); z-index: var(--z-toast); translate: -50% 140%; max-width: calc(100% - 32px); padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-pill); border: 4px solid var(--color-white); background: var(--color-ink); color: var(--color-paper); font-weight: 700; box-shadow: var(--shadow-card); transition: translate var(--dur-short) var(--ease-out); pointer-events: none; }
+.toast.is-on { translate: -50% 0; }
+</style>
+<footer class="container foot">
+  <a class="wordmark" href="#top">프롬프트 서랍</a>
+  <p>이 페이지는 프롬프트를 복사만 합니다. 붙여넣은 내용과 결과는 각자 쓰는 AI 서비스에 남습니다.</p>
+  <p>AI가 내놓는 분석은 재미로 보는 것이며 심리 검사나 진단이 아닙니다.</p>
+  <p><a href="/prompts/">Read in English</a></p>
+</footer>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+
+<script>
+(() => {
+  const toast = document.getElementById('toast');
+  let tId;
+  const say = (msg) => { toast.textContent = msg; toast.classList.add('is-on'); clearTimeout(tId); tId = setTimeout(() => toast.classList.remove('is-on'), 2400); };
+
+  const copyText = async (text) => {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand('copy'); ta.remove(); return ok;
+    } catch (e) { return false; }
+  };
+
+  const copyFrom = async (btn) => {
+    const src = document.getElementById(btn.dataset.copy);
+    if (!src) return false;
+    const ok = await copyText(src.textContent);
+    if (ok) {
+      const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+      btn.textContent = '복사됨'; btn.dataset.done = '';
+      setTimeout(() => { btn.textContent = label; delete btn.dataset.done; }, 1600);
+      say('"' + btn.dataset.title + '" 복사 완료. AI 대화창에 붙여넣으세요.');
+    } else {
+      const d = src.closest('details'); if (d) d.open = true;
+      say('자동 복사가 막혀 있습니다. 펼쳐진 프롬프트를 직접 선택해 복사하세요.');
+    }
+    return ok;
+  };
+
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-copy]');
+    if (b) copyFrom(b);
+  });
+
+  const groups = [...document.querySelectorAll('[data-group]')];
+  const chips = [...document.querySelectorAll('.chip')];
+  const setFilter = (f) => {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === f)));
+    groups.forEach((g) => { g.hidden = f !== 'all' && g.dataset.group !== f; });
+  };
+  chips.forEach((c) => c.addEventListener('click', () => {
+    setFilter(c.dataset.filter);
+    document.getElementById('library').scrollIntoView({ block: 'start' });
+  }));
+
+  document.getElementById('random').addEventListener('click', async () => {
+    const cards = [...document.querySelectorAll('.card')];
+    const card = cards[Math.floor(Math.random() * cards.length)];
+    setFilter('all');
+    await copyFrom(card.querySelector('[data-copy]'));
+    card.scrollIntoView({ block: 'center' });
+    card.classList.add('is-picked');
+    setTimeout(() => card.classList.remove('is-picked'), 2200);
+  });
+})();
+</script>
+</body>
+</html>

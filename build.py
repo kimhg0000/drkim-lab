@@ -462,6 +462,7 @@ def site_header(root, active=""):
         naver("category/psychology/", "Psychology"),
         naver("category/korea-travel/", "Korea Travel"),
         naver("category/korean-food/", "Korean Food"),
+        naver("prompts/", "Prompts"),
         naver("about/", "About"),
     ]
     return f"""<header class="site-head" id="site-head">
@@ -1392,6 +1393,10 @@ def build_sitemap(posts):
         (SITE["url"] + "/contact/", dt.date.today(), "yearly", "0.3"),
         (SITE["url"] + "/privacy/", dt.date.today(), "yearly", "0.3"),
     ]
+    # Hand-built standalone pages kept in static/ (copied verbatim by copy_static()).
+    for rel in sorted(p.parent.relative_to(ROOT / "static").as_posix()
+                      for p in (ROOT / "static").rglob("index.html")):
+        urls.append((f"{SITE['url']}/{rel}/", dt.date.today(), "monthly", "0.7"))
     for c in CATEGORIES:
         urls.append((f"{SITE['url']}/category/{c['slug']}/", dt.date.today(), "weekly", "0.6"))
     for p in posts:
@@ -1459,6 +1464,15 @@ def copy_assets():
     if target.exists():
         shutil.rmtree(target)
     shutil.copytree(ROOT / "assets", target, ignore=shutil.ignore_patterns(".DS_Store"))
+
+
+def copy_static():
+    """Copy static/ verbatim into the build: standalone pages that do not use
+    the blog shell (the prompt library at /prompts/ and /ko/prompts/)."""
+    src = ROOT / "static"
+    if src.exists():
+        shutil.copytree(src, OUT, dirs_exist_ok=True,
+                        ignore=shutil.ignore_patterns(".DS_Store"))
 
 
 def markdown_docs():
@@ -1563,6 +1577,7 @@ def main():
     write("CNAME", SITE["domain"] + "\n")
     write(".nojekyll", "")
     copy_assets()
+    copy_static()
     # Written after copy_assets(), which wipes and re-copies docs/assets.
     write("assets/img/favicon.svg", FAVICON)
     (OUT / "assets" / "img" / "og-default.svg").write_text(OG_DEFAULT, encoding="utf-8")

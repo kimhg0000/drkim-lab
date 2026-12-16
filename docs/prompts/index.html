@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Prompt Drawer</title>
+<meta name="description" content="Copy-and-paste prompts that make your AI tell you about yourself: a year-end letter, the AI receipt, a roast, a user manual for you.">
+<link rel="canonical" href="https://deskinkorea.com/prompts/">
+<link rel="alternate" hreflang="en" href="https://deskinkorea.com/prompts/">
+<link rel="alternate" hreflang="ko" href="https://deskinkorea.com/ko/prompts/">
+<link rel="alternate" hreflang="x-default" href="https://deskinkorea.com/prompts/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Prompt Drawer">
+<meta property="og:description" content="Copy-and-paste prompts that make your AI tell you about yourself: a year-end letter, the AI receipt, a roast, a user manual for you.">
+<meta property="og:url" content="https://deskinkorea.com/prompts/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Sofia+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Index-First · genre: playful · theme: Sticker (deal 2/3, seed fun-copy-paste-prompt-collection-7379·5327a7d6·2026-12-16·r0) · job: try · draw: manual
+ * hero: Stage · nav: edge-aligned wordmark and one action · footer: mast · imagery: none, fills carry the page · signature: one button copies a random prompt · sticker: sheet
+ * axes: light/display-heavy/chromatic-magenta · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, the library is one card grid by nature so groups, bands and tilted steps break the rhythm */
+/* waive 58: a prompt library is read as an index; prompt bodies stay folded until opened */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1240px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(95.7% 0.013 82); --color-paper-2: oklch(92.8% 0.021 79); --color-paper-3: oklch(99.4% 0.007 89);
+  --color-ink: oklch(21% 0.011 81); --color-ink-2: oklch(30% 0.013 78); --color-muted: oklch(50% 0.017 64);
+  --color-rule: oklch(89.7% 0.02 80); --color-white: oklch(99.5% 0.003 82);
+  --color-accent: oklch(56% 0.225 2); --color-accent-deep: oklch(49% 0.205 2); --color-accent-2: oklch(87.6% 0.179 119); --color-slot: oklch(95% 0.021 355);
+  --color-accent-ink: oklch(99.5% 0.003 82); --color-focus: oklch(56% 0.225 2);
+  --font-display: "Bowlby One SC", "Sofia Sans", sans-serif; --font-body: "Sofia Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Sofia Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 18px; --radius-pill: 999px; --rule-hair: 1px; --rule-bar: 2px;
+  --shadow-card: 5px 6px 0 var(--color-ink); --shadow-press: 1px 1px 0 var(--color-ink);
+  --tracking-display: 0.005em; --display-weight: 900;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: var(--color-accent-2); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: natural vib=15 con=5 */
+[data-slot] > img { filter: saturate(1.08) contrast(1.05); }
+
+html { scroll-behavior: smooth; }
+body { word-break: keep-all; }
+h1, h2 { letter-spacing: var(--tracking-display); line-height: 1.04; }
+h1 { font-size: min(var(--text-display), 4.5rem); }
+h2 { font-size: min(var(--text-section), 2.75rem); }
+.num { font-family: var(--font-display); font-weight: 400; font-variant-numeric: tabular-nums; }
+h3, .stage-card h2 { font-family: var(--font-body); font-weight: 800; letter-spacing: -0.01em; }
+
+/* controls */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-weight: 700; font-size: var(--text-md); color: var(--color-ink); background: transparent; box-shadow: inset 0 0 0 2px var(--color-ink); text-decoration: none; cursor: pointer; transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-paper-2); }
+.btn:active { translate: 0 1px; }
+.btn--primary, .btn--copy { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 0 0 5px var(--color-white), var(--shadow-card); }
+.btn--primary:hover, .btn--copy:hover { background: var(--color-accent-deep); translate: 0 -2px; }
+.btn--primary:active, .btn--copy:active { translate: 4px 5px; box-shadow: 0 0 0 5px var(--color-white), var(--shadow-press); }
+.btn--copy[data-done] { background: var(--color-ink); }
+.btn:focus-visible, .chip:focus-visible, summary:focus-visible, pre:focus-visible, a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+</style>
+</head>
+<body>
+
+<style>
+.nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); padding-block: var(--space-md); }
+.wordmark { font-family: var(--font-display); font-weight: 900; font-size: var(--text-lg); text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: var(--space-lg); }
+.nav-links a { font-weight: 600; font-size: var(--text-sm); text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 2px; }
+</style>
+<header class="container nav">
+  <a class="wordmark" href="#top">The Prompt Drawer</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#library">All prompts</a>
+    <a href="/">Desk in Korea</a>
+  </nav>
+</header>
+
+<style>
+.hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; padding-block: var(--space-xl) var(--space-3xl); }
+.hero-copy { display: grid; gap: var(--space-lg); justify-items: start; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-lg); margin-top: var(--space-xs); }
+.stage { position: relative; min-height: 470px; }
+.diecut { border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.stage-count { position: absolute; right: 0; top: 0; width: 62%; padding: var(--space-lg); background: var(--color-accent-2); rotate: 4deg; display: grid; gap: var(--space-2xs); }
+.stage-count .num { font-size: 8rem; line-height: 0.9; }
+.stage-count p { font-weight: 700; }
+.stage-card { position: absolute; left: 0; bottom: 0; width: 78%; padding: var(--space-lg); background: var(--color-paper-3); rotate: -3deg; display: grid; gap: var(--space-sm); justify-items: start; }
+.stage-card h2 { font-size: var(--text-xl); }
+.stage-card p { color: var(--color-ink-2); font-size: var(--text-sm); }
+.stage-tag { position: absolute; right: 2%; bottom: -2%; padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); font-weight: 700; font-size: var(--text-sm); rotate: 6deg; border: 4px solid var(--color-white); }
+@media (max-width: 60rem) { .hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-bottom: var(--space-2xl); } .stage { min-height: 440px; max-width: 480px; } }
+@media (max-width: 40rem) { .stage-count .num { font-size: 6rem; } .nav-links a:not(:last-child) { display: none; } }
+</style>
+<main id="top">
+<section class="container hero">
+  <div class="hero-copy">
+    <h1>Paste it. Meet yourself.</h1>
+    <p class="lead">Copy with one button. Paste into the AI you already use.</p>
+    <div class="hero-actions">
+      <button type="button" class="btn btn--primary" id="random">Copy a random one</button>
+      <a class="btn" href="#library">Browse them all</a>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="stage-count diecut"><span class="num">34</span><p>prompts in 6 themes</p></div>
+    <div class="stage-card diecut">
+      <h2>The AI receipt</h2>
+      <p>Turn everything you have ever done for me into money and print my personal AI receipt.</p>
+      <button type="button" class="btn btn--copy" data-copy="p2-t" data-title="The AI receipt">Copy this prompt</button>
+    </div>
+    <span class="stage-tag">One tap to copy</span>
+  </div>
+</section>
+
+<style>
+.how { padding-block: var(--space-2xl); border-top: var(--rule-bar) dashed var(--color-rule); }
+.steps { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.step { padding: var(--space-lg); background: var(--color-paper-3); display: grid; gap: var(--space-sm); align-content: start; }
+.step:nth-child(1) { rotate: -1.5deg; } .step:nth-child(2) { rotate: 1deg; translate: 0 10px; } .step:nth-child(3) { rotate: -0.5deg; }
+.step-n { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--color-accent-2); font-family: var(--font-display); font-size: var(--text-xl); }
+.step h3 { font-size: var(--text-lg); }
+.step p { color: var(--color-ink-2); }
+@media (max-width: 48rem) { .steps { grid-template-columns: minmax(0, 1fr); } .step:nth-child(2) { translate: 0; } }
+</style>
+<section class="container how" id="how">
+  <h2>Three steps</h2>
+  <ol class="steps">
+    <li class="step diecut"><span class="step-n">1</span><h3>Copy one you like</h3><p>The pink button on a card puts the whole prompt on your clipboard.</p></li>
+    <li class="step diecut"><span class="step-n">2</span><h3>Paste it into your AI</h3><p>ChatGPT, Claude and Gemini all work. The one you have used longest gives the best result.</p></li>
+    <li class="step diecut"><span class="step-n">3</span><h3>Save it and share it</h3><p>Before you post, check once that no real names or private details slipped in.</p></li>
+  </ol>
+</section>
+
+<style>
+.library { padding-top: var(--space-2xl); }
+.filter { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--color-paper); border-bottom: var(--rule-bar) dashed var(--color-rule); }
+.chips { display: flex; gap: var(--space-xs); overflow-x: auto; padding-block: var(--space-sm); scrollbar-width: none; }
+.chip { flex: none; min-height: 40px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: transparent; box-shadow: inset 0 0 0 2px var(--color-rule); color: var(--color-ink); font-weight: 600; font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out); }
+.chip:hover { background: var(--color-paper-2); }
+.chip[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+.chip .num { margin-left: var(--space-2xs); font-size: var(--text-xs); }
+.group { padding-block: var(--space-2xl) var(--space-lg); scroll-margin-top: var(--space-2xl); }
+.group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-xs) var(--space-lg); margin-bottom: var(--space-xl); }
+.group-head p { color: var(--color-muted); font-weight: 600; }
+.group-head .num { color: var(--color-ink); margin-left: var(--space-xs); }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: var(--space-xl) var(--space-lg); align-items: start; }
+.card { min-width: 0; padding: var(--space-lg); background: var(--color-paper-3); border: 6px solid var(--color-white); border-radius: var(--radius-card); box-shadow: var(--shadow-card); display: grid; gap: var(--space-sm); scroll-margin-top: var(--space-3xl); transition: background-color var(--dur-long) var(--ease-out); }
+.card.is-picked { background: var(--color-accent-2); }
+.card h3 { font-size: var(--text-lg); line-height: 1.25; }
+.card-desc { color: var(--color-ink-2); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.tag { padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-2); font-weight: 700; font-size: var(--text-xs); color: var(--color-ink-2); }
+.tag--img { background: var(--color-accent-2); color: var(--color-ink); }
+.card-actions { display: grid; gap: var(--space-md); justify-items: start; margin-top: var(--space-sm); }
+details { width: 100%; }
+summary { display: inline-block; cursor: pointer; font-weight: 600; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: underline; text-decoration-color: var(--color-rule); text-decoration-thickness: 2px; text-underline-offset: 0.25em; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { text-decoration-color: var(--color-accent); }
+details[open] summary { color: var(--color-ink); }
+pre { margin: var(--space-sm) 0 0; padding: var(--space-md); max-height: 300px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; font-family: var(--font-body); font-size: var(--text-sm); line-height: 1.6; background: var(--color-paper); border: var(--rule-bar) dashed var(--color-rule); border-radius: 12px; }
+</style>
+<section class="library" id="library">
+  <div class="filter">
+    <div class="container chips" role="group" aria-label="Filter by theme">
+      <button type="button" class="chip" aria-pressed="true" data-filter="all">All <span class="num">34</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="year-end">Year in review <span class="num">6</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="mirror">A manual for me <span class="num">6</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="spicy">Roast mode <span class="num">5</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="picture">Draw it <span class="num">5</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="what-if">What if <span class="num">7</span></button>
+      <button type="button" class="chip" aria-pressed="false" data-filter="next">Next year <span class="num">5</span></button>
+    </div>
+  </div>
+  <div class="container">
+<section class="group" id="year-end" data-group="year-end">
+  <header class="group-head"><h2>Year in review</h2><p>Your year, in numbers and sentences. <span class="num">6</span></p></header>
+  <ul class="grid">
+<li class="card" id="p1" data-cat="year-end">
+  <h3>A year-end letter to me</h3>
+  <p class="card-desc">Your AI reads a year of chats and writes you a letter.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p1-t" data-title="A year-end letter to me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p1-t" tabindex="0">Based on our conversations and everything you remember about me, write me a year-end letter about the year I just had.
+
+Title it &quot;💌 To you, this year. From ___&quot; and put your own name in the blank.
+
+- Mention the real things I was working on, worrying about and quietly got done.
+- Skip the generic well-wishes. Use details only I would recognize.
+- End with one line for the me of next year.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p2" data-cat="year-end">
+  <h3>The AI receipt</h3>
+  <p class="card-desc">Everything your AI did for you, billed at human rates on a paper receipt.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p2-t" data-title="The AI receipt">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p2-t" tabindex="0"># AI RECEIPT
+
+Turn everything you have ever done for me into money and print my personal &quot;AI Receipt&quot;.
+
+**1. Itemize my usage**
+
+Use this conversation plus any past conversations, saved memories and profile information you can access. Find the tasks, questions, advice, problem solving, writing, coding and learning I have asked you for.
+
+Turn each activity I would have had to pay a person or hire a professional for into a specific line item.
+
+Do not lump things into broad buckets like &quot;work&quot;, &quot;study&quot; or &quot;life&quot;. Make it obvious what I actually used you for. Include the small and silly requests too.
+
+Do not invent past conversations or usage counts you cannot verify.
+
+**2. Price each service**
+
+For each item, estimate what it would have cost in US dollars if a human had given me the same level of help.
+
+- Consider consulting fees, freelance rates, tutoring, counseling, development costs and hours of work.
+- Reflect difficulty, volume, expertise and how finished the result was.
+- For services I used repeatedly, reflect the cumulative value as far as you can verify it.
+- Never bill the same work twice.
+- Keep a real price gap between a quick question and serious expert work.
+- Do not inflate the numbers, and do not lowball them either.
+
+All amounts are hypothetical human-replacement costs, not real charges.
+
+**3. Name the items**
+
+Keep item names short, specific and funny. Let my real habits and personality show.
+
+For example:
+
+- Intro to Psychology essay support - $110.00
+- 3 a.m. life crisis counseling - $65.00
+- Emergency edit of an email to my boss - $20.00
+- Recurring debate: should I quit my job - $120.00
+- Building an app that did not exist - $950.00
+- Unlimited answers to random questions - $75.00
+
+These are only examples. Do not use any that do not match my actual history.
+
+**4. Design the receipt**
+
+Make the result an image that looks like a thermal paper receipt from a real store.
+
+- Top title: AI RECEIPT
+- Subtitle: Your AI usage, itemized
+- Issued by: the name of the AI service I am using right now
+- Date: today's date
+- A long, narrow strip of white or off-white receipt paper
+- Black ink in a monospaced receipt typeface
+- Items aligned left, prices aligned right
+- Dotted or tear-off lines between sections
+- At the bottom, the total number of items and the total value
+- The total value is the largest, boldest text on the receipt
+- At the very bottom, a barcode and a witty thank-you line based on how I use you
+- No bright colors, card layouts, illustrations or decoration
+- Make it an image I can post straight to social media
+
+Do not limit the length. The more I used you, the longer the receipt. Never shrink the text or drop items to fit one page.
+
+If you can run code, draw the receipt as a PNG or SVG whose height grows with the content so the text and amounts are exact. If you cannot, use image generation. If you cannot do that either, give me a text receipt.
+
+**5. Final rules**
+
+One look at the receipt should show how widely and deeply I use AI. Personal beats safe and bland.
+
+Since I may share it, do not show real names, contact details, account information or sensitive personal information.
+
+Check that the amounts add up, and add a small note at the bottom: &quot;Hypothetical value estimated from verifiable conversations&quot;.
+
+I do not need an explanation or an analysis.
+
+Print my AI receipt now.</pre></details>
+  </div>
+</li>
+<li class="card" id="p3" data-cat="year-end">
+  <h3>My AI year, wrapped</h3>
+  <p class="card-desc">A music-app style year-end recap of how you used your AI.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p3-t" data-title="My AI year, wrapped">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p3-t" tabindex="0">Based on our conversations this year, make my &quot;AI year in review&quot; as a set of recap cards, the way a music app does its year-end summary. One message per card.
+
+1. A one-line headline for my year
+2. The top 5 topics I kept bringing you, with a one-line comment each
+3. A name for the type of AI user I am, and what it means
+4. The most random question I asked this year
+5. The project I stayed on the longest
+6. A phrase or request habit I keep repeating
+7. One award for this year's me
+
+Each card gets a one-line title and two or three lines of text. Only mention counts or rankings you can actually see in our conversations. If you do not know the number, do not use one.
+Keep it shareable: no real names, contact details or sensitive personal information.</pre></details>
+  </div>
+</li>
+<li class="card" id="p4" data-cat="year-end">
+  <h3>The Me Awards</h3>
+  <p class="card-desc">A year-end ceremony where every category has one nominee.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p4-t" data-title="The Me Awards">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p4-t" tabindex="0">Host &quot;The Me Awards&quot; for this year, based on our conversations. I win every category.
+
+- Eight categories. Mix serious ones with silly ones: Grand Prize, Most Stubborn, Best Wasted Afternoon, Most Unexpected Question, Best Last-Minute Save.
+- For each, give a two-sentence citation grounded in something I really asked or worried about.
+- Close with a three-sentence sign-off from the host.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p5" data-cat="year-end">
+  <h3>My year in five words</h3>
+  <p class="card-desc">Shrink the year to five keywords, then pick one for next year.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p5-t" data-title="My year in five words">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p5-t" tabindex="0">Based on our conversations, sum up my year in five keywords.
+
+- For each keyword, give the reason in one sentence, tied to something I actually said or asked for.
+- After the five, suggest one word for my next year and explain why.
+- Do not pick flattering words. Pick the ones that describe this year's me most accurately.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p6" data-cat="year-end">
+  <h3>January me vs. December me</h3>
+  <p class="card-desc">How your questions changed from the start of the year to now.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p6-t" data-title="January me vs. December me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p6-t" tabindex="0">Compare the me from the oldest conversations you can see with the me from the most recent ones.
+
+1. What I mostly asked about then / what I mostly ask about now
+2. Interests that changed and interests that stayed
+3. How the way I ask has changed
+4. One paragraph on what this shift says about me
+
+Give me one table and a short commentary. If you cannot see older conversations, tell me the range you can see and compare within it.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="mirror" data-group="mirror">
+  <header class="group-head"><h2>A manual for me</h2><p>Patterns you repeat without noticing. <span class="num">6</span></p></header>
+  <ul class="grid">
+<li class="card" id="p7" data-cat="mirror">
+  <h3>One thing I don't know about myself</h3>
+  <p class="card-desc">The question that went viral. Ask for just one thing.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p7-t" data-title="One thing I don't know about myself">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p7-t" tabindex="0">From all of our interactions, tell me one thing about myself that I may not know.
+
+- Skip anything that would be true of anyone. It has to be an observation that could only come from my conversations.
+- Give two or three things I said or did that led you there.
+- Do not soften it.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p8" data-cat="mirror">
+  <h3>The user manual for me</h3>
+  <p class="card-desc">You, written up like an appliance manual.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p8-t" data-title="The user manual for me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p8-t" tabindex="0">Based on what you know about me, write &quot;The User Manual for Me&quot; in the style of a product manual.
+
+- Product overview (one-line description and key features)
+- Recommended operating conditions (when I run well)
+- Warnings (what makes me stall)
+- Common errors and how to fix them
+- How to recharge
+- What the warranty covers, and what it does not
+
+Keep the tone deadpan, but take the content from my real patterns. Keep it shareable: no real names, contact details or sensitive personal information.
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p9" data-cat="mirror">
+  <h3>Find my blind spots</h3>
+  <p class="card-desc">Three things you are too close to see.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p9-t" data-title="Find my blind spots">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p9-t" tabindex="0">Look across all our conversations and name three blind spots I have.
+
+For each one:
+1. What it is, in one sentence
+2. Your evidence (things I keep saying or choosing)
+3. What happens if I leave it alone
+4. One very small experiment I could run this week
+
+No comfort and no compliments. Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p10" data-cat="mirror">
+  <h3>What I underrate about myself</h3>
+  <p class="card-desc">Strengths you take for granted and so never count.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p10-t" data-title="What I underrate about myself">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p10-t" tabindex="0">Based on our conversations, tell me three abilities or traits I underrate in myself because I take them for granted.
+
+- Back each one with a specific moment from our chats.
+- For each, suggest one situation where that strength would matter most.
+- No empty praise. If you cannot back it up, leave it out.</pre></details>
+  </div>
+</li>
+<li class="card" id="p11" data-cat="mirror">
+  <h3>My worries on repeat</h3>
+  <p class="card-desc">The same concern you keep bringing back in new clothes.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p11-t" data-title="My worries on repeat">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p11-t" tabindex="0">Find the patterns in the worries and questions I keep bringing to you.
+
+1. Two or three themes that return in different forms
+2. For each theme, the point where I get stuck every time
+3. The real question that may be sitting underneath them
+4. One question I have not asked myself yet
+
+Do not state it as fact. Frame it as &quot;from what I can see in our conversations&quot;. No diagnoses or clinical labels.</pre></details>
+  </div>
+</li>
+<li class="card" id="p12" data-cat="mirror">
+  <h3>Critique my prompting</h3>
+  <p class="card-desc">Your habits when you talk to AI, and what to fix.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p12-t" data-title="Critique my prompting">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p12-t" tabindex="0">Analyze how I have been asking you for things and critique my prompting habits.
+
+- Three things that characterize how I usually ask
+- The habit that hurts my results most, with a real example
+- That example rewritten as a better request
+- One reusable request template made for the way I work
+
+If you cannot quote a real request of mine as an example, say so.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="spicy" data-group="spicy">
+  <header class="group-head"><h2>Roast mode</h2><p>For when you want it without the compliments. <span class="num">5</span></p></header>
+  <ul class="grid">
+<li class="card" id="p13" data-cat="spicy">
+  <h3>Roast me</h3>
+  <p class="card-desc">Everything it knows about you, used against you.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p13-t" data-title="Roast me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p13-t" tabindex="0">Based on everything you know about me, roast me. Don't hold back.
+
+- Short and sharp, like a stand-up comic. About ten lines.
+- Use my real chat habits, my recurring worries and the things I started.
+- Stay away from looks, health and family.
+- End with one line that still roots for me.</pre></details>
+  </div>
+</li>
+<li class="card" id="p14" data-cat="spicy">
+  <h3>A cold report card</h3>
+  <p class="card-desc">A letter grade per subject and a note from the teacher.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p14-t" data-title="A cold report card">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p14-t" tabindex="0">Write me a cold, honest report card for this year, based on our conversations.
+
+- Six subjects: Follow-through, Consistency, Finishing, Priorities, Self-care, Trying new things.
+- Give each a grade from A+ to F with a one-line reason.
+- Do not grade generously. If the evidence is thin, write &quot;Incomplete&quot;.
+- At the bottom, a three-sentence teacher's comment: one sentence of praise, two of hard truth.</pre></details>
+  </div>
+</li>
+<li class="card" id="p15" data-cat="spicy">
+  <h3>My book of excuses</h3>
+  <p class="card-desc">The lines you reach for when you put something off.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p15-t" data-title="My book of excuses">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p15-t" tabindex="0">From our conversations, collect the reasons I give when I delay or skip something and make &quot;My Book of Excuses&quot;.
+
+- Group them into three to five types and give each type a funny name.
+- For each type, one example close to how I really phrased it.
+- For each type, one line that shuts the excuse down.
+
+If you cannot find the evidence, do not pad it. Write only what you found.</pre></details>
+  </div>
+</li>
+<li class="card" id="p16" data-cat="spicy">
+  <h3>Started, never finished</h3>
+  <p class="card-desc">The plans you opened and then went quiet about.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p16-t" data-title="Started, never finished">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p16-t" tabindex="0">List the plans, projects and resolutions I started with you and never said I finished.
+
+One line each for:
+- What it was
+- The last status I mentioned
+- Your verdict: pick it back up / let it go quietly / spend five minutes and close it
+
+Mark anything you cannot be sure about as &quot;needs checking&quot;. End with two sentences on what this list says about me.</pre></details>
+  </div>
+</li>
+<li class="card" id="p17" data-cat="spicy">
+  <h3>My five weirdest questions</h3>
+  <p class="card-desc">The most out-of-nowhere things you ever asked your AI.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p17-t" data-title="My five weirdest questions">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p17-t" tabindex="0">Pick the five most random or embarrassing things I have ever asked you.
+
+- For each, give the question and the one-line comment you were probably thinking.
+- Keep it shareable: no real names, contact details or sensitive personal information.
+- Leave out questions about sensitive things like health, money or relationships.
+- If you remember fewer than five, list what you have.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="picture" data-group="picture">
+  <header class="group-head"><h2>Draw it</h2><p>For assistants that can generate images. <span class="num">5</span></p></header>
+  <ul class="grid">
+<li class="card" id="p18" data-cat="picture">
+  <h3>My life in one picture</h3>
+  <p class="card-desc">What your AI imagines your days look like right now.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p18-t" data-title="My life in one picture">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p18-t" tabindex="0">Based on what you know about me, draw a picture of what you think my current life looks like.
+
+- Work the things I talk about most (my work, interests, objects) naturally into the scene.
+- Do not draw my face from the front. Show me from behind, or focus on the space.
+- No real names, company names or text in the image.
+
+Then explain in five lines which elements you included and why.</pre></details>
+  </div>
+</li>
+<li class="card" id="p19" data-cat="picture">
+  <h3>Our chats, unfiltered, in one image</h3>
+  <p class="card-desc">The whole conversation history as a single honest picture.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p19-t" data-title="Our chats, unfiltered, in one image">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p19-t" tabindex="0">Based on every conversation we have had, turn it all into one image. Do not romanticize it.
+
+- Do not try to make it pretty. Capture the real mood and weight of our conversations.
+- No faces, no text, no real names.
+
+Then describe the image in one paragraph.</pre></details>
+  </div>
+</li>
+<li class="card" id="p20" data-cat="picture">
+  <h3>What is on my desk</h3>
+  <p class="card-desc">Your desk, deduced from your conversations.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p20-t" data-title="What is on my desk">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p20-t" tabindex="0">Using our conversations as clues, imagine my desk and draw it.
+
+- Top-down view.
+- Put at least seven objects on it, deduced from my work and interests.
+- No brand logos, real names or readable text.
+
+Under the image, give one line per object on why it is there.</pre></details>
+  </div>
+</li>
+<li class="card" id="p21" data-cat="picture">
+  <h3>Me as a game character card</h3>
+  <p class="card-desc">An original character card with stats, skills and a weakness.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p21-t" data-title="Me as a game character card">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p21-t" tabindex="0">Based on what you know about me, make me a game character card.
+
+- Class name, level and a one-line bio
+- Six stats (0 to 100) with a one-line reason for each
+- Three signature skills, one passive and one fatal weakness
+- Three equipped items, taken from tools I really use
+
+Design a new character. Do not imitate the characters, logos or art style of any existing game or franchise. If you cannot make images, give me a text card.</pre></details>
+  </div>
+</li>
+<li class="card" id="p22" data-cat="picture">
+  <h3>This year, the poster</h3>
+  <p class="card-desc">Your year as a film festival poster.</p>
+  <p class="tags"><span class="tag">Needs chat history</span><span class="tag tag--img">Image generation</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p22-t" data-title="This year, the poster">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p22-t" tabindex="0">Make a poster for an imaginary indie film about my year.
+
+- You choose the genre that fits the mood of our conversations this year.
+- Include a title and a one-line tagline. If the text comes out garbled, make the image without text and write the title and tagline separately.
+- Do not imitate any real film, actor or character. No faces from the front.
+
+Under the poster, explain in three lines why you chose that genre and title.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="what-if" data-group="what-if">
+  <header class="group-head"><h2>What if</h2><p>You, poured into a completely different format. <span class="num">7</span></p></header>
+  <ul class="grid">
+<li class="card" id="p23" data-cat="what-if">
+  <h3>If my life were a movie</h3>
+  <p class="card-desc">Genre, synopsis and the trailer voiceover.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p23-t" data-title="If my life were a movie">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p23-t" tabindex="0">Write a pitch for an imaginary movie starring the me you know.
+
+- Title and genre
+- A five-sentence synopsis
+- Act one, two and three in brief (mark which act I am in right now)
+- Four lines of trailer voiceover
+- Three one-line audience reviews (two raves, one pan)
+
+Do not mention real actors or real films. Keep it shareable: no real names, contact details or sensitive personal information.</pre></details>
+  </div>
+</li>
+<li class="card" id="p24" data-cat="what-if">
+  <h3>The encyclopedia entry on me</h3>
+  <p class="card-desc">Overview, career, controversies and trivia, wiki style.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p24-t" data-title="The encyclopedia entry on me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p24-t" tabindex="0">Write an online encyclopedia article about me, in that dry, faintly sarcastic wiki voice.
+
+Contents: 1. Overview / 2. Life and work / 3. Characteristics / 4. Major projects / 5. Controversies / 6. Quotes / 7. Trivia
+
+- &quot;Controversies&quot; covers my real detours and the things I put off, played for laughs.
+- &quot;Quotes&quot; only uses things I really said often.
+- Call me &quot;the subject of this article&quot; instead of using my name. Keep it shareable: no real names, contact details or sensitive personal information.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p25" data-cat="what-if">
+  <h3>My performance review, by AI</h3>
+  <p class="card-desc">The annual review, in full corporate voice.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p25-t" data-title="My performance review, by AI">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p25-t" tabindex="0">You are my manager. Write my annual performance review.
+
+- Use real corporate review language, about 200 words.
+- Ground it in specific things I did in our conversations.
+- Not all praise. Include two pieces of feedback phrased the way managers phrase them when they mean something harsher.
+
+Below it, add one line: &quot;What the manager wanted to write but didn't&quot;.</pre></details>
+  </div>
+</li>
+<li class="card" id="p26" data-cat="what-if">
+  <h3>Me as a restaurant menu</h3>
+  <p class="card-desc">A restaurant where your habits are the dishes.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p26-t" data-title="Me as a restaurant menu">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p26-t" tabindex="0">If I were a restaurant, what would the menu look like? Write it.
+
+- The restaurant's name and a one-line description
+- Three signature dishes, three sides, one seasonal special and one item that is sold out
+- A price and one line of description for each, taken from my real personality, habits and current projects
+- At the bottom: where the ingredients come from, opening hours and a notice for customers
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p27" data-cat="what-if">
+  <h3>Me, five hundred years ago</h3>
+  <p class="card-desc">Your job and your day in a medieval town.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p27-t" data-title="Me, five hundred years ago">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p27-t" tabindex="0">If I had been born in a medieval town five hundred years ago, what would I be doing? Work it out from the temperament and interests that show in our conversations.
+
+- The one job that fits me best, and three reasons
+- My daily routine back then
+- Two lines of what the neighbors would say behind my back
+- The single sentence the town chronicle would record about me
+
+Keep it fun, but make the job and daily life plausible for the period.</pre></details>
+  </div>
+</li>
+<li class="card" id="p28" data-cat="what-if">
+  <h3>This year's album</h3>
+  <p class="card-desc">A tracklist of made-up song titles. No real songs.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p28-t" data-title="This year's album">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p28-t" tabindex="0">If this year's me were an album, what would the tracklist be?
+
+- Album title and a one-line description
+- Ten tracks. Invent every title. No real songs or artists.
+- For each track, a genre and one line on &quot;the moment of mine this track holds&quot;.
+- Mark one lead single and one hidden gem.
+
+Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p29" data-cat="what-if">
+  <h3>Give me a nickname</h3>
+  <p class="card-desc">Five candidates, each with a reason.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p29-t" data-title="Give me a nickname">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p29-t" tabindex="0">Based on what you know about me, come up with five fun nicknames.
+
+- One line on the reasoning for each.
+- Pick the one you would push for and tell me why.
+- Nothing mean.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+<section class="group" id="next" data-group="next">
+  <header class="group-head"><h2>Next year</h2><p>You looked back. Now pick the next step. <span class="num">5</span></p></header>
+  <ul class="grid">
+<li class="card" id="p30" data-cat="next">
+  <h3>A letter from me, five years on</h3>
+  <p class="card-desc">Written by a future you who knows your present.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p30-t" data-title="A letter from me, five years on">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p30-t" tabindex="0">Write a letter from me five years from now to me today, based on what you know of my situation, my worries and the things I have started.
+
+- One thing the future me thanks me for
+- One thing they are glad I quit
+- One thing they urge me to start right now
+- One thing they tell me not to worry about
+
+Do not write it as prophecy. Frame it as &quot;if things went this way&quot;. About 300 words.</pre></details>
+  </div>
+</li>
+<li class="card" id="p31" data-cat="next">
+  <h3>Five questions for future me</h3>
+  <p class="card-desc">Questions to paste back in a year from now.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p31-t" data-title="Five questions for future me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p31-t" tabindex="0">Based on everything you know about me, write five questions for the me of one year from now.
+
+- Not questions you could ask anyone. They should only fit my situation.
+- Specific enough to answer yes or no.
+- One line each on why it needs asking.
+
+End with today's date and the note &quot;Paste these questions back in one year.&quot;</pre></details>
+  </div>
+</li>
+<li class="card" id="p32" data-cat="next">
+  <h3>My not-to-do list</h3>
+  <p class="card-desc">Decide what to stop instead of what to start.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p32-t" data-title="My not-to-do list">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p32-t" tabindex="0">Based on our conversations, write my not-to-do list for next year.
+
+- The five things that drain the most of my time and energy
+- For each, your evidence and what I would get back by stopping
+- If I could drop only one, which one and why
+
+Ground it in patterns I really repeat, not in what sounds nice. Don't make anything up. If you don't have enough to go on, say so.</pre></details>
+  </div>
+</li>
+<li class="card" id="p33" data-cat="next">
+  <h3>One small habit for me</h3>
+  <p class="card-desc">One five-minute habit instead of a grand plan.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p33-t" data-title="One small habit for me">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p33-t" tabindex="0">Based on what you know about me, suggest one small, meaningful habit to add to my daily routine. Only one.
+
+- It takes five minutes or less a day
+- Why this habit and not another, based on my patterns
+- Exactly when, where and after what I should do it
+- The most likely reason I will drop it, and how to head that off</pre></details>
+  </div>
+</li>
+<li class="card" id="p34" data-cat="next">
+  <h3>My dream day, worked backwards</h3>
+  <p class="card-desc">Picture the day you want, then trace the road back to today.</p>
+  <p class="tags"><span class="tag">Needs chat history</span></p>
+  <div class="card-actions">
+    <button type="button" class="btn btn--copy" data-copy="p34-t" data-title="My dream day, worked backwards">Copy prompt</button>
+    <details><summary>Read the prompt</summary><pre id="p34-t" tabindex="0">Based on our conversations, describe an ordinary day in my dream life, from morning to night.
+
+Then trace the path backwards from that day to where I am now.
+1. The three biggest differences from today
+2. For each, a first step I can take this month
+3. Something I am already doing without realizing it counts
+
+Do not add wishes I never mentioned.</pre></details>
+  </div>
+</li>
+  </ul>
+</section>
+  </div>
+</section>
+
+<style>
+.tips { margin-top: var(--space-3xl); padding-block: var(--space-3xl); background: var(--color-ink); color: var(--color-paper); }
+.tips-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.tips dl { margin: 0; display: grid; gap: var(--space-lg); }
+.tips dt { font-weight: 800; font-size: var(--text-lg); }
+.tips dd { margin: var(--space-2xs) 0 0; color: var(--color-rule); max-width: 52ch; }
+.tips-row { padding-bottom: var(--space-lg); border-bottom: var(--rule-bar) dashed var(--color-ink-2); }
+.tips-row:last-child { border-bottom: 0; padding-bottom: 0; }
+@media (max-width: 60rem) { .tips-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } }
+</style>
+<section class="tips">
+  <div class="container tips-grid">
+    <h2>If the result feels flat</h2>
+    <dl>
+      <div class="tips-row"><dt>Turn on memory and chat history</dt><dd>Most of these only work when your AI can see past conversations. With memory or chat history switched off in settings, you get answers that would fit anyone.</dd></div>
+      <div class="tips-row"><dt>Use the AI you have used longest</dt><dd>More history means more specific answers. On a fresh account, add a few lines about yourself to the prompt.</dd></div>
+      <div class="tips-row"><dt>Ask a second time</dt><dd>One more line, such as "be more specific" or "show me which conversations you based that on", makes the second answer much better.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<style>
+.foot { padding-block: var(--space-2xl); display: grid; gap: var(--space-md); }
+.foot .wordmark { font-size: var(--text-2xl); }
+.foot p { color: var(--color-muted); font-size: var(--text-sm); }
+.toast { position: fixed; left: 50%; bottom: var(--space-lg); z-index: var(--z-toast); translate: -50% 140%; max-width: calc(100% - 32px); padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-pill); border: 4px solid var(--color-white); background: var(--color-ink); color: var(--color-paper); font-weight: 700; box-shadow: var(--shadow-card); transition: translate var(--dur-short) var(--ease-out); pointer-events: none; }
+.toast.is-on { translate: -50% 0; }
+</style>
+<footer class="container foot">
+  <a class="wordmark" href="/">Desk in Korea</a>
+  <p>This page only copies prompts. What you paste and what comes back stay with the AI service you use.</p>
+  <p>What your AI says about you is for fun. It is not a psychological test or a diagnosis.</p>
+  <p><a href="/ko/prompts/">한국어로 보기</a></p>
+</footer>
+<div class="toast" role="status" aria-live="polite" id="toast"></div>
+
+<script>
+(() => {
+  const toast = document.getElementById('toast');
+  let tId;
+  const say = (msg) => { toast.textContent = msg; toast.classList.add('is-on'); clearTimeout(tId); tId = setTimeout(() => toast.classList.remove('is-on'), 2400); };
+
+  const copyText = async (text) => {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand('copy'); ta.remove(); return ok;
+    } catch (e) { return false; }
+  };
+
+  const copyFrom = async (btn) => {
+    const src = document.getElementById(btn.dataset.copy);
+    if (!src) return false;
+    const ok = await copyText(src.textContent);
+    if (ok) {
+      const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+      btn.textContent = 'Copied'; btn.dataset.done = '';
+      setTimeout(() => { btn.textContent = label; delete btn.dataset.done; }, 1600);
+      say('"' + btn.dataset.title + '" copied. Paste it into your AI chat.');
+    } else {
+      const d = src.closest('details'); if (d) d.open = true;
+      say('Copying is blocked here. Select the opened prompt and copy it by hand.');
+    }
+    return ok;
+  };
+
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-copy]');
+    if (b) copyFrom(b);
+  });
+
+  const groups = [...document.querySelectorAll('[data-group]')];
+  const chips = [...document.querySelectorAll('.chip')];
+  const setFilter = (f) => {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === f)));
+    groups.forEach((g) => { g.hidden = f !== 'all' && g.dataset.group !== f; });
+  };
+  chips.forEach((c) => c.addEventListener('click', () => {
+    setFilter(c.dataset.filter);
+    document.getElementById('library').scrollIntoView({ block: 'start' });
+  }));
+
+  document.getElementById('random').addEventListener('click', async () => {
+    const cards = [...document.querySelectorAll('.card')];
+    const card = cards[Math.floor(Math.random() * cards.length)];
+    setFilter('all');
+    await copyFrom(card.querySelector('[data-copy]'));
+    card.scrollIntoView({ block: 'center' });
+    card.classList.add('is-picked');
+    setTimeout(() => card.classList.remove('is-picked'), 2200);
+  });
+})();
+</script>
+</body>
+</html>

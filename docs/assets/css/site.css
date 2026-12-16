@@ -1056,3 +1056,10 @@ html[data-theme="dark"] .search-scrim{background:rgba(0,0,0,.62);}
   .prose h2{page-break-after:avoid;}
   .code-block{break-inside:avoid;}
 }
+
+/* Eight nav links: keep the header on one line between the tablet wrap and wide desktop. */
+@media (min-width:881px) and (max-width:1120px){
+  .site-nav{gap:12px;margin-left:0;}
+  .nav-link{font-size:12px;}
+  .tool-search .tool-text,.tool-search kbd{display:none;}
+}
