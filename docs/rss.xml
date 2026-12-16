@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:10:21 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Moderation: For Whom Does the Effect Hold?</title>
+      <link>https://deskinkorea.com/posts/stat-16-moderation/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-16-moderation/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>An interaction term tests whether the slope of X on Y changes with W. Centre the variables, add the product, read ΔR², and probe the slope across groups or at −1SD, the mean and +1SD.</description>
+    </item>
     <item>
       <title>I put the 34 AI prompts I actually use on one page</title>
       <link>https://deskinkorea.com/posts/prompt-drawer/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Food</category>
       <description>A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.</description>
-    </item>
-    <item>
-      <title>Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake</title>
-      <link>https://deskinkorea.com/posts/food-02-dakdonggari-suseong-lake/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/food-02-dakdonggari-suseong-lake/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Food</category>
-      <description>Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.</description>
     </item>
   </channel>
 </rss>

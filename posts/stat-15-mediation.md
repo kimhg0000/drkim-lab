@@ -143,7 +143,7 @@ If your journal prefers standardised coefficients, the same model gives a = −.
 
 Mediation is not one more test to learn. It is the step that turns a result into an explanation: three paths, four numbers, one multiplication.
 
-Part 16 turns to moderation, which asks a different question about the same bridge. Not whether people cross it, but for whom it is wide and for whom it is narrow.
+Part 16 turns to [moderation]({{ROOT}}posts/stat-16-moderation/), which asks a different question about the same bridge. Not whether people cross it, but for whom it is wide and for whom it is narrow.
 
 > **1.** The indirect effect is the share of X's effect that travels through M, computed as a × b, and the total effect splits exactly into the direct effect and that product.
 >
