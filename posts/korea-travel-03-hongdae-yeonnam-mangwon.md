@@ -22,7 +22,7 @@ I live in Daegu, so I arrive as a domestic traveller: Naver Map open, T-money in
 
 ## Which exit, and why it matters
 
-Three companies built these exits twenty-six years apart, which is why they feel so far apart. Exits 1, 2, 8 and 9 are Seoul Metro, on Line 2. Exits 3, 4 and 5 are the Airport Railroad. Exits 6 and 7 are Korail, for the Gyeongui-Jungang Line.
+Three companies built these exits across twenty-eight years, which is why they feel so far apart. Exits 1, 2, 8 and 9 are Seoul Metro, on Line 2. Exits 3, 4 and 5 are the Airport Railroad. Exits 6 and 7 are Korail, for the Gyeongui-Jungang Line.
 
 | Exit | What it serves | Walk |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Three companies built these exits twenty-six years apart, which is why they feel
 
 ## Yeonnam: 1.2 km of what the railway left
 
-The Gyeongui Line ran at street level until it went underground. What stayed is a strip 1,268 metres long and 10 to 60 metres wide, opened in June 2015, with the old rails still in the paving and a stream beside the path for 860 metres. The full park is 6.3 km; this is the section people mean by Yeontral Park.
+The Gyeongui Line ran at street level until it went underground. What stayed is a strip 1,268 metres long and 10 to 60 metres wide, opened in June 2015, with the old rails still in the paving and a stream beside the path for 860 metres. The full park is 6.3 km; this is the section people call Yeontral Park.
 <figure>
   <img src="{{ROOT}}assets/img/korea-travel/kt03-02-yeontral-park.jpg" alt="A water channel beside the walkway, with cafe buildings along the park in Yeonnam-dong" width="1600" height="1067" loading="lazy">
   <figcaption>The Yeonnam section of the Gyeongui Line Forest Park: 1,268 m of path, a shallow channel, cafes either side. Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1.</figcaption>
