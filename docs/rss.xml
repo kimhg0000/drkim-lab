@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:24:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:42:21 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Thirty-four prompts on one page: the drawer where I keep the ones I actually use</title>
+      <link>https://deskinkorea.com/posts/prompt-drawer/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/prompt-drawer/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>The prompts I reuse were scattered across chat logs, notes and half-finished documents. So I put them on one public page: 34 of them in six themes, a copy button on every card, in English and in Korean.</description>
+    </item>
     <item>
       <title>Hongdae, Yeonnam and Mangwon: Nine Exits and the 23:48 Train</title>
       <link>https://deskinkorea.com/posts/hongdae-yeonnam-mangwon-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Food</category>
       <description>Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.</description>
-    </item>
-    <item>
-      <title>t Test or ANOVA: The Same Test in Two Costumes</title>
-      <link>https://deskinkorea.com/posts/stat-11-t-test-vs-anova/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-11-t-test-vs-anova/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.</description>
     </item>
   </channel>
 </rss>
