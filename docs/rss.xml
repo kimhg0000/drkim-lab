@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:21:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:15:19 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Hongdae, Yeonnam and Mangwon: Nine Exits and the 23:48 Train</title>
+      <link>https://deskinkorea.com/posts/hongdae-yeonnam-mangwon-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/hongdae-yeonnam-mangwon-guide/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>One station empties into a park, a marketplace and a river, and the exit number decides which. The market&#x27;s closed days, the river&#x27;s fines, and the last train to the airport.</description>
+    </item>
     <item>
       <title>The Gemini agent tab, used properly: the morning brief and the Activity panel</title>
       <link>https://deskinkorea.com/posts/gemini-agent-tab/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.</description>
-    </item>
-    <item>
-      <title>Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work</title>
-      <link>https://deskinkorea.com/posts/gemini-notebook-5-prompts/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/gemini-notebook-5-prompts/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.</description>
     </item>
   </channel>
 </rss>
