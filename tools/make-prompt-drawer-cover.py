@@ -72,8 +72,8 @@ def build_cover():
     d.text((64 * s, 132 * s), "one copy button.", font=f_head, fill=INK)
 
     deck = [
-        "I kept losing the prompts that worked, so I put them on a page:",
-        "34 of them, six themes, one button that copies the whole thing.",
+        "Fun prompts to paste into your AI: 34 of them, six themes,",
+        "and one button that copies the whole thing.",
     ]
     for i, line in enumerate(deck):
         d.text((64 * s, (206 + i * 23) * s), line, font=f_deck, fill=BODY)
@@ -104,8 +104,8 @@ def build_og():
     f_deck = font("sans", 25, s)
 
     track(d, (80, 62), "DESK IN KOREA   /   AI WORKFLOWS", f_kick, MUTED, s, tracking=2.2)
-    d.text((80 * s, 90 * s), "Thirty-four prompts, one copy button.", font=f_head, fill=INK)
-    d.text((80 * s, 196 * s), "The prompts I actually use, on one page, in English and in Korean.", font=f_deck, fill=BODY)
+    d.text((80 * s, 90 * s), "Thirty-four prompts, one page.", font=f_head, fill=INK)
+    d.text((80 * s, 196 * s), "Fun prompts to paste into your AI, in English and in Korean.", font=f_deck, fill=BODY)
     track(d, (80, 248), "DESKINKOREA.COM/PROMPTS", f_kick, MUTED, s, tracking=2.0)
 
     shot = Image.open(SHOTS / "en-copy-toast.png").convert("RGB").crop((0, 340, 2880, 1270))
@@ -117,6 +117,7 @@ def build_og():
     print("og band", band_css_h, "top", top_css)
 
     img.save(IMG / "og-prompt-drawer.png", "PNG", optimize=True)
+    img.convert("RGB").save(IMG / "og-prompt-drawer.jpg", "JPEG", quality=90, optimize=True, progressive=True)
     print("og-prompt-drawer.png", img.size)
 
 

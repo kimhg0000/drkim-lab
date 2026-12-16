@@ -1,7 +1,7 @@
 ---
-title: "I put the 34 AI prompts I actually use on one page"
+title: "34 Fun and Useful AI Prompts on One Page"
 slug: prompt-drawer
-deck: "34 prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download."
+deck: "Thirty-four prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download."
 category: ai-workflows
 date: 2026-12-16
 image: assets/img/og-prompt-drawer.jpg
@@ -12,12 +12,10 @@ cover_alt: "The cover shows the real Prompt Drawer page: the six theme filters a
 tags: prompt library, AI prompts, ChatGPT prompts, AI workflows, prompt writing
 ---
 
-Every few weeks I rewrite the same prompt from memory. The good version is in a chat from March, a
-better version is in a document I never finished. So I put the prompts I actually reuse on one page,
-with a copy button on every card. It is called The Prompt Drawer:
+Some prompts are worth trying just to see what comes back. Thirty-four of them now live on one page,
+and every card carries a copy button. The page is called The Prompt Drawer:
 [deskinkorea.com/prompts](https://deskinkorea.com/prompts) in English and
-[deskinkorea.com/ko/prompts](https://deskinkorea.com/ko/prompts) in Korean. 34 prompts, six themes,
-no account, no download.
+[deskinkorea.com/ko/prompts](https://deskinkorea.com/ko/prompts) in Korean. No account, no download.
 
 <figure>
   <img src="{{ROOT}}assets/img/fig-prompt-drawer-hero.jpg" alt="The top of the Prompt Drawer page: the headline Paste it. Meet yourself., a button that copies a random prompt, a badge reading 34 prompts in 6 themes, and a sample card for the AI receipt" width="1440" height="706" loading="lazy">
@@ -55,7 +53,7 @@ name, your workplace, a contact detail, something you would not put on a slide.
   <img src="{{ROOT}}assets/img/fig-prompt-drawer-steps.jpg" alt="The How it works section: three numbered cards reading Copy one you like, Paste it into your AI, and Save it and share it" width="1440" height="474" loading="lazy">
 </figure>
 
-## The ones I keep coming back to
+## Three worth starting with
 
 **The AI receipt.** It asks the assistant to itemise everything you have used it for, price each
 item at what a human would have charged, and draw the total as a thermal-paper receipt. The point is
@@ -65,7 +63,8 @@ to plain text.
 
 **A manual for me.** The prompt asks for a product manual about you: overview, recommended operating
 conditions, cautions, common faults and how to fix them, how to recharge, what the warranty does not
-cover. I expected a joke. The cautions section was more accurate than I wanted it to be.
+cover. It reads like a joke until the cautions section, which is usually more accurate than you want
+it to be.
 
 **One small habit.** This is the shortest useful one in the library, so here it is in full:
 
@@ -90,8 +89,8 @@ year-end letter than a better model you installed yesterday. If you are starting
 paste a short introduction of yourself alongside the prompt.
 
 If the result is flat, ask a second time: "be more specific" and "show me the conversations this is
-based on" are usually enough. These are prompts for reflection, not assessment tools; nothing here
-diagnoses anything, and the page says so in its footer.
+based on" are usually enough. These are prompts for fun and reflection, not assessment tools; nothing
+here diagnoses anything, and the page says so in its footer.
 
 ## What it does not do
 
