@@ -12,14 +12,13 @@ cover_alt: "The Career Shelf Life Test start screen, with the headline, the 18 q
 tags: AI workflows, career psychology, AI and work, self-assessment, Career Shelf Life Test
 ---
 
-The career question I hear most often has not changed in three years, only its cause. It used to arrive
+The career question that arrives most often has not changed in three years, only its cause. It used to arrive
 after a reorganisation. Now it arrives after a model release. Will AI take my job.
 
 It is the wrong unit of worry, and it is also hard to answer honestly in the abstract. So I built a
 small test that answers it in a narrower, more useful way. It is eighteen either-or questions, it takes
 about two minutes, it needs no account, and it ends with a survival score and a best-before date for
-your career. I built it with Claude over a couple of evenings, and the English version is at
-quiz.deskinkorea.com/en.
+your career. I built it with Claude, and the English version is at quiz.deskinkorea.com/en.
 
 This post is a maker's note rather than a review: what the questions ask, how the score becomes a date,
 and what the report does with the answers you give it.
