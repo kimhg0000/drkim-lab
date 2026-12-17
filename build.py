@@ -547,7 +547,6 @@ def site_footer(root):
         <a href="{root}contact/">Contact</a>
         <a href="{root}privacy/">Privacy policy</a>
         <a href="{esc(SITE['repo'])}" rel="noopener">Source on GitHub</a>
-        <a href="{root}sitemap.xml">Sitemap</a>
       </div>
       <div class="foot-col">
         <h4>Colophon</h4>
