@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:28:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:11:45 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>EFA vs. CFA: Grouping Survey Items Into Latent Factors</title>
+      <link>https://deskinkorea.com/posts/stat-17-efa-cfa/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-17-efa-cfa/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Twelve items, three factors, and two different jobs. Run EFA on one half of the sample to find the structure, confirm it with CFA on the other half, then read the fit indices and the AVE and CR numbers together.</description>
+    </item>
     <item>
       <title>Moderation: For Whom Does the Effect Hold?</title>
       <link>https://deskinkorea.com/posts/stat-16-moderation/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Food</category>
       <description>A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.</description>
-    </item>
-    <item>
-      <title>The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu</title>
-      <link>https://deskinkorea.com/posts/food-03-the-ludy-gyodong-cocktail-bar/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/food-03-the-ludy-gyodong-cocktail-bar/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Food</category>
-      <description>A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.</description>
     </item>
   </channel>
 </rss>
