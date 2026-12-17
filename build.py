@@ -476,7 +476,6 @@ def site_header(root, active=""):
       <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
         <span class="ico-sun">{ICON['sun']}</span><span class="ico-moon">{ICON['moon']}</span>
       </button>
-      <a class="tool tool-rss" href="{root}rss.xml" aria-label="RSS feed" title="RSS feed">{ICON['rss']}</a>
     </div>
   </div>
   <div class="head-rule"><span class="head-progress" id="progress"></span></div>
@@ -538,9 +537,6 @@ def site_footer(root):
           </span>
         </a>
         <p>{esc(SITE['short'])}<br>Written by {esc(SITE['author'])}, a researcher in educational counseling in Daegu, Korea.</p>
-        <div class="foot-feed">
-          <a class="btn btn--line btn--sm" href="{root}rss.xml">{ICON['rss']} RSS feed</a>
-        </div>
       </div>
       <div class="foot-col">
         <h4>Sections</h4>
@@ -562,7 +558,7 @@ def site_footer(root):
     </div>
     <div class="foot-bottom">
       <span>© {dt.date.today().year} {esc(SITE['author_full'])}. All notes are my own.</span>
-      <span class="foot-meta">Daegu, Korea · <a href="{root}privacy/">Privacy</a> · <a href="{root}contact/">Contact</a> · <a href="{root}rss.xml">RSS</a> · <a href="#top">Back to top ↑</a></span>
+      <span class="foot-meta">Daegu, Korea · <a href="{root}privacy/">Privacy</a> · <a href="{root}contact/">Contact</a> · <a href="#top">Back to top ↑</a></span>
     </div>
   </div>
 </footer>"""
