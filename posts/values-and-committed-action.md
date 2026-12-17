@@ -61,7 +61,7 @@ A session therefore works both levels. Which direction does he want to be walkin
 step in that direction this week. Goals are not the enemy here; they are how a direction becomes a
 behaviour at 7 p.m.
 
-## Why "what matters to you" gets a useless answer
+## Why the obvious question gets a useless answer
 
 Ask a client what is important to him and you will usually get a short, true, unusable list. Family.
 Health. Being a good person. The answers are not lies and they are not clinically useful.
