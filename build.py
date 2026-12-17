@@ -432,7 +432,6 @@ ICON = {
     "search": '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg>',
     "sun": '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" stroke-linecap="round"/></svg>',
     "moon": '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16.4 12.3A6.8 6.8 0 0 1 7.7 3.6a6.8 6.8 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg>',
-    "rss": '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16h.01" stroke-linecap="round" stroke-width="2.4"/><path d="M4 11.4a4.6 4.6 0 0 1 4.6 4.6M4 6.6a9.4 9.4 0 0 1 9.4 9.4" stroke-linecap="round"/></svg>',
     "arrow": '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     "link": '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8.4 11.6a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-1.3 1.3" stroke-linecap="round"/><path d="M11.6 8.4a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l1.3-1.3" stroke-linecap="round"/></svg>',
     "up": '<svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4.5M5 9.5 10 4.5l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -658,29 +657,6 @@ def section_cards(root, posts):
     return ''.join(cards)
 
 
-def subscribe_block(root):
-    return f"""<section class="subscribe">
-  <div class="shell">
-    <div class="sub-panel">
-      <div class="sub-copy">
-        <p class="eyebrow eyebrow--light">Stay in the loop</p>
-        <h2>Read it as it lands.</h2>
-        <p>New notes land here as they are written: prompts, statistics walkthroughs, and counseling theory. No newsletter sign-up, no accounts, just the page counters described in the privacy policy. The RSS feed is the whole list.</p>
-        <div class="sub-actions">
-          <a class="btn btn--accent" href="{root}rss.xml">{ICON['rss']} Subscribe by RSS</a>
-          <button class="btn btn--ghost" type="button" data-copy-feed="{SITE['url']}/rss.xml">{ICON['link']} Copy feed URL</button>
-        </div>
-      </div>
-      <div class="sub-figure" aria-hidden="true">
-        <span class="sub-ring"></span><span class="sub-ring sub-ring--2"></span>
-        <span class="sub-mark">D</span>
-        <span class="sub-caption">{esc(SITE['name'])} · RSS</span>
-      </div>
-    </div>
-  </div>
-</section>"""
-
-
 def breadcrumbs(items):
     """items: [(label, href|None)] — rendered as the visible chip row + JSON-LD."""
     parts = []
@@ -768,7 +744,7 @@ def build_home(posts):
   </div>
 </section>"""
 
-    body = hero + archive + threads + subscribe_block(root)
+    body = hero + archive + threads
 
     jsonld = {
         "@context": "https://schema.org",
@@ -888,7 +864,6 @@ def build_post(post, posts):
           <div class="author-links">
             <a href="{root}about/">About this site {ICON['arrow']}</a>
             <a href="{esc(SITE['repo'])}" rel="noopener">GitHub</a>
-            <a href="{root}rss.xml">RSS</a>
           </div>
         </div>
       </aside>
@@ -969,8 +944,8 @@ def build_category(cat, posts):
         <span class="section-empty-mark" aria-hidden="true">{cat['order']}</span>
         <div>
           <h2>The first note is in the works</h2>
-          <p>Nothing has been published in {esc(cat['name'])} yet. {esc(cat['lede'])} The RSS feed will carry it the day it lands.</p>
-          <a class="btn btn--line btn--sm" href="{root}rss.xml">{ICON['rss']} Follow the RSS feed</a>
+          <p>Nothing has been published in {esc(cat['name'])} yet. {esc(cat['lede'])}</p>
+          <a class="btn btn--line btn--sm" href="{root}index.html">Browse the notes so far {ICON['arrow']}</a>
         </div>
       </div>"""
     others = "".join(
@@ -1004,8 +979,7 @@ def build_category(cat, posts):
     <div class="section-title"><div class="title-group"><p class="eyebrow">Keep reading</p><h2>Other sections</h2></div></div>
     <div class="thread-grid thread-grid--two">{others}</div>
   </div>
-</section>
-{subscribe_block(root)}"""
+</section>"""
     return page(
         f"{cat['name']} · {SITE['name']}",
         cat["blurb"],
@@ -1041,7 +1015,6 @@ def build_about(posts):
           <div><dt>Language</dt><dd>English (second) · Korean (first)</dd></div>
         </dl>
         <div class="profile-links">
-          <a href="{root}rss.xml">{ICON['rss']} RSS feed</a>
           <a href="{esc(SITE['repo'])}" rel="noopener">GitHub</a>
         </div>
       </aside>
@@ -1093,8 +1066,7 @@ def build_about(posts):
       <span class="sign-rule" aria-hidden="true"></span>
     </div>
   </div>
-</article>
-{subscribe_block(root)}"""
+</article>"""
 
     jsonld = {
         "@context": "https://schema.org",

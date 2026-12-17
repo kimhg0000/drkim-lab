@@ -167,7 +167,6 @@
     });
   });
 
-  /* copy link / copy feed url */
   $$('[data-copy-link]').forEach(function (btn) {
     var tip = btn.querySelector('.tip');
     btn.addEventListener('click', function () {
@@ -178,16 +177,6 @@
           btn.removeAttribute('data-copied');
           if (tip) { tip.textContent = 'Copy link'; }
         }, 1800);
-      });
-    });
-  });
-  $$('[data-copy-feed]').forEach(function (btn) {
-    var label = btn.querySelector('span') || btn;
-    var original = label.textContent;
-    btn.addEventListener('click', function () {
-      copyText(btn.getAttribute('data-copy-feed')).then(function (ok) {
-        label.textContent = ok ? 'Feed URL copied' : 'Copy failed';
-        window.setTimeout(function () { label.textContent = original; }, 2000);
       });
     });
   });
