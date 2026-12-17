@@ -4,10 +4,10 @@ slug: seongsu-dong-guide
 deck: "Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day."
 category: korea-travel
 date: 2026-12-12
-image: assets/img/og-kt-01.png
+image: assets/img/og-kt-01.jpg
 cover: assets/img/cover-kt-01.jpg
 cover_alt: "A huge painted face and two oversized hands installed behind the glass of a brand space on Yeonmujang-gil in Seongsu-dong"
-image_alt: "Title card: Seongsu-dong in the order I do it"
+image_alt: "A huge painted face and two oversized hands installed behind the glass of a brand space on Yeonmujang-gil in Seongsu-dong"
 tags: Seongsu-dong, Seoul, Seoul Forest, Korea travel, Korean cafe etiquette, T-money
 ---
 

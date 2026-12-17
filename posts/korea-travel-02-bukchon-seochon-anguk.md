@@ -4,10 +4,10 @@ slug: bukchon-seochon-anguk-guide
 deck: "Gyeongbokgung closes on Tuesdays, Changdeokgung on Mondays, and Bukchon's alleys are closed to tourists from 5 p.m., with a KRW 100,000 fine. A half-day route with the exits, the coins and the queues."
 category: korea-travel
 date: 2026-12-14
-image: assets/img/og-kt-02.png
+image: assets/img/og-kt-02.jpg
 cover: assets/img/cover-kt-02.jpg
-cover_alt: "An empty sunlit alley of tiled hanok walls on Bukchon-ro 11-gil in Seoul"
-image_alt: "Title card: three villages, two palaces, one 5 p.m. curfew"
+cover_alt: "The two-tiered throne hall of Gyeongbokgung under a clear blue sky, with visitors, some in hanbok, on the stone terrace"
+image_alt: "The two-tiered throne hall of Gyeongbokgung under a clear blue sky, with visitors, some in hanbok, on the stone terrace"
 tags: Bukchon, Seochon, Anguk, Gyeongbokgung, Changdeokgung, Seoul, Korea travel
 ---
 

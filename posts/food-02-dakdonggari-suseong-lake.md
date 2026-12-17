@@ -7,8 +7,8 @@ date: 2026-12-12
 image: assets/img/og-food-dakdonggari.jpg
 hero: assets/img/food-dakdonggari-01.jpg
 cover: assets/img/cover-food-dakdonggari.jpg
-image_alt: "A plate of half fried and half sauce-glazed boneless chicken, glistening under the light"
-cover_alt: "Cover: half-and-half fried chicken at Dakdonggari, Daegu"
+image_alt: "A blue table at Dakdonggari with a brass kettle of fish-cake skewers, half-and-half fried chicken and gizzards with fries"
+cover_alt: "A blue table at Dakdonggari with a brass kettle of fish-cake skewers, half-and-half fried chicken and gizzards with fries"
 tags: korean food, daegu restaurant, korean fried chicken, pojangmacha, suseong lake, odeng tang
 ---
 

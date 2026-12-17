@@ -8,7 +8,7 @@ image: assets/img/og-food-goshgosh.jpg
 hero: assets/img/food-goshgosh-01.jpg
 cover: assets/img/cover-food-goshgosh.jpg
 image_alt: "A tray with a spicy demi-glace pork cutlet, rice, cabbage salad, radish kimchi and a cup of broth"
-cover_alt: "Cover: spicy demi-glace katsu at Goshgosh, Seoul"
+cover_alt: "A tray with a spicy demi-glace pork cutlet, rice, cabbage salad, radish kimchi and a cup of broth at Goshgosh, Seoul"
 tags: korean food, seoul restaurant, yongsan, katsu, solo dining, japanese food in korea
 ---
 

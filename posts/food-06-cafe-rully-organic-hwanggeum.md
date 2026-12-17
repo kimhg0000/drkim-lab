@@ -8,7 +8,7 @@ image: assets/img/og-food-rully.jpg
 hero: assets/img/food-rully-01.jpg
 cover: assets/img/cover-food-rully.jpg
 image_alt: "A green illuminated café sign reading Café Rully organic, with a white bird logo, above a glass frontage at night"
-cover_alt: "Cover: the green Café Rully organic sign in Hwanggeum-dong, Daegu"
+cover_alt: "The green Café Rully organic sign with its white swallow logo above the glass shopfront in Hwanggeum-dong, Daegu at night"
 tags: korean food, daegu cafe, organic coffee, korean coffee, specialty coffee korea, hwanggeum-dong
 ---
 

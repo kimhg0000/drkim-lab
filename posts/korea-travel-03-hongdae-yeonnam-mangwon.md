@@ -4,10 +4,10 @@ slug: hongdae-yeonnam-mangwon-guide
 deck: "One station empties into a park, a marketplace and a river, and the exit number decides which. The market's closed days, the river's fines, and the last train to the airport."
 category: korea-travel
 date: 2026-12-16
-image: assets/img/og-kt-03.png
+image: assets/img/og-kt-03.jpg
 cover: assets/img/cover-kt-03.jpg
-cover_alt: "Title card for the Hongdae, Yeonnam and Mangwon guide: nine exits, three villages, one 23:48 train"
-image_alt: "Title card: nine exits, three villages, one 23:48 train"
+cover_alt: "A crowded Hongdae street at night, lit by neon shop signs and a street stall under warm lamps"
+image_alt: "A crowded Hongdae street at night, lit by neon shop signs and a street stall under warm lamps"
 tags: Hongdae, Yeonnam-dong, Mangwon Market, Han River, Seoul, Korea travel
 ---
 

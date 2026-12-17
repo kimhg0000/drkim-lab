@@ -7,8 +7,8 @@ date: 2026-12-12
 image: assets/img/og-food-kfc.jpg
 hero: assets/img/food-kfc-02.jpg
 cover: assets/img/cover-food-kfc.jpg
-image_alt: "Six deep-fried chicken drumsticks in a paper-lined box, two of them glazed in a glossy orange sauce"
-cover_alt: "Cover: KFC Korea drumsticks, seasoned and plain"
+image_alt: "Golden crispy fried chicken drumsticks in a paper-lined KFC box"
+cover_alt: "Golden crispy fried chicken drumsticks in a paper-lined KFC box"
 tags: korean food, kfc korea, chicken all day, korean fried chicken, korea travel tips, fast food
 ---
 

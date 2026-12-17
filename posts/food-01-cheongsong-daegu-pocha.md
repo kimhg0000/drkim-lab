@@ -7,8 +7,8 @@ date: 2026-12-12
 image: assets/img/og-food-cheongsong.jpg
 hero: assets/img/food-cheongsong-01.jpg
 cover: assets/img/cover-food-cheongsong.jpg
-image_alt: "A large perilla-leaf pancake, dark green and crisp, with a small bowl of soy dipping sauce"
-cover_alt: "Cover: perilla-leaf pancake at Cheongsong, Daegu"
+image_alt: "Grilled hagfish on a wire rack over a table of side dishes at Cheongsong, Daegu, with soju being poured"
+cover_alt: "Grilled hagfish on a wire rack over a table of side dishes at Cheongsong, Daegu"
 tags: korean food, daegu restaurant, pojangmacha, perilla leaf pancake, grilled eel, korean drinking food
 ---
 

@@ -7,8 +7,8 @@ date: 2026-12-12
 image: assets/img/og-food-theludy.jpg
 hero: assets/img/food-ludy-04.jpg
 cover: assets/img/cover-food-theludy.jpg
-image_alt: "Three highballs on a marble bar with the CD wall behind them"
-cover_alt: "Cover: three highballs at The Ludy, Daegu"
+image_alt: "A wall of CDs and an alpaca mask in a black The Ludy shirt, lit purple inside the bar"
+cover_alt: "A wall of CDs and an alpaca mask in a black The Ludy shirt at the bar in Gyodong, Daegu"
 tags: korean food, daegu bar, cocktail bar, highball, gyodong, korean nightlife
 ---
 
