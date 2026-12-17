@@ -88,7 +88,7 @@ Discriminant validity asks whether the factors are distinguishable from each oth
 An APA sentence for the final model reads: "The three-factor, eleven-item model showed acceptable fit, χ²(41) = 63.78, <i>p</i> = .013, CFI = .969, TLI = .959, RMSEA = .059, SRMR = .071. AVE ranged from .51 to .63 and CR from .75 to .87."
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-17-cfa.png" alt="Small multiples of CFI, TLI, RMSEA and SRMR for the 12-item and 11-item models against their cutoffs, plus bars of AVE and CR for concern, control and confidence, all above .50 and .70" width="2206" height="1081" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-17-cfa.png" alt="Small multiples of CFI, TLI, RMSEA and SRMR for the 12-item and 11-item models against their cutoffs, plus bars of AVE and CR for concern, control and confidence, all above .50 and .70" width="1732" height="928" loading="lazy">
 </figure>
 
 ## Four traps
