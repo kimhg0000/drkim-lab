@@ -167,6 +167,7 @@
     });
   });
 
+  /* copy link to this note */
   $$('[data-copy-link]').forEach(function (btn) {
     var tip = btn.querySelector('.tip');
     btn.addEventListener('click', function () {
