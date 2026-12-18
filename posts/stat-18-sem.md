@@ -111,6 +111,7 @@ A structural model with acceptable fit and a significant path is not proof that 
 The measurement model is not a formality before the interesting part. It is the part that decides whether the paths mean anything.
 
 > **1.** Fit the CFA first: read χ²/df, CFI, TLI, RMSEA and SRMR together, then AVE and CR for convergent validity and √AVE against the factor correlations for discriminant validity. Estimate structural paths only on a measurement model that survives.
+>
 > **2.** Judge indirect effects in the latent model by a bootstrap interval, not a Sobel test, and expect item-average path analysis to report smaller coefficients for the same data.
 
 The rest of the series sits under [statistics]({{ROOT}}category/statistics/), and the map of which note to reopen is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
