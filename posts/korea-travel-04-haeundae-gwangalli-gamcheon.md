@@ -107,7 +107,7 @@ In winter the train runs 09:00 to 19:00 and the capsule 08:30 to 18:00. Book the
   <figcaption>The Sky Capsule rail runs above the beach train, Mipo to Cheongsapo. Photo: VN.NguyenDucDuy, CC BY-SA 4.0.</figcaption>
 </figure>
 
-**Getting to Mipo:** Line 2 to Jungdong, exit 5, then 1.3 km and 21 minutes on foot, mostly downhill. Two stops from Haeundae Station.
+**Getting to Mipo:** Line 2 to Jungdong, exit 5, then 1.3 km and 21 minutes on foot, mostly downhill. One stop from Haeundae Station.
 
 ## Gwangalli, and the twelve minutes
 
