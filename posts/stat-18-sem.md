@@ -34,7 +34,7 @@ A four-factor CFA with the factors free to correlate gives χ²(84) = 133.49, χ
 
 Validity comes next. Average variance extracted runs .53 to .63 and composite reliability .81 to .86, above the .50 and .70 lines. For discriminant validity, the square roots of the AVE run .73 to .79, comfortably above the factor correlations of .13 to .34. The concern factor has the lowest AVE at .53, and the reason is visible in the loadings: item 4 sits at .54 while its neighbours are above .73.
 
-| Index | Measurement model (4-factor CFA) | Structural model (full mediation) |
+| Index | 4-factor CFA | SEM (full mediation) |
 | --- | --- | --- |
 | χ² (df) | 133.49 (84) | 133.65 (85) |
 | χ²/df | 1.59 | 1.57 |
