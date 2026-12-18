@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:33:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:48:34 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink</title>
+      <link>https://deskinkorea.com/posts/seoul-christmas-2026-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/seoul-christmas-2026-guide/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>The city&#x27;s winter festival runs 52 days from 11 December to 31 January. The lanterns on Cheonggyecheon, the light show on Gwanghwamun Gate, a Christmas market at the plaza, the ₩1,000 ice rink and the department-store screens in Myeongdong: the hours, the prices and the days to avoid.</description>
+    </item>
     <item>
       <title>Measurement Before Paths in Structural Equation Modeling</title>
       <link>https://deskinkorea.com/posts/stat-18-sem/</link>
@@ -159,14 +167,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Psychology</category>
       <description>Guided discovery is easy to spot in a transcript and hard to teach. Christine Padesky&#x27;s 1993 lecture on what makes a question Socratic still sets the clearest standard: questions the client can already answer, that turn their attention to what they have not yet noticed, and that end with them re-evaluating the belief they came in with.</description>
-    </item>
-    <item>
-      <title>Which Analysis Do I Run? Three Questions That Choose It For You</title>
-      <link>https://deskinkorea.com/posts/stat-14-choosing-an-analysis/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-14-choosing-an-analysis/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Thirteen notes on statistics reduce to three questions about your question&#x27;s shape, your outcome&#x27;s scale and your design. Answer them in this order and most theses pick their own test.</description>
     </item>
   </channel>
 </rss>
