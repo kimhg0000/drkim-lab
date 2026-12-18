@@ -381,7 +381,7 @@ const G=[
 ];
 
 // Blog notes that go deeper: expression id or 'sound-<set id>' -> post slug
-const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels'};
+const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels'};
 const more=id=>POSTS[id]?`<a class="more" href="/posts/${POSTS[id]}/">Read the full note →</a>`:'';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
