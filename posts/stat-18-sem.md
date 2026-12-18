@@ -50,7 +50,7 @@ The structural model adds arrows to the measurement model and leaves the item lo
 Fit changes by almost nothing: χ²(85) = 133.65, CFI = .976, TLI = .970, RMSEA = .042, SRMR = .047. The one extra degree of freedom is the direct path set to zero. A structural model with good fit is not a discovery in itself; it means the constraints you added did not break what the measurement model had already established.
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-18-path.png" alt="Path diagram: career concern points to control (−.36) and confidence (−.31); control and confidence point to preparation behaviour (.29 and .31); a dashed direct path from concern to behaviour is labelled .03, n.s.; R² is .13, .09 and .26" width="1660" height="1539" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-18-path.png" alt="Path diagram: career concern points to control (−.36) and confidence (−.31); control and confidence point to preparation behaviour (.29 and .31); a dashed direct path from concern to behaviour is labelled .03, n.s.; R² is .13, .09 and .26" width="1643" height="1539" loading="lazy">
 </figure>
 
 All four paths are significant. Concern to control is −.36, concern to confidence −.31, control to behaviour .29, confidence to behaviour .31, each with <i>p</i> < .001. The model explains 13% of the variance in control, 9% in confidence and 26% in preparation behaviour.
@@ -85,7 +85,7 @@ In R this is two lavaan calls over the same measurement block: `cfa()` first, th
 The comparison is easy to run on the same rows. Average the items into four scores and estimate the same four paths and the same indirect effect. The coefficients come out at −.30, −.23, .28 and .28, the direct path at .02, and the total indirect effect at −.15 with an interval of [−.21, −.09].
 
 <figure>
-  <img src="{{ROOT}}assets/img/fig-stat-18-attenuation.png" alt="Dot plot comparing standardized coefficients from item averages and from the latent variable model on five rows; every latent estimate is larger in absolute value, and the total indirect effect is .20 against .15" width="1653" height="1140" loading="lazy">
+  <img src="{{ROOT}}assets/img/fig-stat-18-attenuation.png" alt="Dot plot comparing standardized coefficients from item averages and from the latent variable model on five rows; every latent estimate is larger in absolute value, and the total indirect effect is .20 against .15" width="1734" height="1180" loading="lazy">
 </figure>
 
 The two paths out of concern shrink by 17% and 24%, and the total indirect effect by 26%. The two paths into behaviour shrink by 7% and 8%. That pattern is what attenuation predicts: the loss depends on the reliability of the variables at each end of the arrow, so it bites hardest where the measurement is weakest.
