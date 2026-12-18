@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:17:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:22:48 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Measurement Before Paths in Structural Equation Modeling</title>
+      <link>https://deskinkorea.com/posts/stat-18-sem/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-18-sem/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A path model on item averages quietly shrinks its own coefficients. Fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval.</description>
+    </item>
     <item>
       <title>How to prompt Lyria 4 in Google Flow Music</title>
       <link>https://deskinkorea.com/posts/lyria-4-flow-music-prompts/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.</description>
-    </item>
-    <item>
-      <title>Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue</title>
-      <link>https://deskinkorea.com/posts/seongsu-dong-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/seongsu-dong-guide/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.</description>
     </item>
   </channel>
 </rss>

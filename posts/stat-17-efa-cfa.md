@@ -14,7 +14,7 @@ tags: exploratory factor analysis, confirmatory factor analysis, factor loadings
 
 Parts 13 to 16 took the scores as given. Perceived barriers on a 1–5 scale, preparation behaviour out of 60, self-efficacy: the variables arrived ready-made and the analysis started from there. In a real study those numbers are built from a handful of questionnaire items first.
 
-This note is about that build. Twelve items, three factors, and the two analyses that decide which item belongs where. It is the first stop when you move into latent variables on the map in [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/), and the measurement model that the next part on structural equation models will build on.
+This note is about that build. Twelve items, three factors, and the two analyses that decide which item belongs where. It is the first stop when you move into latent variables on the map in [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/), and the measurement model that [Part 18]({{ROOT}}posts/stat-18-sem/) builds its paths on.
 
 ## Two analyses, two moments
 
