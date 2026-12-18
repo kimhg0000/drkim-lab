@@ -110,6 +110,8 @@ html{scroll-padding-top:16px}
 .card[aria-current=true]{background:var(--y);color:#111}
 .card[aria-current=true] em{background:#fff}
 .empty{margin-top:20px;font-weight:700}
+.more{display:inline-block;margin-top:14px;font-weight:900;color:var(--r)}
+.rule .more{display:block;margin-top:8px}
 </style>
 <main>
 <section class="ex wrap" id="words" aria-label="Tricky expressions">
@@ -323,6 +325,9 @@ const G=[
  {id:'tremble',f:'tremble',n:'Trembling',st:[['바들바들','ba-deul-ba-deul','A small, light trembling'],['부들부들','bu-deul-bu-deul','Shaking hard, from cold, fear or anger']],ru:'<b>ㅏ → ㅜ</b>: 바들바들 is smaller and lighter than 부들부들.'}]}
 ];
 
+// Blog notes that go deeper: expression id or 'sound-<set id>' -> post slug
+const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels'};
+const more=id=>POSTS[id]?`<a class="more" href="/posts/${POSTS[id]}/">Read the full note →</a>`:'';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const slug=r=>r.toLowerCase().replace(/[^a-z]/g,'');
@@ -359,7 +364,7 @@ function scene(){
  $('panel').innerHTML=`<svg viewBox="0 0 400 300" role="img" aria-label="${esc(l)}"><defs><pattern id="dt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.6" fill="#0001"/></pattern></defs><rect width="400" height="300" fill="url(#dt)"/>${face(o,'#6aa8ff',100,'')}${face(me,'#ff7a5c',300,'sp')}</svg><div class="bub cue">${esc(cue)}</div><div class="bub say">${esc(ko)}</div>`;
  $('tabs').innerHTML=x[2].map((s,i)=>`<button class="tab" data-i="${i}" aria-pressed="${i===st.s}">${i+1}. ${esc(s[0])}</button>`).join('');
  const meter=t==null?'':`<div class="lab"><span>Cold</span><span>Warm</span></div><div class="bar"><i style="left:${t}%"></i></div>`;
- $('info').innerHTML=`<span class="cat">${esc(c.n)}</span><p class="ko">${esc(x[0])}</p><p class="rom">${esc(x[1])} · meaning ${st.s+1} of ${x[2].length}</p><p class="means">${esc(m)}</p><p class="note">${esc(n)}</p>${meter}${p?`<p class="pitch"><b>Tone:</b> ${esc(p)}</p>`:''}<div class="step"><button id="prev">← Previous</button><button id="next">Next →</button></div>`;
+ $('info').innerHTML=`<span class="cat">${esc(c.n)}</span><p class="ko">${esc(x[0])}</p><p class="rom">${esc(x[1])} · meaning ${st.s+1} of ${x[2].length}</p><p class="means">${esc(m)}</p><p class="note">${esc(n)}</p>${meter}${p?`<p class="pitch"><b>Tone:</b> ${esc(p)}</p>`:''}${more(slug(x[1]))}<div class="step"><button id="prev">← Previous</button><button id="next">Next →</button></div>`;
  save();
 }
 function openWord(ci,wi,scroll){
@@ -393,7 +398,7 @@ function word(){
  $('word').textContent=w[0];$('word').style.fontSize=`clamp(44px,${7+st.k*4}vw,${80+st.k*40}px)`;
  $('wrom').textContent=w[1];$('wm').textContent=w[2];
  $('ticks').innerHTML=x.st.map((s,j)=>`<button data-j="${j}" aria-current="${j===i}">${esc(s[0])}</button>`).join('');
- $('rule').innerHTML=x.ru;$('k').value=st.k;
+ $('rule').innerHTML=x.ru+more('sound-'+x.id);$('k').value=st.k;
  save();if(red)draw(0);
 }
 $('groups').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.g=+b.dataset.i;st.set=0;P=[];groups();word()});
