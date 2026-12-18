@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:22:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:12:03 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>How to prompt Lyria 4 in Google Flow Music</title>
@@ -15,6 +15,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.</description>
+    </item>
+    <item>
+      <title>Haeundae, Gwangalli and Gamcheon in Three Days</title>
+      <link>https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Busan&#x27;s three famous stops are further apart than the list suggests: 75 minutes between two of them on the fastest bus. The order matters more than the list, and the village changes its rules on 1 January.</description>
     </item>
     <item>
       <title>Values vs. Goals in ACT: Moving Toward Committed Action</title>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.</description>
-    </item>
-    <item>
-      <title>Café Rully Organic, Daegu: a 3,900-won latte from the roastery that sells beans to Costco</title>
-      <link>https://deskinkorea.com/posts/food-06-cafe-rully-organic-hwanggeum/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/food-06-cafe-rully-organic-hwanggeum/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Food</category>
-      <description>Rully Coffee has roasted in Daegu since 2014 and now supplies Costco and Chick-fil-A. Its small-format organic brand puts a 2,900-won americano, a 3,900-won latte and a shelf of BIO groceries in a Hwanggeum-dong storefront.</description>
     </item>
   </channel>
 </rss>
