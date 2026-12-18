@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuance Notebook: Korean words that change with the mood</title>
+<meta name="claude:search" content="Nuance Notebook is a comic-style guide for learners of Korean. Browse tricky expressions by category, open one, and flip through cartoon scenes that show how its meaning shifts with tone and situation. A second part lines up Korean sound and mimetic words on a slider with animations, from a drip to a gush. Think of it as an interactive nuance dictionary and Korean onomatopoeia scale.">
+<meta name="description" content="Comic scenes that show how Korean words like 괜찮아요, 진짜 and 시원하다 change meaning with tone, plus an animated scale of Korean sound words from 졸졸 to 콸콸.">
+<link rel="canonical" href="https://deskinkorea.com/nuance/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nuance Notebook: Korean words that change with the mood">
+<meta property="og:description" content="Comic scenes for tricky Korean expressions and an animated scale of Korean sound words.">
+<meta property="og:url" content="https://deskinkorea.com/nuance/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script>try{var s=localStorage.getItem('dkl-theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-92BTXKR418"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-92BTXKR418');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Noto+Sans+KR:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--y:#ffd400;--r:#ff3b30;--b:#2f6bff;--ink:light-dark(#111,#f4f1e8);--bg:light-dark(#fffdf6,#15130e);--soft:light-dark(#fff3b0,#2a2614);--card:light-dark(#fff,#1f1c15);--paper:#fffaf0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3,.disp{font-family:Bangers,"Noto Sans KR",sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--y);color:#111;border-bottom:4px solid #111;background-image:radial-gradient(#0002 1.4px,transparent 1.6px);background-size:12px 12px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+.nav a{color:#111;text-decoration:none;font-weight:700}
+.brand{font-family:Bangers;font-size:26px;letter-spacing:.04em}
+.brand span{background:#111;color:var(--y);padding:0 8px;margin-left:6px;border-radius:4px}
+.links{display:flex;gap:16px}
+.hero{padding:18px 0 28px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:end}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(40px,6vw,66px)}
+.hero p{max-width:60ch;font-size:17px;margin:12px 0 0;font-weight:500}
+.jump{display:grid;gap:10px}
+.jump a{display:flex;justify-content:space-between;align-items:center;background:#fff;color:#111;border:3px solid #111;border-radius:10px;padding:12px 16px;box-shadow:4px 4px 0 #111;text-decoration:none;font-weight:700}
+.jump b{font-family:Bangers;font-size:28px;font-weight:400;color:var(--r)}
+</style>
+<header class="top">
+ <div class="wrap">
+  <nav class="nav"><a class="brand" href="/">Desk in Korea<span>Nuance Notebook</span></a><div class="links"><a href="/">Notes</a><a href="/prompts/">Prompts</a></div></nav>
+  <div class="hero">
+   <div>
+    <h1>Same word. Different mood.</h1>
+    <p>Korean words like 괜찮아요, 진짜 and 시원하다 change meaning with tone and situation. Open a word, flip through the scenes, and catch the feeling, not just the dictionary entry.</p>
+   </div>
+   <div class="jump">
+    <a href="#words">Tricky expressions <b id="nw"></b></a>
+    <a href="#sounds">Sound-word scales <b id="ns"></b></a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.ex{padding:30px 0 44px}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.sec-h h2{font-size:clamp(34px,5vw,52px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:3px solid #111;background:var(--paper);color:#111;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:900;font-size:15px;box-shadow:3px 3px 0 #111;transition:transform .12s}
+.chip small{font-weight:700;opacity:.6;margin-left:6px}
+.chip[aria-pressed=true]{background:var(--r);color:#fff;transform:translate(-2px,-2px);box-shadow:5px 5px 0 #111}
+.search{display:flex;align-items:center;gap:8px;border:3px solid currentColor;border-radius:999px;padding:0 14px;min-height:46px;background:var(--card);width:min(320px,100%)}
+.search input{border:0;background:none;font-size:16px;width:100%;outline:none;min-height:40px}
+.cdesc{margin:12px 0 18px;max-width:70ch;font-weight:500}
+.stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start;padding:20px;border:4px solid #111;border-radius:12px;background:var(--card);box-shadow:8px 8px 0 #111}
+@media(max-width:820px){.stage{grid-template-columns:minmax(0,1fr);padding:14px}}
+.panel{position:relative;border:4px solid #111;border-radius:6px;background:var(--paper);overflow:hidden}
+.panel svg{display:block;width:100%;height:auto}
+.bub{position:absolute;top:5%;max-width:47%;background:#fff;color:#111;border:3px solid #111;border-radius:18px;padding:8px 12px;font-weight:700;line-height:1.3;animation:pop .35s cubic-bezier(.3,1.6,.5,1)}
+.bub::after{content:"";position:absolute;bottom:-14px;width:18px;height:18px;background:#fff;border:3px solid #111;border-top:0;border-left:0;transform:rotate(45deg) skew(10deg,10deg)}
+.cue{left:4%;font-size:14px;font-weight:500}.cue::after{left:28%}
+.say{right:4%;font-size:clamp(17px,2.6vw,24px);font-weight:900;background:var(--y);animation-delay:.25s;animation-fill-mode:both}.say::after{right:28%;background:var(--y)}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+.sp{animation:bob .6s ease-out .25s both;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes bob{0%{transform:none}40%{transform:translateY(-10px) rotate(-2deg)}100%{transform:none}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tab{border:2px solid currentColor;background:none;border-radius:8px;padding:8px 12px;min-height:44px;font-size:14px;font-weight:700}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.info .cat{display:inline-block;font-size:13px;font-weight:700;background:var(--b);color:#fff;border-radius:99px;padding:2px 10px}
+.info .ko{font-size:clamp(34px,5vw,48px);font-weight:900;line-height:1.1;margin:8px 0 0}
+.info .rom{opacity:.75;margin:4px 0 14px}
+.means{font-size:20px;font-weight:700;margin:0 0 10px;padding:12px 14px;background:var(--soft);border-left:6px solid var(--r);border-radius:4px}
+.note{margin:0 0 16px}
+.lab{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.bar{height:16px;border:3px solid currentColor;border-radius:99px;background:linear-gradient(90deg,#6aa8ff,#ffe066,#ff6b4a);position:relative}
+.bar i{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border:3px solid #111;background:#fff;border-radius:50%;transition:left .5s cubic-bezier(.3,1.5,.5,1)}
+.pitch{font-size:14px;margin:12px 0 0}
+.step{display:flex;gap:8px;margin-top:16px}
+.step button{flex:1;border:3px solid #111;background:var(--y);color:#111;border-radius:10px;min-height:44px;font-weight:900;box-shadow:3px 3px 0 #111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-top:26px}
+.card{text-align:start;border:3px solid #111;background:var(--card);border-radius:10px;padding:14px;min-height:96px;box-shadow:4px 4px 0 #111;transition:transform .12s}
+.card:hover{transform:translate(-2px,-2px)}
+.card b{display:block;font-size:22px;font-weight:900;line-height:1.2}
+.card span{display:block;font-size:13px;opacity:.75}
+.card em{display:inline-block;margin-top:8px;font-style:normal;font-size:12px;font-weight:700;background:var(--soft);border-radius:99px;padding:1px 8px}
+.card[aria-current=true]{background:var(--y);color:#111}
+.card[aria-current=true] em{background:#fff}
+.empty{margin-top:20px;font-weight:700}
+</style>
+<main>
+<section class="ex wrap" id="words" aria-label="Tricky expressions">
+ <div class="sec-h">
+  <h2>Tricky expressions</h2>
+  <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Search 괜찮아요, bitter, goodbye..." aria-label="Search expressions"></label>
+ </div>
+ <div class="chips" id="cats"></div>
+ <p class="cdesc" id="cdesc"></p>
+ <div class="stage" id="stage">
+  <div>
+   <div class="panel" id="panel"></div>
+   <div class="tabs" id="tabs"></div>
+  </div>
+  <div class="info" id="info"></div>
+ </div>
+ <div class="grid" id="grid"></div>
+ <p class="empty" id="empty" hidden>No match yet. Try a Korean word or an English meaning.</p>
+</section>
+
+<style>
+.spec{background:var(--b);color:#fff;border-top:4px solid #111;padding:36px 0 44px;background-image:radial-gradient(#fff2 1.4px,transparent 1.6px);background-size:14px 14px}
+.spec h2{font-size:clamp(34px,5vw,52px)}
+.spec .lead{max-width:64ch;margin:8px 0 18px;font-weight:500}
+.groups{margin-bottom:12px}
+.spec .sets .chip{font-size:16px;background:#fff}
+.spec .sets .chip[aria-pressed=true]{background:var(--y);color:#111}
+.sgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:20px}
+@media(max-width:820px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+#cv{width:100%;aspect-ratio:16/10;display:block;border:4px solid #111;border-radius:6px;box-shadow:7px 7px 0 #111;background:#fffaf0}
+.word{font-size:clamp(48px,9vw,96px);font-weight:900;line-height:1;margin:0;text-shadow:4px 4px 0 #111}
+.wrom{margin:8px 0 4px;opacity:.85}
+.wm{font-size:20px;font-weight:700;margin:0 0 16px}
+input[type=range]{width:100%;height:44px;accent-color:var(--y);margin:0}
+.ticks{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ticks button{background:none;border:0;color:#fff;font-weight:900;font-size:16px;min-height:44px;padding:4px 8px;border-radius:6px}
+.ticks button[aria-current=true]{background:var(--y);color:#111}
+.rule{margin-top:16px;background:#fff;color:#111;border:3px solid #111;border-radius:10px;padding:12px 14px;box-shadow:4px 4px 0 #111}
+.rule b{color:var(--r)}
+</style>
+<section class="spec" id="sounds" aria-label="Sound-word scales">
+ <div class="wrap">
+  <h2>Sound-word scales</h2>
+  <p class="lead">Korean sound and mimetic words come in families. A bright vowel (ㅏ ㅗ ㅐ) feels small and light, a dark vowel (ㅓ ㅜ ㅔ) feels big and heavy, and a tense consonant (ㄲ ㄸ ㅃ ㅆ ㅉ) adds force. Pick a family and slide.</p>
+  <div class="chips groups" id="groups"></div>
+  <div class="chips sets" id="sets"></div>
+  <div class="sgrid">
+   <canvas id="cv" aria-label="Animation of the selected sound word"></canvas>
+   <div>
+    <p class="word" id="word"></p>
+    <p class="wrom" id="wrom"></p>
+    <p class="wm" id="wm"></p>
+    <label for="k" class="disp" style="font-size:20px">Intensity</label>
+    <input type="range" id="k" min="0" max="1" step="0.01" value="0.35">
+    <div class="ticks" id="ticks"></div>
+    <div class="rule" id="rule"></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{padding:22px 0 34px;font-size:14px}
+footer a{color:inherit}
+</style>
+<footer class="wrap">
+ <p>New words are added regularly. Spotted a nuance we should add? Tell us on <a href="/contact/">the contact page</a>. Part of <a href="/">Desk in Korea</a>.</p>
+</footer>
+
+<script>
+{
+// [label, cue, Korean, meaning, note, speaker mood, other mood, warmth 0-100 or null, tone]
+const C=[
+{id:'replies',n:'Everyday replies',d:'Short answers you hear all day. The words stay the same; the tone tells you what they mean.',w:[
+['괜찮아요','gwaen-cha-na-yo',[
+ ['After a bump',"Oh! I'm so sorry!",'괜찮아요!',"It's okay. No problem.",'A bright, quick reply. You are letting the other person off the hook.','happy','surprised',85,'Bright, falling at the end'],
+ ['Offered more food','Want some more?','아, 괜찮아요.',"No thanks, I'm good.","A soft refusal, often with a small hand wave. It does not mean the food is just 'okay'.",'polite','happy',60,'Soft and flat'],
+ ['After a fall','Are you alright?!','괜찮아요...',"I'm fine... (maybe not really)",'Slow and quiet. People often say it so others will not worry. A friend might ask again.','hurt','surprised',45,'Low, trailing off'],
+ ['Seeing your work','What do you think of my drawing?','오, 괜찮은데요?','Oh, this is pretty good!','With 은데요 and a rising tone it becomes a real compliment.','surprised','neutral',80,'Rising']]],
+['됐어','dwae-sseo',[
+ ['Cooking','Is the ramyeon ready?','됐어! 먹자!',"It's done! Let's eat!",'The plain meaning: something is finished or ready.','happy','happy',90,'Bright, rising'],
+ ['Offer of help','Need a hand with that?','됐어, 혼자 할 수 있어.','No need, I can do it myself.','A casual refusal between friends. A flat tone keeps it neutral.','neutral','polite',50,'Flat'],
+ ['Long excuse','No wait, let me explain why I was late...','됐어, 됐어.',"Forget it. I don't want to hear it.",'Said twice with a falling tone, it shuts the talk down. Use with care.','annoyed','hurt',10,'Falling, repeated']]],
+['진짜','jin-jja',[
+ ['Big news','I passed TOPIK level 6!','진짜?!','Really?! No way!','A sharp rising tone shows surprise.','surprised','happy',85,'Sharp rise'],
+ ['First bite',"How's the tteokbokki?",'진짜 맛있어!',"It's so good!","Before an adjective, 진짜 simply means 'really' or 'very'.",'happy','happy',90,'Stress on 진'],
+ ['Late again',"Sorry, I'm 30 minutes late...",'아, 진짜...','Ugh, seriously...','With 아 and a long falling sigh it shows frustration.','annoyed','hurt',15,'Long fall']]],
+['아니','a-ni',[
+ ['Simple answer','Did you eat yet?','아니, 아직.','No, not yet.','The basic meaning: no.','neutral','neutral',60,'Flat'],
+ ['Adding your take','So the movie was boring, right?','아니, 근데 결말은 좋았어.','Well, actually, the ending was good.',"Here 아니 is not quite 'no'. It works like 'well' or 'I mean' before your own point.",'polite','neutral',65,'Short, then a pause'],
+ ['Price shock','(Looks at the price tag)','아니, 이게 왜 이렇게 비싸?','Wait, why is this so expensive?!','A stretched 아니이 shows disbelief, even with no one to answer.','surprised','neutral',35,'Stretched 아니이']]],
+['그냥','geu-nyang',[
+ ['Why the call?','Why did you call?','그냥.','No reason. Just because.',"Between close friends it often means 'I just wanted to talk to you'.",'polite','neutral',75,'Soft'],
+ ['Leave it','Should I cut the onions smaller?','그냥 둬.','Just leave it as it is.','그냥 + verb: do it as it is, without extra effort.','neutral','neutral',55,'Flat'],
+ ['Something is up',"What's wrong? You look upset.",'아니야, 그냥...',"It's nothing... (but it is something)",'A trailing 그냥 often hides a feeling the speaker is not ready to explain.','hurt','surprised',30,'Trailing off']]],
+['글쎄','geul-sse',[
+ ['Not sure','Will it rain tomorrow?','글쎄, 잘 모르겠어.',"Hmm, I'm not sure.",'An honest shrug while thinking.','neutral','neutral',60,'Thinking, drawn out'],
+ ['Soft no','Want to go hiking at 6 a.m.?','글쎄...','Hmm... (probably not)','A polite way to doubt or decline without saying no.','polite','happy',40,'Long and doubtful']]],
+['좀','jom',[
+ ['Asking politely','(Asking a stranger for help)','이것 좀 도와주세요.','Could you please help me with this?',"좀 softens a request, a bit like 'please'.",'polite','neutral',75,'Gentle'],
+ ['A little','Is it spicy?','좀 매워요.',"It's a little spicy.",'The literal meaning: a little, somewhat.','neutral','neutral',60,'Flat'],
+ ['Stop it','(A friend keeps poking you)','아, 좀!','Hey, cut it out!',"Alone and sharp, 좀 becomes 'come on, stop it'.",'annoyed','happy',15,'Short and sharp']]]
+]},
+{id:'social',n:'Social code',d:'Polite phrases that are less about the words and more about the relationship. Taking them literally is the classic mistake.',w:[
+['밥 한번 먹자','bap han-beon meok-ja',[
+ ['Quick goodbye','Great to see you! Gotta run.','언제 밥 한번 먹자!',"Let's grab a meal sometime!","No date, no place: it is mostly a warm way to part, like 'let's catch up'.",'happy','happy',75,'Bright'],
+ ['Real plan','Are you free this week?','금요일 저녁에 밥 먹자.',"Let's have dinner Friday evening.",'A day or a time turns it into a real plan.','happy','happy',90,'Clear and steady']]],
+['밥 먹었어?','bap meo-geo-sseo',[
+ ['Greeting','(Running into a friend)','밥 먹었어?',"How's it going?","A classic way to show care. 'Yes' is a fine answer even if you skipped lunch.",'happy','happy',85,'Light'],
+ ['Real invitation',"I'm starving.",'밥 안 먹었어? 같이 먹자.',"You haven't eaten? Let's eat together.",'Followed by an offer, it is a real question.','happy','hurt',90,'Warm']]],
+['어디 가?','eo-di ga',[
+ ['Greeting','(A neighbor passing by)','어디 가?','Hey, heading out?',"Often just a greeting. A vague 'just out' is a fine answer.",'happy','happy',80,'Light, rising'],
+ ['Real question','(A friend grabs a coat at 2 a.m.)','너 지금 어디 가?','Where are you going right now?','With 지금 and a firm tone, it really wants an answer.','surprised','neutral',40,'Firm']]],
+['수고하셨습니다','su-go-ha-syeot-seum-ni-da',[
+ ['End of the workday',"I'm heading out!",'수고하셨습니다!','Thanks for your hard work today. (Bye!)','At work it is the everyday goodbye. English has no exact twin.','polite','happy',75,'Bright'],
+ ['Leaving a shop','(Paying the taxi driver)','수고하세요!','Have a good one!','A friendly goodbye to someone still working. To a senior, many people say 감사합니다 instead.','happy','polite',70,'Light']]],
+['들어가세요','deu-reo-ga-se-yo',[
+ ['Saying goodbye','See you next week!','조심히 들어가세요!','Get home safely!',"Literally 'go in', it means 'have a safe trip home'.",'happy','happy',85,'Warm'],
+ ['At the door','(Holding the door)','먼저 들어가세요.','Please, go in first.',"Here it is the literal 'go in'.",'polite','neutral',70,'Gentle']]],
+['다음에','da-eu-me',[
+ ['Real later','Want to see that movie?','좋아, 다음에 보자!',"Sure, let's watch it next time!",'With 좋아 and some energy, it is a real yes for later.','happy','happy',80,'Bright'],
+ ['Soft no','Want to join our hiking club?','아... 다음에요.','Ah... maybe next time. (No.)','With a pause and no date, 다음에 is usually a gentle no.','polite','happy',40,'Hesitant']]]
+]},
+{id:'feelings',n:'Feelings',d:'Feeling words that do not map neatly onto one English word. One Korean word can cover a breeze, a soup and a sigh of relief.',w:[
+['시원하다','si-won-ha-da',[
+ ['Breeze','(The fan turns on)','아, 시원하다!',"Ah, that's nice and cool!",'The basic meaning: pleasantly cool.','happy','neutral',85,'Relaxed'],
+ ['Hot soup',"How's the haejangguk?",'국물이 진짜 시원하다!','This broth is so refreshing!','Yes, for hot soup. It means a clean, deep, satisfying taste.','happy','happy',90,'Satisfied'],
+ ['Relief',"I finally told my boss I'm quitting.",'속이 다 시원하네.',"What a relief!",'속이 시원하다: the light feeling after something heavy is gone.','happy','happy',80,'Big exhale'],
+ ['Massage','(Massaging sore shoulders)','아, 시원해~','Ahh, that feels great.','Firm pressure on a sore spot can feel 시원하다 too.','happy','polite',85,'Long and happy']]],
+['아깝다','a-kkap-da',[
+ ['Leftovers','Just throw the rest away.','아까워! 싸 가자.',"What a waste! Let's take it home.",'Something good is about to be wasted.','surprised','neutral',60,'Quick'],
+ ['Close miss','Missed the bus by one second!','아, 아깝다!','So close! What a shame.','A chance that slipped away by a little.','hurt','surprised',50,'Falling'],
+ ['Too good for',"(About a friend's ex)",'걔한테는 네가 아까워.',"You're too good for them.",'Someone is wasted on a person who does not deserve them.','polite','hurt',80,'Gentle']]],
+['답답하다','dap-dap-ha-da',[
+ ['Stuffy room','(Packed subway, windows shut)','아, 답답해.',"It's so stuffy in here.",'Hard to breathe, closed in.','hurt','neutral',40,'Heavy'],
+ ['Slow progress',"I still don't get it... explain again?",'아, 답답해 죽겠네!',"This is driving me crazy!",'Frustration when things will not move or someone will not understand.','annoyed','hurt',15,'Sharp'],
+ ['Heavy heart','How are you feeling about the exam?','마음이 좀 답답해.','I feel weighed down.','With 마음 or 가슴, it is a tight, heavy feeling inside.','hurt','polite',40,'Quiet']]],
+['서운하다','seo-un-ha-da',[
+ ['Forgotten','Oh no, was yesterday your birthday?','좀 서운하다...',"I'm a little hurt...",'Softer than anger: disappointment because you expected more from someone close.','hurt','surprised',35,'Quiet'],
+ ['Farewell',"It's my last day at the office.",'벌써요? 서운하네요.',"Already? I'll miss you.",'Also the sad feeling when someone leaves.','polite','happy',75,'Warm']]],
+['귀찮다','gwi-chan-ta',[
+ ['Lazy day','Want to go out?','귀찮아. 집에 있을래.',"Too much effort. I'll stay home.",'You cannot be bothered.','neutral','happy',45,'Flat'],
+ ['Pestering','Are we there yet? Are we there yet?','아, 귀찮게 하지 마!','Stop bugging me!','Someone is being a nuisance.','annoyed','happy',15,'Sharp']]]
+]},
+{id:'many-jobs',n:'One word, many jobs',d:'Same spelling, very different meanings. These verbs are everywhere, so context does all the work.',w:[
+['쓰다','sseu-da',[
+ ['Write','What are you doing?','편지 써.',"I'm writing a letter.",'쓰다 = to write.','neutral','neutral',null,''],
+ ['Use','Can I borrow your pen?','응, 써.','Sure, use it.','쓰다 = to use.','happy','polite',null,''],
+ ['Put on','It is so sunny out.','모자 써!','Put on a hat!','쓰다 = to put on things that go on your head or face: hats, glasses, masks.','neutral','neutral',null,''],
+ ['Bitter','(Sips black coffee)','으, 써!','Ugh, bitter!','쓰다 = bitter.','hurt','neutral',null,'']]],
+['타다','ta-da',[
+ ['Ride','How do you get to work?','버스 타.','I take the bus.','타다 = to ride or get on.','neutral','neutral',null,''],
+ ['Burn',"What's that smell?",'고기 탄다!','The meat is burning!','타다 = to burn.','surprised','neutral',null,''],
+ ['Mix in','Want some coffee?','내가 커피 타 줄게.',"I'll make you a coffee.",'타다 = to mix powder or syrup into water, like instant coffee.','happy','happy',null,'']]],
+['차다','cha-da',[
+ ['Cold',"How's the sea?",'물이 너무 차!','The water is freezing!','차다 = cold to the touch.','surprised','neutral',null,''],
+ ['Kick','(Soccer practice)','공 차!','Kick the ball!','차다 = to kick.','happy','happy',null,''],
+ ['Full','Is there room on the bus?','꽉 찼어.',"It's packed.",'차다 = to be full.','neutral','neutral',null,''],
+ ['Wear on the wrist','What time is it?','시계 안 찼어.',"I'm not wearing a watch.",'차다 = to wear on the wrist or waist: watches, belts.','neutral','neutral',null,'']]],
+['걸리다','geol-li-da',[
+ ['Catch','Your voice sounds weird.','감기 걸렸어.','I caught a cold.','걸리다 = to catch an illness.','hurt','surprised',null,''],
+ ['Take time','How long to Busan?','두 시간 걸려.','It takes two hours.','걸리다 = to take time.','neutral','neutral',null,''],
+ ['Get caught','Did you sneak out last night?','엄마한테 걸렸어.','My mom caught me.','걸리다 = to get caught.','hurt','surprised',null,''],
+ ['Hang',"Where's my jacket?",'벽에 걸려 있어.',"It's hanging on the wall.",'걸리다 = to be hung.','neutral','neutral',null,'']]],
+['맞다','mat-da',[
+ ['Correct','Is this the bus to Hongdae?','네, 맞아요.',"Yes, that's right.",'맞다 = to be correct.','happy','neutral',null,''],
+ ['Fit','How are the shoes?','딱 맞아!','They fit perfectly!','맞다 = to fit.','happy','happy',null,''],
+ ['Get hit','What happened to your arm?','공에 맞았어.','I got hit by a ball.','맞다 = to be hit.','hurt','surprised',null,''],
+ ['Oh right!',"Don't forget your umbrella.",'아, 맞다!','Oh, right! I almost forgot.','아, 맞다! is what you say when you suddenly remember something.','surprised','neutral',null,'']]],
+['풀다','pul-da',[
+ ['Solve','Did you finish the homework?','다 풀었어!','I solved them all!','풀다 = to solve.','happy','neutral',null,''],
+ ['Untie','This knot is so tight.','내가 풀어 줄게.',"I'll untie it for you.",'풀다 = to untie or undo.','polite','hurt',null,''],
+ ['Blow off steam','How do you deal with stress?','노래방에서 스트레스 풀어.','I blow off steam at karaoke.','풀다 = to release stress or tiredness.','happy','neutral',null,''],
+ ['Make up','Are you two still fighting?','아니, 다 풀었어.','No, we made up.','A fight or hurt feelings can be 풀다 too: smoothed out.','happy','surprised',null,'']]]
+]},
+{id:'little-words',n:'Little words, big mood',d:'Exclamations and tiny words that carry a whole reaction.',w:[
+['아이고','a-i-go',[
+ ['Aches','(Standing up after sitting too long)','아이고, 허리야.','Oof, my back.','A groan of pain or effort.','hurt','neutral',50,'Low groan'],
+ ['Sympathy','I lost my wallet today.','아이고, 어떡해.','Oh no, you poor thing.','Feeling for someone else.','hurt','hurt',75,'Soft, falling'],
+ ['Not again','(A child spills juice again)','아이고, 또!','Oh, not again!','Tired exasperation.','annoyed','surprised',30,'Sharp']]],
+['어머','eo-meo',[
+ ['Surprise','Boo!','어머!','Oh my!','A quick reaction to a shock.','surprised','happy',60,'High, short'],
+ ['Delight','I brought you flowers.','어머, 예쁘다!',"Oh wow, they're beautiful!",'Said more often by women, but anyone can use it.','happy','happy',90,'Rising']]],
+['헐','heol',[
+ ['Bad news','Our flight got cancelled.','헐...','No way... (disbelief)','Casual slang. Not for elders or formal settings.','surprised','hurt',40,'Flat, stunned'],
+ ['Good news','I got the job!','헐, 대박!','Whoa, amazing!','The same 헐 can lead into good news.','surprised','happy',85,'Rising']]],
+['대박','dae-bak',[
+ ['Great','We won concert tickets!','대박!','Awesome!','Anything big and exciting.','happy','happy',90,'Loud'],
+ ['Disaster','I left my laptop on the subway.','대박... 어떡해?',"Oh no, that's huge. What now?",'대박 marks anything big and surprising, good or bad.','surprised','hurt',45,'Stunned']]],
+['자기','ja-gi',[
+ ['Oneself','Who cleaned up?','자기가 했대.','They said they did it themselves.','자기 = oneself.','neutral','neutral',null,''],
+ ['Honey','(A couple on the phone)','자기야, 뭐 해?','Babe, what are you up to?',"Between couples, 자기야 means 'honey'.",'happy','happy',95,'Sweet']]]
+]}
+];
+const G=[
+{n:'Water & weather',s:[
+ {id:'water',f:'water',n:'Flowing water',st:[['똑똑','ttok-ttok','Single drops falling'],['졸졸','jol-jol','A thin, gentle trickle'],['줄줄','jul-jul','A steady, heavier flow'],['콸콸','kwal-kwal','Water gushing out']],ru:'<b>ㅗ → ㅜ</b>: 졸졸 is thin and light, 줄줄 is fuller and heavier.'},
+ {id:'rain',f:'rain',n:'Rain',st:[['보슬보슬','bo-seul-bo-seul','Soft, misty drizzle'],['부슬부슬','bu-seul-bu-seul','Drizzle, a little heavier'],['주룩주룩','ju-ruk-ju-ruk','Steady pouring rain'],['쏴아','sswa-a','A sudden downpour']],ru:'<b>ㅗ → ㅜ</b> again: 보슬보슬 feels lighter than 부슬부슬.'},
+ {id:'boil',f:'boil',n:'Boiling',st:[['보글보글','bo-geul-bo-geul','Small bubbles simmering'],['부글부글','bu-geul-bu-geul','Big bubbles rolling up'],['펄펄','peol-peol','Boiling hard']],ru:'<b>ㅗ → ㅜ</b>: 보글보글 is small and cute, 부글부글 is bigger. 부글부글 also describes anger seething inside.'},
+ {id:'wind',f:'wind',n:'Wind',st:[['솔솔','sol-sol','A soft, steady breeze'],['살랑살랑','sal-lang-sal-lang','A light breeze that sways things'],['쌩쌩','ssaeng-ssaeng','Wind whipping past']],ru:'The tense <b>ㅆ</b> in 쌩쌩 signals speed and force. 쌩쌩 also describes cars zooming by.'}]},
+{n:'Light & motion',s:[
+ {id:'light',f:'light',n:'Light',st:[['반짝','ban-jjak','A small twinkle'],['빤짝','ppan-jjak','A sharper, brighter twinkle'],['번쩍','beon-jjeok','A big, sudden flash']],ru:'<b>ㅏ</b> feels small, <b>ㅓ</b> feels big, and the tense <b>ㅃ</b> makes it sharper.'},
+ {id:'roll',f:'roll',n:'Rolling',st:[['대굴대굴','dae-gul-dae-gul','A small thing rolling lightly'],['데굴데굴','de-gul-de-gul','A bigger thing rolling along'],['떼굴떼굴','tte-gul-tte-gul','Rolling hard and fast']],ru:'<b>ㅐ → ㅔ</b> makes it bigger, and the tense <b>ㄸ</b> adds force. 데굴데굴 also describes rolling on the floor laughing.'},
+ {id:'spin',f:'spin',n:'Spinning',st:[['뱅글뱅글','baeng-geul-baeng-geul','Small, quick turns'],['빙글빙글','bing-geul-bing-geul','Wider turns'],['핑글핑글','ping-geul-ping-geul','Spinning fast, getting dizzy']],ru:'뱅글 is small, 빙글 is bigger, and the aspirated <b>ㅍ</b> in 핑글 makes it faster and stronger.'},
+ {id:'walk',f:'walk',n:'Walking',st:[['아장아장','a-jang-a-jang',"A toddler's small, wobbly steps"],['뚜벅뚜벅','ttu-beok-ttu-beok','Firm, steady steps'],['성큼성큼','seong-keum-seong-keum','Long, big strides']],ru:'Three different words, not vowel pairs, but they line up by step size.'}]},
+{n:'Feelings & body',s:[
+ {id:'heart',f:'heart',n:'Heartbeat',st:[['콩닥콩닥','kong-dak-kong-dak','A light, fluttering heartbeat'],['두근두근','du-geun-du-geun','A pounding heart, nerves or excitement'],['쿵쾅쿵쾅','kung-kwang-kung-kwang','A heart thumping hard']],ru:'Different words on one scale. 쿵쾅쿵쾅 is also the sound of heavy footsteps.'},
+ {id:'laugh',f:'laugh',n:'Laughing',st:[['피식','pi-sik','A quick smirk through the nose'],['킥킥','kik-kik','A giggle you try to hold in'],['하하','ha-ha','An open laugh'],['깔깔','kkal-kkal','Loud, rolling laughter']],ru:'Separate words, but they line up neatly from quiet to loud.'},
+ {id:'cry',f:'cry',n:'Crying',st:[['훌쩍훌쩍','hul-jjeok-hul-jjeok','Sniffling'],['흑흑','heuk-heuk','Sobbing'],['엉엉','eong-eong','Crying out loud']],ru:'From a quiet sniff to a loud wail.'},
+ {id:'tremble',f:'tremble',n:'Trembling',st:[['바들바들','ba-deul-ba-deul','A small, light trembling'],['부들부들','bu-deul-bu-deul','Shaking hard, from cold, fear or anger']],ru:'<b>ㅏ → ㅜ</b>: 바들바들 is smaller and lighter than 부들부들.'}]}
+];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const slug=r=>r.toLowerCase().replace(/[^a-z]/g,'');
+const ALL=[];C.forEach((c,ci)=>c.w.forEach((w,wi)=>ALL.push({ci,wi,w,id:slug(w[1]),hay:(w[0]+' '+w[1]+' '+w[2].map(s=>s.join(' ')).join(' ')).toLowerCase()})));
+const SETS=[];G.forEach((g,gi)=>g.s.forEach((s,si)=>SETS.push({gi,si,s})));
+$('nw').textContent=ALL.length;$('ns').textContent=SETS.length;
+let st={c:0,w:0,s:0,g:0,set:0,k:.35,q:''};
+
+function face(m,col,x,cls){
+ const y=180;let e='',mo='',ex='';
+ const bl=`<ellipse cx="${x-30}" cy="${y+14}" rx="9" ry="5" fill="#ff8fa3" stroke="none"/><ellipse cx="${x+30}" cy="${y+14}" rx="9" ry="5" fill="#ff8fa3" stroke="none"/>`;
+ if(m==='happy'){e=`<path d="M${x-28} ${y-6}q9-14 18 0M${x+10} ${y-6}q9-14 18 0"/>`;mo=`<path d="M${x-20} ${y+14}q20 30 40 0z" fill="#c0392b"/>`;ex=bl}
+ else if(m==='polite'){e=`<path d="M${x-28} ${y-8}q9 9 18 0M${x+10} ${y-8}q9 9 18 0"/>`;mo=`<path d="M${x-12} ${y+20}q12 10 24 0"/>`;ex=bl}
+ else if(m==='hurt'){e=`<path d="M${x-28} ${y-14}l14 6-14 6M${x+28} ${y-14}l-14 6 14 6"/>`;mo=`<path d="M${x-15} ${y+24}q5-7 10 0t10 0t10 0"/>`;ex=`<path d="M${x+46} ${y-46}q10 16 0 20q-10-4 0-20z" fill="#6cc4ff"/>`}
+ else if(m==='annoyed'){e=`<path d="M${x-32} ${y-22}l20 8M${x+32} ${y-22}l-20 8M${x-28} ${y-2}h16M${x+12} ${y-2}h16"/>`;mo=`<path d="M${x-14} ${y+24}l28-5"/>`;ex=`<path d="M${x+34} ${y-58}q9 9 0 18M${x+52} ${y-58}q-9 9 0 18" stroke="#ff3b30"/>`}
+ else if(m==='surprised'){e=`<circle cx="${x-17}" cy="${y-6}" r="7" fill="#111"/><circle cx="${x+17}" cy="${y-6}" r="7" fill="#111"/>`;mo=`<ellipse cx="${x}" cy="${y+26}" rx="9" ry="12" fill="#7a1f16"/>`;ex=`<path d="M${x-42} ${y-62}l-9-11M${x} ${y-74}v-13M${x+42} ${y-62}l9-11"/>`}
+ else {e=`<circle cx="${x-17}" cy="${y-6}" r="5" fill="#111"/><circle cx="${x+17}" cy="${y-6}" r="5" fill="#111"/>`;mo=`<path d="M${x-10} ${y+22}h20"/>`}
+ return `<g class="${cls}" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M${x-62} 300q0-64 62-64q62 0 62 64z" fill="${col}"/><circle cx="${x}" cy="${y}" r="52" fill="#ffe0bd"/><path d="M${x-52} ${y-6}q0-54 52-54q52 0 52 54q-20-22-52-26q-32 4-52 26z" fill="${cls?'#2b1d14':'#5a3b22'}"/>${e}${mo}${ex}</g>`;
+}
+
+function cats(){
+ $('cats').innerHTML=C.map((c,i)=>`<button class="chip" data-i="${i}" aria-pressed="${!st.q&&i===st.c}">${esc(c.n)}<small>${c.w.length}</small></button>`).join('');
+ $('cdesc').textContent=st.q?`Results for “${st.q}”`:C[st.c].d;
+}
+function grid(){
+ const q=st.q.trim().toLowerCase();
+ const list=q?ALL.filter(a=>a.hay.includes(q)):ALL.filter(a=>a.ci===st.c);
+ $('grid').innerHTML=list.map(a=>`<button class="card" data-ci="${a.ci}" data-wi="${a.wi}" aria-current="${a.ci===st.c&&a.wi===st.w}"><b>${esc(a.w[0])}</b><span>${esc(a.w[1])}</span><em>${a.w[2].length} meanings</em></button>`).join('');
+ $('empty').hidden=list.length>0;
+}
+function scene(){
+ const c=C[st.c],x=c.w[st.w],sc=x[2][st.s];
+ const [l,cue,ko,m,n,me,o,t,p]=sc;
+ $('panel').innerHTML=`<svg viewBox="0 0 400 300" role="img" aria-label="${esc(l)}"><defs><pattern id="dt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.6" fill="#0001"/></pattern></defs><rect width="400" height="300" fill="url(#dt)"/>${face(o,'#6aa8ff',100,'')}${face(me,'#ff7a5c',300,'sp')}</svg><div class="bub cue">${esc(cue)}</div><div class="bub say">${esc(ko)}</div>`;
+ $('tabs').innerHTML=x[2].map((s,i)=>`<button class="tab" data-i="${i}" aria-pressed="${i===st.s}">${i+1}. ${esc(s[0])}</button>`).join('');
+ const meter=t==null?'':`<div class="lab"><span>Cold</span><span>Warm</span></div><div class="bar"><i style="left:${t}%"></i></div>`;
+ $('info').innerHTML=`<span class="cat">${esc(c.n)}</span><p class="ko">${esc(x[0])}</p><p class="rom">${esc(x[1])} · meaning ${st.s+1} of ${x[2].length}</p><p class="means">${esc(m)}</p><p class="note">${esc(n)}</p>${meter}${p?`<p class="pitch"><b>Tone:</b> ${esc(p)}</p>`:''}<div class="step"><button id="prev">← Previous</button><button id="next">Next →</button></div>`;
+ save();
+}
+function openWord(ci,wi,scroll){
+ st.c=ci;st.w=wi;st.s=0;
+ try{history.replaceState(null,'','#'+slug(C[ci].w[wi][1]))}catch(e){}
+ cats();grid();scene();
+ if(scroll)$('stage').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.q='';$('q').value='';openWord(+b.dataset.i,0,false)});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;openWord(+b.dataset.ci,+b.dataset.wi,true)});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;st.s=+b.dataset.i;scene()});
+$('info').addEventListener('click',e=>{
+ const n=C[st.c].w[st.w][2].length;
+ if(e.target.id==='next'){if(st.s<n-1)st.s++;else{const i=ALL.findIndex(a=>a.ci===st.c&&a.wi===st.w),a=ALL[(i+1)%ALL.length];return openWord(a.ci,a.wi,false)}scene()}
+ if(e.target.id==='prev'){if(st.s>0)st.s--;else{const i=ALL.findIndex(a=>a.ci===st.c&&a.wi===st.w),a=ALL[(i-1+ALL.length)%ALL.length];st.c=a.ci;st.w=a.wi;st.s=a.w[2].length-1;cats();grid()}scene()}
+});
+$('q').addEventListener('input',e=>{st.q=e.target.value;cats();grid()});
+
+// sound-word scales
+const cv=$('cv'),cx=cv.getContext('2d');let W=0,H=0,P=[],acc=0,t=0,last=performance.now();
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);if(red)draw(0)}
+const ro=new ResizeObserver(size);ro.observe(cv);
+const cur=()=>G[st.g].s[st.set];
+function groups(){
+ $('groups').innerHTML=G.map((g,i)=>`<button class="chip" data-i="${i}" aria-pressed="${i===st.g}">${esc(g.n)}<small>${g.s.length}</small></button>`).join('');
+ $('sets').innerHTML=G[st.g].s.map((s,i)=>`<button class="chip" data-i="${i}" aria-pressed="${i===st.set}">${esc(s.n)}</button>`).join('');
+}
+function word(){
+ const x=cur(),n=x.st.length,i=Math.round(st.k*(n-1)),w=x.st[i];
+ $('word').textContent=w[0];$('word').style.fontSize=`clamp(44px,${7+st.k*4}vw,${80+st.k*40}px)`;
+ $('wrom').textContent=w[1];$('wm').textContent=w[2];
+ $('ticks').innerHTML=x.st.map((s,j)=>`<button data-j="${j}" aria-current="${j===i}">${esc(s[0])}</button>`).join('');
+ $('rule').innerHTML=x.ru;$('k').value=st.k;
+ save();if(red)draw(0);
+}
+$('groups').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.g=+b.dataset.i;st.set=0;P=[];groups();word()});
+$('sets').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.set=+b.dataset.i;P=[];groups();word()});
+$('k').addEventListener('input',e=>{st.k=+e.target.value;word()});
+$('ticks').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.k=+b.dataset.j/(cur().st.length-1);word()});
+
+const R=Math.random,PI=Math.PI;
+function dot(x,y,r,c){cx.fillStyle=c;cx.beginPath();cx.arc(x,y,Math.max(0,r),0,7);cx.fill()}
+function line(a,b,c,d){cx.beginPath();cx.moveTo(a,b);cx.lineTo(c,d);cx.stroke()}
+function syl(x0,y0,r,k,rate){const x=cur(),s=x.st[Math.round(k*(x.st.length-1))][0][0];acc+=rate;while(acc>1){acc--;P.push({x:x0+(R()-.5)*r*2.4,y:y0-r,vx:(R()-.5)*30,vy:-60-k*80,r:14+k*26,d:3,s,a:1})}}
+function head(x0,y0,r,col){dot(x0,y0,r,col);cx.beginPath();cx.arc(x0,y0,r,0,7);cx.stroke()}
+const F={
+ water(dt,k,fl){const x0=W/2,top=H*.2;
+  cx.fillStyle='#5bb8ff';cx.fillRect(0,fl,W,H-fl);line(0,fl,W,fl);
+  if(k>.3){const w=3+(k-.3)/.7*48;cx.fillRect(x0-w/2,top,w,fl-top)}
+  acc+=dt*(1.2+k*k*60);while(acc>1){acc--;P.push({x:x0+(R()-.5)*k*30,y:top,vx:0,vy:40,r:3+k*6,d:1})}
+  cx.fillStyle='#a9b4bf';cx.fillRect(x0-110,top-46,104,28);cx.strokeRect(x0-110,top-46,104,28);cx.fillRect(x0-24,top-46,48,46);cx.strokeRect(x0-24,top-46,48,46)},
+ rain(dt,k,fl){
+  cx.fillStyle=`rgb(${150-k*80},${160-k*80},${175-k*80})`;for(let i=0;i<6;i++){cx.beginPath();cx.ellipse(W*(i/5),18,W*.16,34,0,0,7);cx.fill()}
+  cx.fillStyle='#8ea3b5';cx.fillRect(0,fl,W,H-fl);
+  acc+=dt*(6+k*k*420);while(acc>1){acc--;P.push({x:R()*W*1.2-W*.1,y:30,vx:k*k*220,vy:220+k*900,r:4+k*24,d:2})}},
+ boil(dt,k){const l=W*.24,r=W*.76,top=H*.4,bot=H*.8,sur=H*.48+Math.sin(t*8)*k*6;
+  for(let i=0;i<7;i++){const x=l+(r-l)*(i+.5)/7,h=10+k*36*(.6+.4*Math.sin(t*12+i*2));cx.fillStyle=i%2?'#ff9f1c':'#ff3b30';cx.beginPath();cx.moveTo(x-12,H*.94);cx.quadraticCurveTo(x,H*.94-h*2,x+12,H*.94);cx.fill()}
+  cx.fillStyle='#8a94a0';cx.fillRect(l-10,bot,r-l+20,10);
+  cx.fillStyle='#bfe3ff';cx.fillRect(l,sur,r-l,bot-sur);cx.strokeRect(l,top,r-l,bot-top);line(l-18,top,l,top);line(r,top,r+18,top);
+  acc+=dt*(3+k*k*70);while(acc>1){acc--;P.push({x:l+10+R()*(r-l-20),y:bot-4,vy:-(40+k*140),r:2+R()*(2+k*12),d:6,sur})}
+  if(k>.35){cx.strokeStyle=`rgba(120,120,120,${(k-.35)*1.2})`;for(let i=0;i<4;i++){const x=l+(r-l)*(i+.5)/4;cx.beginPath();for(let j=0;j<20;j++){const yy=top-6-j*5;cx.lineTo(x+Math.sin(j*.6-t*4+i)*8,yy)}cx.stroke()}cx.strokeStyle='#111'}},
+ wind(dt,k,fl){cx.fillStyle='#bfe8a0';cx.fillRect(0,fl,W,H-fl);cx.strokeStyle='#3d8b3d';
+  for(let x=6;x<W;x+=14){const b=Math.sin(t*(1.5+k*6)+x*.05)*(.15+k*.2)+k*.9;line(x,fl,x+Math.sin(b)*34,fl-Math.cos(b)*34)}
+  cx.strokeStyle='#111';
+  acc+=dt*(1+k*k*28);while(acc>1){acc--;P.push({x:-20,y:H*.1+R()*H*.65,vx:40+k*620+R()*60,vy:0,r:6+R()*4,d:7,ph:R()*6})}
+  if(k>.55){cx.strokeStyle=`rgba(255,255,255,.9)`;cx.lineWidth=3;for(let i=0;i<6;i++){const y=H*(.15+i*.11),x=((t*(400+k*900)+i*170)%(W+300))-150;line(x,y,x+90+k*80,y)}cx.strokeStyle='#111';cx.lineWidth=3}},
+ light(dt,k){const x0=W/2,y0=H/2,pu=1+.15*Math.sin(t*(3+k*9)),ro=(18+k*80)*pu;
+  for(let i=0;i<14;i++)dot((i*97%100)/100*W,(i*53%100)/100*H,1+Math.max(0,Math.sin(t*2+i))*1.5,'#fff9');
+  const g=cx.createRadialGradient(x0,y0,0,x0,y0,ro*2.6);g.addColorStop(0,'#fff6b0');g.addColorStop(1,'#fff6b000');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  if(k>.6){cx.strokeStyle='#ffe066';cx.lineWidth=4;for(let i=0;i<12;i++){const b=i*PI/6+t*.4;line(x0+Math.cos(b)*ro*1.3,y0+Math.sin(b)*ro*1.3,x0+Math.cos(b)*ro*(2+k),y0+Math.sin(b)*ro*(2+k))}}
+  cx.fillStyle='#ffd400';cx.strokeStyle='#111';cx.lineWidth=3;cx.beginPath();
+  for(let i=0;i<10;i++){const b=-PI/2+i*PI/5,rr=i%2?ro*.42:ro;cx.lineTo(x0+Math.cos(b)*rr,y0+Math.sin(b)*rr)}cx.closePath();cx.fill();cx.stroke();
+  if(k>.6){cx.fillStyle=`rgba(255,250,210,${Math.max(0,1-(t%1.6)/.3)*(k-.6)*2.2})`;cx.fillRect(0,0,W,H)}},
+ roll(dt,k,fl){line(0,fl,W,fl);
+  const r=14+k*40,sp=60+k*440,x=((t*sp)%(W+r*2))-r,y=fl-r-Math.abs(Math.sin(x/r))*k*8,a=x/r;
+  if(k>.45){cx.strokeStyle='#999';for(let i=0;i<3;i++)line(x-r-10-i*4,y-r*.5+i*r*.5,x-r-30-k*60,y-r*.5+i*r*.5);cx.strokeStyle='#111'}
+  head(x,y,r,'#ff7a45');cx.beginPath();for(const b of[a,a+PI/2]){cx.moveTo(x+Math.cos(b)*r,y+Math.sin(b)*r);cx.lineTo(x-Math.cos(b)*r,y-Math.sin(b)*r)}cx.stroke()},
+ spin(dt,k){const x0=W/2,y0=H/2,rad=Math.min(W,H)*(.08+Math.min(k,.5)*.5),w=3+k*k*16,br=9+k*6;
+  for(let i=14;i>=0;i--){const a=t*w-i*.12;dot(x0+Math.cos(a)*rad,y0+Math.sin(a)*rad,br*(1-i/18),`rgba(47,107,255,${.08+.06*(14-i)/2})`)}
+  const a=t*w;head(x0+Math.cos(a)*rad,y0+Math.sin(a)*rad,br,'#2f6bff');dot(x0,y0,4,'#111');
+  if(k>.7){cx.strokeStyle='#ff3b30';cx.beginPath();for(let j=0;j<40;j++){const b=j*.4-t*6,rr=j*.7;cx.lineTo(x0+Math.cos(b)*rr,y0-rad-30+Math.sin(b)*rr*.5)}cx.stroke();cx.strokeStyle='#111'}},
+ walk(dt,k,fl){line(0,fl,W,fl);
+  const sc=.6+k*.55,L=H*.17*sc,fr=2.6-k*1.4,amp=.3+k*.5,ph=t*fr*PI*2,sp=2*L*Math.sin(amp)*fr*1.6;
+  const x=((t*sp)%(W+120))-60,hipY=fl-L*Math.cos(amp*.5),tilt=Math.sin(ph)*(1-k)*.18;
+  cx.lineWidth=6;const s=Math.sin(ph)*amp;
+  line(x,hipY,x+Math.sin(s)*L,hipY+Math.cos(s)*L);line(x,hipY,x-Math.sin(s)*L,hipY+Math.cos(s)*L);
+  const nx=x+Math.sin(tilt)*L*1.1,ny=hipY-Math.cos(tilt)*L*1.1;line(x,hipY,nx,ny);
+  line(nx,ny+L*.15,nx-Math.sin(s)*L*.7,ny+L*.15+Math.cos(s)*L*.7);line(nx,ny+L*.15,nx+Math.sin(s)*L*.7,ny+L*.15+Math.cos(s)*L*.7);
+  cx.lineWidth=3;const hr=L*(.5-.22*k);head(nx,ny-hr*.9,hr,'#ffe0bd');dot(nx+hr*.35,ny-hr,2.5,'#111')},
+ heart(dt,k){const x0=W/2,y0=H*.55,bpm=70+k*110,ph=(t*bpm/60)%1;
+  const pu=ph<.15?Math.sin(ph/.15*PI):(ph>.25&&ph<.38?.6*Math.sin((ph-.25)/.13*PI):0),s=Math.min(W,H)*.24*(1+pu*(.06+k*.3));
+  if(k>.55&&pu>.2){cx.strokeStyle='#ff3b30';cx.lineWidth=4;for(let i=0;i<8;i++){const b=i*PI/4;line(x0+Math.cos(b)*s*1.3,y0-s*.2+Math.sin(b)*s*1.3,x0+Math.cos(b)*s*1.6,y0-s*.2+Math.sin(b)*s*1.6)}cx.strokeStyle='#111';cx.lineWidth=3}
+  cx.fillStyle='#ff3b30';cx.beginPath();cx.moveTo(x0,y0+s*.9);cx.bezierCurveTo(x0+s*1.4,y0,x0+s*.7,y0-s,x0,y0-s*.35);cx.bezierCurveTo(x0-s*.7,y0-s,x0-s*1.4,y0,x0,y0+s*.9);cx.fill();cx.stroke();
+  syl(x0,y0,s,k,dt*bpm/60*.8)},
+ laugh(dt,k){const r=Math.min(W,H)*.27,x0=W/2+Math.sin(t*30)*k*k*10,y0=H*.52-Math.abs(Math.sin(t*(4+k*10)))*k*10;
+  head(x0,y0,r,'#ffd166');cx.lineWidth=4;cx.beginPath();
+  if(k<.3){cx.moveTo(x0-r*.4,y0-r*.15);cx.lineTo(x0-r*.2,y0-r*.15);cx.moveTo(x0+r*.2,y0-r*.15);cx.lineTo(x0+r*.4,y0-r*.15)}
+  else{cx.moveTo(x0-r*.45,y0-r*.1);cx.quadraticCurveTo(x0-r*.3,y0-r*.35,x0-r*.15,y0-r*.1);cx.moveTo(x0+r*.15,y0-r*.1);cx.quadraticCurveTo(x0+r*.3,y0-r*.35,x0+r*.45,y0-r*.1)}
+  cx.stroke();
+  if(k<.2){cx.beginPath();cx.moveTo(x0-r*.15,y0+r*.4);cx.quadraticCurveTo(x0+r*.15,y0+r*.42,x0+r*.35,y0+r*.22);cx.stroke()}
+  else{const h=r*(.08+k*.5),w=r*(.3+k*.3);cx.fillStyle='#8b1e1e';cx.beginPath();cx.moveTo(x0-w,y0+r*.25);cx.quadraticCurveTo(x0,y0+r*.25+h*2,x0+w,y0+r*.25);cx.closePath();cx.fill();cx.stroke()}
+  if(k>.8){dot(x0-r*.55,y0+(t*40%20),5,'#6cc4ff');dot(x0+r*.55,y0+(t*40%20),5,'#6cc4ff')}
+  syl(x0,y0,r,k,dt*(.5+k*k*9))},
+ cry(dt,k){const r=Math.min(W,H)*.27,x0=W/2+Math.sin(t*24)*k*4,y0=H*.5+Math.sin(t*(3+k*8))*k*4;
+  head(x0,y0,r,'#ffe0bd');cx.lineWidth=4;cx.beginPath();
+  cx.moveTo(x0-r*.5,y0-r*.3);cx.lineTo(x0-r*.18,y0-r*.44);cx.moveTo(x0+r*.5,y0-r*.3);cx.lineTo(x0+r*.18,y0-r*.44);cx.stroke();
+  if(k<.35){dot(x0-r*.3,y0-r*.12,5,'#111');dot(x0+r*.3,y0-r*.12,5,'#111')}
+  else{cx.beginPath();cx.moveTo(x0-r*.45,y0-r*.15);cx.quadraticCurveTo(x0-r*.3,y0+r*.02,x0-r*.15,y0-r*.15);cx.moveTo(x0+r*.15,y0-r*.15);cx.quadraticCurveTo(x0+r*.3,y0+r*.02,x0+r*.45,y0-r*.15);cx.stroke()}
+  if(k<.3){cx.beginPath();cx.moveTo(x0-r*.2,y0+r*.42);cx.quadraticCurveTo(x0,y0+r*.32,x0+r*.2,y0+r*.42);cx.stroke()}
+  else{const h=r*(.1+k*.4),w=r*(.2+k*.25);cx.fillStyle='#8b1e1e';cx.beginPath();cx.ellipse(x0,y0+r*.45,w,h*.7,0,0,7);cx.fill();cx.stroke()}
+  const tr=k<.15?.4:1+k*k*14;acc+=dt*tr;while(acc>1){acc--;const sd=R()<.5?-1:1;P.push({x:x0+sd*r*.32,y:y0-r*.05,vx:sd*(k>.7?40+R()*120:R()*10),vy:k>.7?-60*R():10,r:4+k*3,d:8})}},
+ tremble(dt,k){const r=Math.min(W,H)*.27,a=1.5+k*12,x0=W/2+Math.sin(t*44)*a,y0=H*.5+Math.cos(t*39)*a*.3;
+  cx.strokeStyle='#666';for(let i=-1;i<=1;i+=2)for(let j=0;j<2+k*3;j++)line(W/2+i*(r+14+j*10),H*.5-r*.4+j*12,W/2+i*(r+14+j*10),H*.5+r*.1+j*12);cx.strokeStyle='#111';
+  head(x0,y0,r,'#cfe8ff');cx.lineWidth=4;
+  dot(x0-r*.3,y0-r*.12,7+k*3,'#111');dot(x0+r*.3,y0-r*.12,7+k*3,'#111');
+  cx.beginPath();cx.moveTo(x0-r*.5,y0-r*.38);cx.lineTo(x0-r*.18,y0-r*.48);cx.moveTo(x0+r*.5,y0-r*.38);cx.lineTo(x0+r*.18,y0-r*.48);cx.stroke();
+  cx.beginPath();cx.moveTo(x0-r*.35,y0+r*.4);for(let i=1;i<=6;i++)cx.lineTo(x0-r*.35+i*r*.7/6,y0+r*.4+(i%2?-1:1)*(4+k*6));cx.stroke();
+  if(k>.5)dot(x0+r*.7,y0-r*.6,6,'#6cc4ff')}
+};
+const BG={light:'#1b2340',rain:'#dfe7ef',wind:'#d8efff',heart:'#fff0f0'};
+function draw(dt){
+ const k=st.k,f=cur().f,fl=H*.86;
+ cx.fillStyle=BG[f]||'#fffaf0';cx.fillRect(0,0,W,H);cx.lineWidth=3;cx.strokeStyle='#111';cx.lineCap='round';
+ F[f](dt,k,fl);
+ for(const p of P){
+  cx.lineWidth=2;
+  if(p.d===1){p.vy+=900*dt;p.y+=p.vy*dt;dot(p.x,p.y,p.r,'#5bb8ff');if(p.y>fl){p.dead=1;for(let i=0;i<1+k*4;i++)P.push({x:p.x,y:fl,vx:(R()-.5)*(40+160*k),vy:-80-R()*200*k,r:2+k*2,d:4})}}
+  else if(p.d===4){p.vy+=900*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;dot(p.x,p.y,p.r,'#5bb8ff');if(p.y>fl+2)p.dead=1}
+  else if(p.d===2){p.x+=p.vx*dt;p.y+=p.vy*dt;cx.strokeStyle='#3a7bd5';cx.lineWidth=1.5+k*2;line(p.x,p.y,p.x-p.vx*.02,p.y-p.r);if(p.y>fl){p.dead=1;if(k>.5&&R()<.3)P.push({x:p.x,y:fl,r:2,d:5,a:1})}}
+  else if(p.d===5){p.r+=dt*40;p.a-=dt*2.5;cx.strokeStyle=`rgba(58,123,213,${Math.max(0,p.a)})`;cx.beginPath();cx.ellipse(p.x,p.y+4,p.r,p.r*.3,0,0,7);cx.stroke();if(p.a<=0)p.dead=1}
+  else if(p.d===3){p.x+=p.vx*dt;p.y+=p.vy*dt;p.a-=dt*.6;cx.fillStyle=`rgba(17,17,17,${Math.max(0,p.a)})`;cx.font=`900 ${p.r}px "Noto Sans KR",sans-serif`;cx.fillText(p.s,p.x,p.y);if(p.a<=0)p.dead=1}
+  else if(p.d===6){p.y+=p.vy*dt;if(p.y<p.sur+4)p.dead=1;cx.strokeStyle='#2a7fd0';cx.fillStyle='#fff';cx.beginPath();cx.arc(p.x+Math.sin(p.y*.1)*2,p.y,p.r,0,7);cx.fill();cx.stroke()}
+  else if(p.d===7){p.x+=p.vx*dt;p.y+=Math.sin(t*3+p.ph)*40*dt;cx.save();cx.translate(p.x,p.y);cx.rotate(t*4+p.ph);cx.fillStyle='#4caf50';cx.beginPath();cx.ellipse(0,0,p.r*1.6,p.r*.7,0,0,7);cx.fill();cx.restore();if(p.x>W+30)p.dead=1}
+  else if(p.d===8){p.vy+=500*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;dot(p.x,p.y,p.r,'#4fb3ff');if(p.y>H+10)p.dead=1}
+ }
+ cx.strokeStyle='#111';P=P.filter(p=>!p.dead);if(P.length>900)P=P.slice(-900);
+}
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt;draw(dt);requestAnimationFrame(loop)}
+
+function save(){window.claude?.hot?.snapshot?.(()=>st)}
+function fromHash(){
+ const h=location.hash.slice(1);if(!h)return false;
+ const a=ALL.find(a=>a.id===h);if(a){st.c=a.ci;st.w=a.wi;st.s=0;return true}
+ const s=SETS.find(x=>'sound-'+x.s.id===h);if(s){st.g=s.gi;st.set=s.si;return true}
+ return false;
+}
+addEventListener('hashchange',()=>{if(fromHash()){cats();grid();scene();groups();word()}});
+function start(d){
+ if(d&&typeof d.c==='number')Object.assign(st,d);
+ fromHash();
+ if(!C[st.c]||!C[st.c].w[st.w]){st.c=0;st.w=0}if(!C[st.c].w[st.w][2][st.s])st.s=0;
+ if(!G[st.g]||!G[st.g].s[st.set]){st.g=0;st.set=0}
+ $('q').value=st.q||'';
+ cats();grid();scene();groups();word();size();
+ if(!red)requestAnimationFrame(loop);
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

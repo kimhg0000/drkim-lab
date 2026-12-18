@@ -45,6 +45,7 @@
   --cat-psy:#8A4A60;
   --cat-travel:#2F6F8F;
   --cat-food:#B85D3B;
+  --cat-korean:#B23A48;
 
   --serif:'Newsreader',Georgia,'Times New Roman',serif;
   --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
@@ -85,6 +86,7 @@ html[data-theme="dark"]{
   --cat-psy:#DDA0B4;
   --cat-travel:#7FC0DA;
   --cat-food:#E89B7D;
+  --cat-korean:#F0899A;
 }
 
 [data-cat="ai-workflows"]{--cat:var(--cat-ai);}
@@ -92,6 +94,7 @@ html[data-theme="dark"]{
 [data-cat="psychology"]{--cat:var(--cat-psy);}
 [data-cat="korea-travel"]{--cat:var(--cat-travel);}
 [data-cat="korean-food"]{--cat:var(--cat-food);}
+[data-cat="korean-language"]{--cat:var(--cat-korean);}
 
 /* ---------- reset ---------- */
 *,*::before,*::after{box-sizing:border-box;}

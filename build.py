@@ -96,6 +96,13 @@ CATEGORIES = [
         "order": "05",
         "lede": "Restaurants, bars, and the occasional chain, recorded as a customer: what it cost, what came out of the kitchen, and whether I would go back.",
     },
+    {
+        "slug": "korean-language",
+        "name": "Korean Language",
+        "blurb": "Korean words that change with the mood, explained with scenes, tone, and the interactive Nuance Notebook.",
+        "order": "06",
+        "lede": "The Korean that textbooks flatten: words whose meaning shifts with tone and situation, sound words on a scale, and the polite phrases nobody means literally.",
+    },
 ]
 CAT_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
 THREADS_WORD = NUM_WORD.get(len(CATEGORIES), str(len(CATEGORIES)))
@@ -461,7 +468,9 @@ def site_header(root, active=""):
         naver("category/psychology/", "Psychology"),
         naver("category/korea-travel/", "Korea Travel"),
         naver("category/korean-food/", "Korean Food"),
+        naver("category/korean-language/", "Korean Language"),
         naver("prompts/", "Prompts"),
+        naver("nuance/", "Nuance Notebook"),
         naver("about/", "About"),
     ]
     return f"""<header class="site-head" id="site-head">

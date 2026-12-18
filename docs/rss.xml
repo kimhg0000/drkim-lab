@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:31:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:25:59 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Measurement Before Paths in Structural Equation Modeling</title>
@@ -25,12 +25,44 @@
       <description>Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.</description>
     </item>
     <item>
+      <title>쓰다, 타다, 차다: Korean Verbs With Many Meanings</title>
+      <link>https://deskinkorea.com/posts/korean-verbs-many-meanings/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-verbs-many-meanings/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>Write, use, wear, bitter. Ride, burn, mix. Cold, kick, full. Six everyday Korean verbs that do several unrelated jobs, and how context sorts them out.</description>
+    </item>
+    <item>
+      <title>Korean Sound Words: Why 졸졸 Is Small and 줄줄 Is Big</title>
+      <link>https://deskinkorea.com/posts/korean-sound-words-vowels/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-sound-words-vowels/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>Korean onomatopoeia comes in families. Swap a bright vowel for a dark one and the thing gets bigger; add a tense consonant and it gets stronger.</description>
+    </item>
+    <item>
+      <title>Nuance Notebook: 29 Tricky Korean Words in Comic Scenes</title>
+      <link>https://deskinkorea.com/posts/korean-nuance-notebook/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-nuance-notebook/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>A free interactive page for Korean learners: open a word, flip through comic scenes, and see how tone changes its meaning. Plus an animated scale for Korean sound words.</description>
+    </item>
+    <item>
       <title>Haeundae, Gwangalli and Gamcheon in Three Days</title>
       <link>https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</link>
       <guid isPermaLink="true">https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Busan&#x27;s three famous stops are further apart than the list suggests: 75 minutes between two of them on the fastest bus. The order matters more than the list, and the village changes its rules on 1 January.</description>
+    </item>
+    <item>
+      <title>What 괜찮아요 Really Means: Four Situations</title>
+      <link>https://deskinkorea.com/posts/gwaenchanayo-meaning/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/gwaenchanayo-meaning/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>It&#x27;s okay, no thanks, I&#x27;m fine, and this is pretty good. One Korean word, four jobs, and the tone that tells them apart.</description>
     </item>
     <item>
       <title>Values vs. Goals in ACT: Moving Toward Committed Action</title>
@@ -135,38 +167,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>OpenAI shipped a model that keeps working overnight, Google shipped object-level image editing and cheaper transcription, and Anthropic delayed its next frontier training run by six weeks. The numbers each company published, and the ones independent boards measured.</description>
-    </item>
-    <item>
-      <title>Regression, Three Ways: A Slope, a Stack, an S-Curve</title>
-      <link>https://deskinkorea.com/posts/stat-13-regression-types/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-13-regression-types/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.</description>
-    </item>
-    <item>
-      <title>Half the Questions, Almost All the Reliability</title>
-      <link>https://deskinkorea.com/posts/psych-01-career-decision-self-efficacy/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/psych-01-career-decision-self-efficacy/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>The 25-item CDMSE-SF cut a fifty-item scale in half and kept the alphas. Three decades of use later, what it supports is a total score, not five tidy subscales.</description>
-    </item>
-    <item>
-      <title>Why a Frightening Bridge Made a Stranger More Attractive</title>
-      <link>https://deskinkorea.com/posts/suspension-bridge-attraction/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/suspension-bridge-attraction/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.</description>
-    </item>
-    <item>
-      <title>Simple Regression: One Hour, 2.40 Points</title>
-      <link>https://deskinkorea.com/posts/stat-12-simple-linear-regression/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-12-simple-linear-regression/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.</description>
     </item>
   </channel>
 </rss>
