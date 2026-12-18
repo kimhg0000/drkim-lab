@@ -66,11 +66,6 @@ Cheaper: light rail to Sasang, then Line 2. The change falls inside the 30-minut
 
 Haeundae and Gwangalli are neighbours on Line 2 and belong on the same day. Gamcheon sits near Jagalchi and Nampo-dong, so it goes with those; sandwiching it between two Haeundae mornings costs two and a half hours in buses.
 
-<figure>
-  <img src="{{ROOT}}assets/img/korea-travel/kt04-04-gamcheon-village.jpg" alt="Hundreds of small painted houses stacked on a steep hillside, with a wooded mountain above" width="1920" height="1200" loading="lazy">
-  <figcaption>Gamcheon is a working neighbourhood of about 1,300 residents before it is a photo spot. Photo: Basile Morin, CC BY-SA 4.0.</figcaption>
-</figure>
-
 ## Haeundae, in the right hour
 
 The beach is free and open all year; in December there is no swimming, and the 1.5 km of sand is for walking, Dongbaek Island at the west end, the LCT towers and Mipo at the east. Weekday mornings are empty.
@@ -85,6 +80,11 @@ Ten minutes inland is **Haeundae Traditional Market**, 09:00 to 22:00 daily:
 | Eomuk, fish cake | a few thousand won a skewer | with a paper cup of hot broth at the counter |
 
 The hotteok queue moves: someone takes your order in the line, and 15 minutes on a Saturday is normal. Carry small notes; the older snack windows still want cash or a bank transfer.
+
+<figure>
+  <img src="{{ROOT}}assets/img/korea-travel/kt04-05-haeundae-market.jpg" alt="A night-time market alley with lit shop signs, food stalls on the left and people walking away from the camera" width="1920" height="1275" loading="lazy">
+  <figcaption>Haeundae Traditional Market after dark, when the snack windows are busiest. Photo: HappyMidnight, CC BY-SA 3.0.</figcaption>
+</figure>
 
 ## The Blue Line Park, and the one-way problem
 
@@ -131,6 +131,7 @@ Gwangalli is Haeundae's opposite: a shorter beach, a bridge in the water, and a 
 **Gwangan Station, exit 3** is 700 metres and 12 minutes from the sand. Be there by 18:40 for a spot at the front; the beach is long enough that latecomers still see everything.
 
 **Dinner is shellfish.** The beachfront grills sell unlimited clams, scallops and abalone for ₩38,000 to ₩42,500 a person, noodle pot and stew included, drinks on top. A single set without refills is about ₩35,000 a person and enough for most people.
+
 **The last train to Haeundae leaves Gwangan at 00:20.** After that, a night bus or a taxi: ₩4,800 for 2 km, plus 20 to 30 percent between 23:00 and 04:00.
 
 ## Gamcheon, before the rules change
@@ -145,12 +146,12 @@ Gamcheon is a hillside of 1,300 residents that became a tourist site one painted
 
 **Ride up, walk down.** The village is built on a slope, and walking up from the bottom is an hour of stairs before you have seen anything. Take the bus to the top, follow the alleys down past the photo spots to the centre.
 
-**From 1 January 2027 the village has visitor hours.** Saha District designated 122,200 square metres a special management area in August 2026: from January the residential lanes are open to visitors 09:00 to 18:00 only. The same hours apply to visitor vehicles, taxis included, on the kilometre of Gamnae 2-ro between the centre and the Shadow of Memory photo spot. Groups of ten or more must buy a map, ₩2,000 now and ₩3,000 from January. Fines for the vehicle rule start in 2028, but the gate staff will already turn cars around.
-
 <figure>
-  <img src="{{ROOT}}assets/img/korea-travel/kt04-05-haeundae-market.jpg" alt="A night-time market alley with lit shop signs, food stalls on the left and people walking away from the camera" width="1920" height="1275" loading="lazy">
-  <figcaption>Haeundae Traditional Market after dark, when the snack windows are busiest. Photo: HappyMidnight, CC BY-SA 3.0.</figcaption>
+  <img src="{{ROOT}}assets/img/korea-travel/kt04-04-gamcheon-village.jpg" alt="Hundreds of small painted houses stacked on a steep hillside, with a wooded mountain above" width="1920" height="1200" loading="lazy">
+  <figcaption>Gamcheon is a working neighbourhood of about 1,300 residents before it is a photo spot. Photo: Basile Morin, CC BY-SA 4.0.</figcaption>
 </figure>
+
+**From 1 January 2027 the village has visitor hours.** Saha District designated 122,200 square metres a special management area in August 2026: from January the residential lanes are open to visitors 09:00 to 18:00 only. The same hours apply to visitor vehicles, taxis included, on the kilometre of Gamnae 2-ro between the centre and the Shadow of Memory photo spot. Groups of ten or more must buy a map, ₩2,000 now and ₩3,000 from January. Fines for the vehicle rule start in 2028, but the gate staff will already turn cars around.
 
 **This is somebody's street.** The lanes have front doors, laundry and water tanks. Voices low, no photographing into windows, no sitting on steps; the signs ask for exactly this.
 
@@ -178,7 +179,7 @@ Day 2 is the flexible one: if it rains the show is off, and the beach train stil
 
 **6. Paying a taxi in cash after a late dinner.** Most take cards, but a terminal can be "broken" at 01:00.
 
-## Eating, without the lecture
+## Raw fish at Jagalchi
 
 **Raw fish has two prices.** At Jagalchi you buy the fish on the first floor by weight, then carry it upstairs to a restaurant that charges a table fee per person, plus cooking for the soup. Before the fish is weighed, ask the price per kilo, the total, and the fee upstairs. "Market price" on a menu means ask now.
 
