@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:53:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:20:59 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Latent Profile Analysis: Sorting People Rather Than Variables</title>
+      <link>https://deskinkorea.com/posts/stat-19-lpa/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-19-lpa/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?</description>
+    </item>
     <item>
       <title>Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink</title>
       <link>https://deskinkorea.com/posts/seoul-christmas-2026-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>18 either-or questions on tools, ownership and judgment. Two minutes, no account, and a free report that says which of your answers cost you years.</description>
-    </item>
-    <item>
-      <title>Mediation: Why Did That Result Come Out That Way?</title>
-      <link>https://deskinkorea.com/posts/stat-15-mediation/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-15-mediation/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>A total effect tells you that something happened. A mediation model tells you how much of it travelled through the bridge in the middle, and the bootstrap tells you whether that share is real.</description>
     </item>
   </channel>
 </rss>

@@ -114,7 +114,7 @@ The measurement model is not a formality before the interesting part. It is the 
 >
 > **2.** Judge indirect effects in the latent model by a bootstrap interval, not a Sobel test, and expect item-average path analysis to report smaller coefficients for the same data.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/), and the map of which note to reopen is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/), and the map of which note to reopen is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The next note turns the question around: [Part 19]({{ROOT}}posts/stat-19-lpa/) sorts people rather than variables, with latent profile analysis.
 
 ## Sources
 

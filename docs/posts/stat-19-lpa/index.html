@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var s=localStorage.getItem('dkl-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js');}catch(e){document.documentElement.classList.add('js');}})();</script>
+<title>Latent Profile Analysis: Sorting People Rather Than Variables · Desk in Korea</title>
+<meta name="description" content="Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?">
+<meta name="author" content="Dr. Kim">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://deskinkorea.com/posts/stat-19-lpa/">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0D10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="../../assets/fonts/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Desk in Korea · RSS" href="../../rss.xml">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Desk in Korea">
+<meta property="og:title" content="Latent Profile Analysis: Sorting People Rather Than Variables · Desk in Korea">
+<meta property="og:description" content="Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?">
+<meta property="og:url" content="https://deskinkorea.com/posts/stat-19-lpa/">
+<meta property="og:image" content="https://deskinkorea.com/assets/img/og-stat-19.png">
+<meta property="og:image:alt" content="Latent Profile Analysis: Sorting People Rather Than Variables · Desk in Korea">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Latent Profile Analysis: Sorting People Rather Than Variables · Desk in Korea">
+<meta name="twitter:description" content="Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?">
+<meta name="twitter:image" content="https://deskinkorea.com/assets/img/og-stat-19.png">
+<meta property="article:published_time" content="2026-12-19T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-19T09:00:00+09:00">
+<meta property="article:tag" content="latent profile analysis, person-centered approach, mixture models, class enumeration, entropy, APA reporting">
+<!-- Google Search Console: paste your HTML-tag token into SITE['gsc_verification']
+     in build.py and rebuild, or uncomment the tag below. -->
+<!-- <meta name="google-site-verification" content="PASTE_GSC_TOKEN_HERE"> -->
+<!-- Google AdSense: paste your publisher id into SITE['adsense_client'] in build.py.
+     The script tag and ads.txt line then switch on for every page. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-92BTXKR418"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-92BTXKR418');</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "86a5bd15854c45f5aab914e3f5f87e2d"}'></script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261213a">
+<script src="../../assets/js/site.js?v=20261213a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Latent Profile Analysis: Sorting People Rather Than Variables", "description": "Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?", "image": ["https://deskinkorea.com/assets/img/og-stat-19.png"], "datePublished": "2026-12-19", "dateModified": "2026-12-19", "wordCount": 3163, "inLanguage": "en", "articleSection": "Statistics", "keywords": "latent profile analysis, person-centered approach, mixture models, class enumeration, entropy, APA reporting", "author": {"@type": "Person", "name": "Dr. Kim", "url": "https://deskinkorea.com/about/", "jobTitle": "Researcher, educational counseling"}, "publisher": {"@type": "Organization", "name": "Desk in Korea", "logo": {"@type": "ImageObject", "url": "https://deskinkorea.com/assets/img/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://deskinkorea.com/posts/stat-19-lpa/"}, "isAccessibleForFree": true}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Notes", "item": "https://deskinkorea.com/"}, {"@type": "ListItem", "position": 2, "name": "Statistics", "item": "https://deskinkorea.com/category/statistics/"}, {"@type": "ListItem", "position": 3, "name": "Latent Profile Analysis: Sorting People Rather Than Variables", "item": "https://deskinkorea.com/posts/stat-19-lpa/"}]}]}</script>
+
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" id="site-head">
+  <div class="head-inner shell">
+    <a class="brand" href="../../index.html" aria-label="Desk in Korea — home">
+      <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+      <span class="brand-text">
+        <span class="brand-name">Desk in Korea</span>
+        <span class="brand-sub">Field notes · est. 2026</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="nav-link" href="../../index.html">All notes</a><a class="nav-link" href="../../category/ai-workflows/">AI Workflows</a><a class="nav-link" href="../../category/statistics/" aria-current="page">Statistics</a><a class="nav-link" href="../../category/psychology/">Psychology</a><a class="nav-link" href="../../category/korea-travel/">Korea Travel</a><a class="nav-link" href="../../category/korean-food/">Korean Food</a><a class="nav-link" href="../../category/korean-language/">Korean Language</a><a class="nav-link" href="../../prompts/">Prompts</a><a class="nav-link" href="../../nuance/">Nuance Notebook</a><a class="nav-link" href="../../about/">About</a></nav>
+    <div class="head-tools">
+      <button class="tool tool-search" type="button" data-search-open aria-label="Search notes" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg><span class="tool-text">Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="ico-sun"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" stroke-linecap="round"/></svg></span><span class="ico-moon"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16.4 12.3A6.8 6.8 0 0 1 7.7 3.6a6.8 6.8 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg></span>
+      </button>
+    </div>
+  </div>
+  <div class="head-rule"><span class="head-progress" id="progress"></span></div>
+</header>
+<main id="main">
+<article class="article" data-slug="stat-19-lpa">
+  <div class="shell">
+    <header class="article-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Notes</a><span class="crumb-sep" aria-hidden="true">/</span><span>Statistics</span></nav>
+      <div class="article-kicker">
+        <a class="chip" data-cat="statistics" href="../../category/statistics/"><span class="chip-dot" aria-hidden="true"></span>Statistics</a>
+        <span class="article-date"><time datetime="2026-12-19">19 December 2026</time></span>
+        
+      </div>
+      <h1>Latent Profile Analysis: Sorting People Rather Than Variables</h1>
+      <p class="article-deck">Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">DK</span>
+        <span class="byline-text"><b>Dr. Kim</b><span>14 min read · Statistics</span></span>
+        <div class="byline-tools">
+          <button class="icon-btn" type="button" data-copy-link aria-label="Copy link to this note"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8.4 11.6a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-1.3 1.3" stroke-linecap="round"/><path d="M11.6 8.4a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l1.3-1.3" stroke-linecap="round"/></svg><span class="tip">Copy link</span></button>
+        </div>
+      </div>
+    </header>
+    <details class="toc-mobile">
+      <summary>
+        <span class="toc-mobile-label">On this page</span>
+        <span class="toc-mobile-count">9 sections</span>
+      </summary>
+      <ol class="toc-list"><li><a href="#people-or-variables"><span class="toc-n">01</span><span class="toc-t">People or variables</span></a></li><li><a href="#what-the-four-profiles-look-like"><span class="toc-n">02</span><span class="toc-t">What the four profiles look like</span></a></li><li><a href="#how-the-model-gets-there"><span class="toc-n">03</span><span class="toc-t">How the model gets there</span></a></li><li><a href="#how-many-profiles"><span class="toc-n">04</span><span class="toc-t">How many profiles?</span></a></li><li><a href="#what-k-means-does-differently"><span class="toc-n">05</span><span class="toc-t">What k-means does differently</span></a></li><li><a href="#after-the-profiles-the-three-step-approach"><span class="toc-n">06</span><span class="toc-t">After the profiles: the three-step approach</span></a></li><li><a href="#four-traps"><span class="toc-n">07</span><span class="toc-t">Four traps</span></a></li><li><a href="#the-two-sentences"><span class="toc-n">08</span><span class="toc-t">The two sentences</span></a></li><li><a href="#sources"><span class="toc-n">09</span><span class="toc-t">Sources</span></a></li></ol>
+    </details>
+    <div class="article-body">
+      <nav class="toc-rail" id="toc" aria-label="On this page">
+      <p class="toc-label">On this page</p>
+      <ol class="toc-list"><li><a href="#people-or-variables"><span class="toc-n">01</span><span class="toc-t">People or variables</span></a></li><li><a href="#what-the-four-profiles-look-like"><span class="toc-n">02</span><span class="toc-t">What the four profiles look like</span></a></li><li><a href="#how-the-model-gets-there"><span class="toc-n">03</span><span class="toc-t">How the model gets there</span></a></li><li><a href="#how-many-profiles"><span class="toc-n">04</span><span class="toc-t">How many profiles?</span></a></li><li><a href="#what-k-means-does-differently"><span class="toc-n">05</span><span class="toc-t">What k-means does differently</span></a></li><li><a href="#after-the-profiles-the-three-step-approach"><span class="toc-n">06</span><span class="toc-t">After the profiles: the three-step approach</span></a></li><li><a href="#four-traps"><span class="toc-n">07</span><span class="toc-t">Four traps</span></a></li><li><a href="#the-two-sentences"><span class="toc-n">08</span><span class="toc-t">The two sentences</span></a></li><li><a href="#sources"><span class="toc-n">09</span><span class="toc-t">Sources</span></a></li></ol>
+      <div class="toc-foot">
+        <span class="toc-pct" id="toc-pct">0%</span>
+        <span class="toc-track"><span class="toc-bar" id="toc-bar"></span></span>
+      </div>
+      <a class="toc-top" href="#top"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4.5M5 9.5 10 4.5l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to top</a>
+    </nav>
+      <div class="prose" id="prose">
+        <p>Parts 13 to 18 stayed on the variable side. Regression, ANOVA, SEM: the question was always how one variable moves with another. This note asks a different question of the same kind of data. Not how much exploration predicts preparation behaviour, but which students share the same pattern across four scores, and how many distinct patterns there are.</p>
+<p>That is latent profile analysis (LPA), the continuous-indicator member of the finite mixture family. It sits on the person-centered branch of the map in <a href="../../posts/stat-14-choosing-an-analysis/">Part 14</a>. For the variable-centered ladder that leads here, <a href="../../posts/stat-17-efa-cfa/">Part 17</a> builds the factors and <a href="../../posts/stat-18-sem/">Part 18</a> draws the paths between them. LPA does not build factors. It sorts rows.</p>
+<p>The worked example is 500 university students and four career-identity indicators measured as five-point subscale scores: career exploration, career decidedness, career confidence, and preparation behaviour. The data are simulated for the example, as in earlier parts, and every number below comes from the EM fits computed for this note.</p>
+<h2 id="people-or-variables">People or variables</h2>
+<p>A variable-centered model describes the average relation. Career exploration correlates with preparation behaviour, and the correlation is one number for the whole sample. A person-centered model asks whether the sample is made of subgroups whose patterns differ. &ldquo;Exploration is high but decidedness is not&rdquo; is a statement about people, not about a correlation.</p>
+<p>LPA is the version for continuous indicators such as scale means or factor scores. When the indicators are categorical, the same idea is called latent class analysis (LCA). The names are close enough to mix up; the input scale is what separates them.</p>
+<p>The word latent means the groups are not observed. No one hands you a column called profile membership. The model infers subgroups behind the joint distribution of the indicators, and the researcher&rsquo;s job is to choose how many, check whether they replicate, and read them carefully. That last part is a judgement, which is why the labels in this note should be read as descriptions of a shape rather than as diagnoses.</p>
+<h2 id="what-the-four-profiles-look-like">What the four profiles look like</h2>
+<p>I will give the answer before the machinery, because the plot is easier to read than the procedure. A four-profile solution comes out as follows.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-19-profiles.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-19-profiles.png" alt="Line chart of four latent profiles across four standardized indicators: Prepared 29.6% is above average on all four, Early committed 19.8% is high on decidedness and confidence but low on exploration and preparation, Exploring undecided 21.4% is high on exploration only, and Avoidant 29.2% is low on all four" width="1816" height="1035" loading="lazy"></a>
+</figure>
+
+<p>The z-scores are relative to the full sample, with mean 0 and standard deviation 1. What matters is that the four lines differ in shape, not only in height. One is above average everywhere, one is above average on exploration alone, one is high on decidedness and confidence but low on exploration and preparation, and one is below average everywhere. In the table the scores are in indicator order: exploration, decidedness, confidence, preparation.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>n (%)</th>
+<th>z (expl, dec, conf, prep)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prepared</td>
+<td>148 (29.6)</td>
+<td>+.66, +1.01, +1.11, +1.35</td>
+</tr>
+<tr>
+<td>Early committed</td>
+<td>99 (19.8)</td>
+<td>−.88, +.72, +.52, −.50</td>
+</tr>
+<tr>
+<td>Exploring, undecided</td>
+<td>107 (21.4)</td>
+<td>+1.11, −.86, −.71, −.47</td>
+</tr>
+<tr>
+<td>Avoidant</td>
+<td>146 (29.2)</td>
+<td>−.91, −.89, −.96, −.69</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>Prepared</strong> group (148 students, 29.6%) is above the sample mean on all four indicators: exploration .66, decidedness 1.01, confidence 1.11, preparation 1.35. This is the shape you would expect from students who have explored, decided, and started acting on the decision. Exploration is the lowest of the four scores, which suggests that some of these students settled on a direction a while ago and their exploration has slowed down.</p>
+<p>The <strong>Early committed</strong> group (99, 19.8%) shows the opposite pattern to the explorers: exploration −.88, decidedness .72, confidence .52, preparation −.50. They have decided and feel confident, but they hardly explored and have not done much to prepare. It is close to what Marcia called foreclosure: a commitment made early, often from external expectation, without the self-exploration that usually comes first.</p>
+<p>The <strong>Exploring, undecided</strong> group (107, 21.4%) is the mirror image on exploration: 1.11, the highest of the four groups, with decidedness −.86, confidence −.71, preparation −.47. These students are looking around but cannot settle, and their confidence about the decision is low. This is the student who turns up in career counselling with a long list of options and no choice.</p>
+<p>The <strong>Avoidant</strong> group (146, 29.2%) is below average on everything, from −.69 to −.96. The scores alone cannot tell whether these students are actively avoiding the question or simply have not needed to ask it yet. Both situations can produce the same pattern.</p>
+<h2 id="how-the-model-gets-there">How the model gets there</h2>
+<p>LPA treats the data as a mixture of K normal distributions. Each profile has its own mean vector on the indicators and, in the specification used here, its own covariance matrix, so profiles can differ in spread as well as in location. A person&rsquo;s membership is not observed, so the model computes the posterior probability that each person belongs to each profile.</p>
+<p>Estimation is by EM. Start with arbitrary membership probabilities, use them to compute each profile&rsquo;s means and covariances (the M step), use the new parameters to recompute the membership probabilities (the E step), and repeat until the log-likelihood stops improving. Different random starts are tried because mixture models have local maxima, and the best log-likelihood is kept.</p>
+<p>Nothing about a person is cut in half by this procedure. A borderline case can be assigned .91 to Prepared and .09 to Exploring, and the recommended classification is simply the larger probability. The probabilities are kept because they carry the model&rsquo;s uncertainty about the classification, and that uncertainty later decides how auxiliary variables should be tested.</p>
+<p>In software, this is Mplus (TECH11 for posterior probabilities, TECH14 for the bootstrap likelihood ratio test) or R packages such as tidyLPA and mclust. All of them report the same core table: fit indices, and profile means with class sizes.</p>
+<h2 id="how-many-profiles">How many profiles?</h2>
+<p>The number of classes is the first thing the researcher has to decide, and it is not chosen in advance. Fit k = 1, then k = 2, and so on, and compare the solutions on the criteria below.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>k</th>
+<th>AIC</th>
+<th>BIC</th>
+<th>aBIC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4,423.5</td>
+<td>4,482.5</td>
+<td>4,438.1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>3,881.6</td>
+<td>4,003.9</td>
+<td>3,911.8</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3,755.9</td>
+<td>3,941.3</td>
+<td>3,801.6</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3,637.5</td>
+<td>3,886.2</td>
+<td>3,698.9</td>
+</tr>
+<tr>
+<td>5</td>
+<td>3,630.5</td>
+<td>3,942.3</td>
+<td>3,707.5</td>
+</tr>
+</tbody>
+</table></div>
+<p>The information criteria are all &ldquo;lower is better&rdquo; and all add a complexity penalty, but the penalty differs. BIC is the heaviest; aBIC is the sample-size adjusted version (Sclove, 1987); AIC penalises least and therefore keeps rewarding extra classes.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>k</th>
+<th>Entropy</th>
+<th>Smallest class</th>
+<th>BLRT p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>-</td>
+<td>500 (100%)</td>
+<td>-</td>
+</tr>
+<tr>
+<td>2</td>
+<td>.981</td>
+<td>247 (49.4%)</td>
+<td>.020</td>
+</tr>
+<tr>
+<td>3</td>
+<td>.979</td>
+<td>99 (19.8%)</td>
+<td>.020</td>
+</tr>
+<tr>
+<td>4</td>
+<td>.976</td>
+<td>99 (19.8%)</td>
+<td>.020</td>
+</tr>
+<tr>
+<td>5</td>
+<td>.971</td>
+<td>14 (2.8%)</td>
+<td>.529</td>
+</tr>
+</tbody>
+</table></div>
+<p>Entropy runs from 0 to 1 and rises as the classification gets sharper; in the Mplus convention, .80 and above is comfortable. The smallest class column gives the size and share of the smallest profile. The last column is the bootstrap likelihood ratio test (BLRT) comparing k with k − 1 over 50 resamples: a small p-value means the k-class model fits better than the (k − 1)-class model.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-19-fit-elbow.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-19-fit-elbow.png" alt="Left: AIC, BIC and aBIC against number of profiles for k = 1 to 5, with BIC and aBIC reaching their minimum at k = 4 and rising at k = 5. Right: entropy bars for k = 2 to 5 between .971 and .981, with smallest class shares 49.4, 19.8, 19.8 and 2.8 per cent" width="1757" height="980" loading="lazy"></a>
+</figure>
+
+<p>Read the numbers together. AIC reaches its minimum at k = 5 (3,630.5) but barely improves on k = 4 (3,637.5); with its small penalty, AIC is known to keep drifting toward larger models. BIC and aBIC both bottom out at k = 4 (3,886.2 and 3,698.9) and rise at k = 5 (3,942.3 and 3,707.5). The k = 5 solution contains a class of 14 students, 2.8% of the sample, below the conventional 5% floor. The BLRT is significant up to k = 4 (p = .020) and not at k = 5 (p = .529). Entropy stays above .97 for k = 2 to 4.</p>
+<p>So the choice here is k = 4: the heaviest criteria are lowest there, the smallest class is 19.8%, the BLRT supports it, and all four profiles are interpretable. In real data the criteria disagree often enough to be annoying: BIC may point to three, aBIC to five, BLRT to four. When that happens, do not let one index decide. Read the smallest class size, the interpretability of the profiles, and the theory together, and report the fit table for every k you fitted rather than only the winner. Nylund, Asparouhov and Muthén (2007) found in their simulation that BIC and BLRT together recovered the true number of classes best, with BLRT and aBIC reliable but BIC tending to under-select in some conditions.</p>
+<p>An APA sentence for the enumeration can read: &ldquo;Latent profile analysis supported a four-profile solution. BIC (3,886.2) and aBIC (3,698.9) were lowest at k = 4; entropy was .976; the bootstrap likelihood ratio test was significant through k = 4 (p = .020) and non-significant at k = 5 (p = .529). The smallest profile contained 19.8% of the sample.&rdquo;</p>
+<h2 id="what-k-means-does-differently">What k-means does differently</h2>
+<p>The most common question about LPA is how it differs from k-means clustering. On well-separated data the partition itself can be almost identical. Fitting k-means with k = 4 to these same indicators gives cluster sizes of 107, 100, 147 and 146, which against the LPA sizes of 148, 146, 99 and 107 is the same split of the same people with the labels shuffled.</p>
+<p>Three things still differ. First, k-means cuts: each person goes to exactly one cluster. LPA assigns a probability, so a borderline case can sit at .52 against .48. Second, k-means has no likelihood, only heuristics such as the elbow plot; LPA can compare k with AIC, BIC, aBIC, entropy and the BLRT. Third, k-means measures distance in the raw metric and assumes clusters of similar shape, so an indicator with a large variance dominates the distance; LPA lets each profile have its own covariance matrix and standardising the indicators removes the unit problem.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-19-posterior.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-19-posterior.png" alt="Top left: k-means scatter on the first two principal components with four hard cluster colours and cluster centres. Top right: the same scatter coloured by LPA profile, with fading colour for less certain assignment and circles around the 11 cases whose maximum posterior is below .80. Bottom: stacked bar charts of membership probabilities for the ten least certain cases, the first split .52 against .48" width="1722" height="1653" loading="lazy"></a>
+</figure>
+
+<p>The left panel is the k-means partition; the right panel is the LPA classification of the same rows. Lighter points are less certain assignments, and circles mark the 11 students (2.2%) whose largest posterior probability is below .80. The bars below show the ten least certain cases: the first person is assigned .52 to one profile and .48 to another. K-means would have placed that person in one group with certainty.</p>
+<p>The practical rule follows from this. On separated data the two methods can agree on who belongs with whom, and it is still wrong to report k-means and call it LPA: the probabilistic membership and the model-based choice of k are the method, not decoration.</p>
+<h2 id="after-the-profiles-the-three-step-approach">After the profiles: the three-step approach</h2>
+<p>Once profiles exist, the next questions are usually about other variables. Do the profiles differ on grades or dropout intention? Does gender or year of study predict membership?</p>
+<p>The intuitive move is to save the classified group as a variable and run an ANOVA or a t-test. It is simple and it carries the classification error straight into the test: a student with a posterior of .52 counts as 100% certain in their assigned group, which shrinks the standard errors and makes p-values look better than they are.</p>
+<p>The standard fix is the three-step approach. In step one, estimate the latent profile model with no auxiliary variables. In steps two and three, analyse auxiliary variables while correcting for classification error. In Mplus this is the <code>AUXILIARY</code> option with R3STEP and BCH.</p>
+<p>R3STEP estimates a multinomial logistic regression of profile membership on covariates such as gender, year and major satisfaction (Vermunt, 2010; Asparouhov &amp; Muthén, 2014). BCH compares the mean of an outcome such as grade point average or depression across profiles, weighting by the posterior probabilities (Bolck, Croon, &amp; Hagenaars, 2004; Bakk &amp; Vermunt, 2016, showed it holds up for small classes). Both are called in a single line in Mplus. In R, tidyLPA covers profile estimation but not the three-step procedures, so Mplus or a specialised package is the usual route.</p>
+<p>When classification is poor (entropy below roughly .70), the gap between a naive ANOVA and a three-step result can be substantial, so say which method was used when you report an auxiliary analysis.</p>
+<h2 id="four-traps">Four traps</h2>
+<p><strong>Choosing k from the BIC minimum alone.</strong> BIC tends to under-select when the classes overlap or the sample is small, and AIC tends to over-select. Look at several indices, the smallest class, the BLRT, and whether the profiles make sense. Report every k that was fitted.</p>
+<p><strong>Keeping a class below about 5%.</strong> A 2.8% class in one sample is often a handful of unusual rows or a local maximum that will not replicate. The k = 5 solution here has exactly that shape: 14 students in a class of their own. A profile that small cannot carry a name into the discussion section.</p>
+<p><strong>Running ANOVA on classified groups.</strong> Hard classification ignores posterior uncertainty. Use BCH or R3STEP, or model the outcome given the posterior probabilities. If the sample is large and entropy is above .90 the difference is usually small, but the reviewer will ask.</p>
+<p><strong>Ignoring units and outliers.</strong> If indicators have different spreads, the largest-variance indicator dominates distance-based methods and can also distort the mixture if scales differ wildly. Standardise the indicators for interpretation, check the raw descriptives, and whenever a small profile appears, look at the rows inside it before giving it a label. With only three or four indicators, spurious small classes are easier to produce.</p>
+<div class="callout callout--warning">
+<p class="callout-title">Careful</p>
+<p>A clean profile plot is not evidence that the types are real. Mixture models with class-specific covariances can create a small class out of a handful of unusual cases, and the same data can support a different k under a different covariance specification. Report the model structure you chose, how k was chosen, and the classification diagnostics that go with it.</p>
+</div>
+<h2 id="the-two-sentences">The two sentences</h2>
+<p>Part 17 grouped items into factors. Part 18 connected factors with paths. This note grouped people, and the next one, Part 20 on latent transition analysis, gives those groups a time axis.</p>
+<blockquote>
+<p><strong>1.</strong> Latent profile analysis estimates latent profiles whose indicator means and variances differ, using a probabilistic mixture model. Choose k from AIC, BIC, aBIC, entropy, the smallest-class share and the BLRT together with interpretability, and report the fit table for every k.</p>
+<p><strong>2.</strong> Keep the posterior probabilities. When relating profiles to predictors or outcomes, use the three-step approach (R3STEP, BCH) rather than hard classes in an ANOVA.</p>
+</blockquote>
+<p>The rest of the series sits under <a href="../../category/statistics/">statistics</a>; the map of which note to reopen is <a href="../../posts/stat-14-choosing-an-analysis/">Part 14</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Asparouhov, T., &amp; Muthén, B. (2014). Auxiliary variables in mixture modeling: Three-step approaches using Mplus. <em>Structural Equation Modeling, 21</em>(3), 329–341. https://doi.org/<wbr>10.1080/<wbr>10705511.2014.915181</li>
+<li>Bakk, Z., &amp; Vermunt, J. K. (2016). Robustness of stepwise latent class modeling with continuous distal outcomes. <em>Structural Equation Modeling, 23</em>(1), 20–31. https://doi.org/<wbr>10.1080/<wbr>10705511.2014.955104</li>
+<li>Bauer, D. J., &amp; Curran, P. J. (2003). Distributional assumptions of growth mixture models: Implications for overextraction of latent trajectory classes. <em>Psychological Methods, 8</em>(3), 338–363. https://doi.org/<wbr>10.1037/<wbr>1082-989X.8.3.338</li>
+<li>Bolck, A., Croon, M., &amp; Hagenaars, J. (2004). Estimating latent structure models with categorical variables: One-step versus three-step estimators. <em>Political Analysis, 12</em>(1), 3–27. https://doi.org/<wbr>10.1093/<wbr>pan/mph001</li>
+<li>Collins, L. M., &amp; Lanza, S. T. (2010). <em>Latent class and latent transition analysis: With applications in the social, behavioral, and health sciences</em>. Wiley. https://doi.org/<wbr>10.1002/<wbr>9780470567333</li>
+<li>Lo, Y., Mendell, N. R., &amp; Rubin, D. B. (2001). Testing the number of components in a normal mixture. <em>Biometrika, 88</em>(3), 767–778. https://doi.org/<wbr>10.1093/<wbr>biomet/88.3.767</li>
+<li>Lubke, G., &amp; Muthén, B. O. (2005). Investigating population heterogeneity with factor mixture models. <em>Psychological Methods, 10</em>(1), 21–39. https://doi.org/<wbr>10.1037/<wbr>1082-989X.10.1.21</li>
+<li>McLachlan, G. J., &amp; Peel, D. (2000). <em>Finite mixture models</em>. Wiley. https://doi.org/<wbr>10.1002/<wbr>0471721182</li>
+<li>Muthén, L. K., &amp; Muthén, B. O. (1998–2017). <em>Mplus user&rsquo;s guide</em> (8th ed.). Muthén &amp; Muthén.</li>
+<li>Nylund, K. L., Asparouhov, T., &amp; Muthén, B. O. (2007). Deciding on the number of classes in latent class analysis and growth mixture modeling: A Monte Carlo simulation study. <em>Structural Equation Modeling, 14</em>(4), 535–569. https://doi.org/<wbr>10.1080/<wbr>10705510701575396</li>
+<li>Nylund-Gibson, K., &amp; Choi, A. Y. (2018). Ten frequently asked questions about latent class analysis. <em>Translational Issues in Psychological Science, 4</em>(4), 440–461. https://doi.org/<wbr>10.1037/<wbr>tps0000176</li>
+<li>Rosenberg, J. M., Beymer, P. N., Anderson, D. J., Van Lissa, C. J., &amp; Schmidt, J. A. (2018). tidyLPA: An R package to easily carry out latent profile analysis (LPA) using open-source or commercial software. <em>Journal of Open Source Software, 3</em>(30), 978. https://doi.org/<wbr>10.21105/<wbr>joss.00978</li>
+<li>Sclove, S. L. (1987). Application of model-selection criteria to some problems in multivariate analysis. <em>Psychometrika, 52</em>(3), 333–343. https://doi.org/<wbr>10.1007/<wbr>BF02294360</li>
+<li>Scrucca, L., Fop, M., Murphy, T. B., &amp; Raftery, A. E. (2016). mclust 5: Clustering, classification and density estimation using Gaussian finite mixture models. <em>The R Journal, 8</em>(1), 289–317. https://doi.org/<wbr>10.32614/<wbr>RJ-2016-021</li>
+<li>Spurk, D., Hirschi, A., Wang, M., Valero, D., &amp; Kauffeld, S. (2020). Latent profile analysis: A review and &ldquo;how to&rdquo; guide of its application within vocational behavior research. <em>Journal of Vocational Behavior, 120</em>, 103445. https://doi.org/<wbr>10.1016/<wbr>j.jvb.2020.103445</li>
+<li>Vermunt, J. K. (2010). Latent class modeling with covariates: Two improved three-step approaches. <em>Political Analysis, 18</em>(4), 450–469. https://doi.org/<wbr>10.1093/<wbr>pan/mpq025</li>
+</ul>
+      </div>
+    </div>
+    <div class="post-end">
+      <div class="post-tags"><span class="tag">latent profile analysis</span><span class="tag">person-centered approach</span><span class="tag">mixture models</span><span class="tag">class enumeration</span><span class="tag">entropy</span><span class="tag">APA reporting</span></div>
+      <aside class="author-card">
+        <span class="avatar avatar--lg" aria-hidden="true">DK</span>
+        <div class="author-text">
+          <p class="author-role">Written by</p>
+          <h2>Dr. Kim</h2>
+          <p>I finished my PhD in educational counseling in August 2025 and work at the Center for Teaching and Learning at a university in Daegu, Korea. I write down the method after I have actually used it: the prompts, the numbers, and the parts that did not work.</p>
+          <div class="author-links">
+            <a href="../../about/">About this site <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </aside>
+      <section class="read-next">
+      <div class="read-next-head"><h2>Read next</h2><a href="../../index.html">All notes <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="read-next-grid"><article class="card card--featured" data-cat="statistics" data-text="measurement before paths in structural equation modeling a path model on item averages quietly shrinks its own coefficients. fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval. structural equation modeling measurement model latent variables two-step approach bootstrap mediation apa reporting">
+  <a class="card-link" href="../../posts/stat-18-sem/" aria-label="Measurement Before Paths in Structural Equation Modeling">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-18.jpg" alt="Structural model path diagram with standardized coefficients between career concern, control, confidence and preparation behaviour" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">01</span>
+      </div>
+      <h3 class="card-title">Measurement Before Paths in Structural Equation Modeling</h3>
+      <p class="card-deck">A path model on item averages quietly shrinks its own coefficients. Fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval.</p>
+      <div class="card-foot">
+        <span class="card-meta">18 December 2026<span class="midot">·</span>9 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">structural equation modeling</span><span class="tag tag--sm">measurement model</span><span class="tag tag--sm">latent variables</span></span>
+      </div>
+    </div>
+  </a>
+</article><article class="card card--featured" data-cat="statistics" data-text="efa vs. cfa: grouping survey items into latent factors twelve items, three factors, and two different jobs. run efa on one half of the sample to find the structure, confirm it with cfa on the other half, then read the fit indices and the ave and cr numbers together. exploratory factor analysis confirmatory factor analysis factor loadings parallel analysis ave and cr apa reporting">
+  <a class="card-link" href="../../posts/stat-17-efa-cfa/" aria-label="EFA vs. CFA: Grouping Survey Items Into Latent Factors">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-17.jpg" alt="Scree plot of observed eigenvalues and a parallel-analysis threshold line; three factors sit above the random-data curve" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">02</span>
+      </div>
+      <h3 class="card-title">EFA vs. CFA: Grouping Survey Items Into Latent Factors</h3>
+      <p class="card-deck">Twelve items, three factors, and two different jobs. Run EFA on one half of the sample to find the structure, confirm it with CFA on the other half, then read the fit indices and the AVE and CR numbers together.</p>
+      <div class="card-foot">
+        <span class="card-meta">17 December 2026<span class="midot">·</span>9 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">exploratory factor analysis</span><span class="tag tag--sm">confirmatory factor analysis</span><span class="tag tag--sm">factor loadings</span></span>
+      </div>
+    </div>
+  </a>
+</article></div>
+    </section>
+      <div class="pager pager--one"><a class="pager-cell" rel="prev" href="../../posts/seoul-christmas-2026-guide/"><span class="pager-lbl">← Previous</span><span class="pager-ttl">Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink</span></a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand brand--foot" href="../../index.html" aria-label="Desk in Korea — home">
+          <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+          <span class="brand-text">
+            <span class="brand-name">Desk in Korea</span>
+            <span class="brand-sub">Field notes · est. 2026</span>
+          </span>
+        </a>
+        <p>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.<br>Written by Dr. Kim, a researcher in educational counseling in Daegu, Korea.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Sections</h4>
+        <a href="../../category/ai-workflows/">AI Workflows</a><a href="../../category/statistics/">Statistics</a><a href="../../category/psychology/">Psychology</a><a href="../../category/korea-travel/">Korea Travel</a><a href="../../category/korean-food/">Korean Food</a><a href="../../category/korean-language/">Korean Language</a>
+      </div>
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="../../about/">About this site</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy policy</a>
+        <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">Source on GitHub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Colophon</h4>
+        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no sponsored posts, two quiet page counters.</p>
+        <p class="foot-note">Corrections are welcome and made in place.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Dr. Kim. All notes are my own.</span>
+      <span class="foot-meta">Daegu, Korea · <a href="../../privacy/">Privacy</a> · <a href="../../contact/">Contact</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+<div class="search" id="search" hidden>
+  <div class="search-scrim" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title">Search the notes</h2>
+    <div class="search-field">
+      <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" aria-label="Search the notes" placeholder="Search notes — prompts, statistics, psychology" autocomplete="off" spellcheck="false">
+      <button class="search-esc" type="button" data-search-close aria-label="Close search">Esc</button>
+    </div>
+    <div class="search-body" id="search-results" role="listbox" aria-label="Results"></div>
+    <div class="search-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> to move</span>
+      <span><kbd>↵</kbd> to open</span>
+      <span><kbd>esc</kbd> to close</span>
+      <span class="search-count" id="search-count"></span>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="search-index">[{"t":"Latent Profile Analysis: Sorting People Rather Than Variables","d":"Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?","u":"../../posts/stat-19-lpa/","c":"Statistics","s":"statistics","k":"latent profile analysis person-centered approach mixture models class enumeration entropy APA reporting","m":"19 December 2026","r":14},{"t":"Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink","d":"The city's winter festival runs 52 days from 11 December to 31 January. The lanterns on Cheonggyecheon, the light show on Gwanghwamun Gate, a Christmas market at the plaza, the ₩1,000 ice rink and the department-store screens in Myeongdong: the hours, the prices and the days to avoid.","u":"../../posts/seoul-christmas-2026-guide/","c":"Korea Travel","s":"korea-travel","k":"Seoul Christmas Seoul Lantern Festival Gwanghwamun Seoul Plaza ice rink Seoul Light DDP Myeongdong COEX Korea travel","m":"19 December 2026","r":15},{"t":"The Week AI Stepped Onto the Desktop: Skydive, Gemini's Agent, and a Lab Run by Agents","d":"OpenAI gave ChatGPT a voice-controlled Mac, Google opened its new Gemini agent in four countries including Korea, and Anthropic reported 43,000 internal agents against 5,300 employees. Gemini Helium came in cheaper, and the cyber models stayed behind a vetted door.","u":"../../posts/ai-news-2026-12-w3/","c":"AI Workflows","s":"ai-workflows","k":"AI news OpenAI Skydive Gemini agent Gemini Helium Anthropic Naver Kakao","m":"19 December 2026","r":16},{"t":"Measurement Before Paths in Structural Equation Modeling","d":"A path model on item averages quietly shrinks its own coefficients. Fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval.","u":"../../posts/stat-18-sem/","c":"Statistics","s":"statistics","k":"structural equation modeling measurement model latent variables two-step approach bootstrap mediation APA reporting","m":"18 December 2026","r":9},{"t":"눈치: The Korean Word for Reading the Room","d":"눈치 is the sense for what people feel and expect without being told. Three everyday phrases show how Koreans use it, from a warning to a compliment.","u":"../../posts/nunchi-meaning/","c":"Korean Language","s":"korean-language","k":"nunchi meaning 눈치 Korean culture words learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"How to prompt Lyria 4 in Google Flow Music","d":"Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.","u":"../../posts/lyria-4-flow-music-prompts/","c":"AI Workflows","s":"ai-workflows","k":"AI music Lyria 4 Google Flow Music prompt guide AI workflows","m":"18 December 2026","r":7},{"t":"쓰다, 타다, 차다: Korean Verbs With Many Meanings","d":"Write, use, wear, bitter. Ride, burn, mix. Cold, kick, full. Six everyday Korean verbs that do several unrelated jobs, and how context sorts them out.","u":"../../posts/korean-verbs-many-meanings/","c":"Korean Language","s":"korean-language","k":"Korean homonyms Korean verbs learn Korean 쓰다 meaning 타다 meaning Nuance Notebook","m":"18 December 2026","r":2},{"t":"Korean Table Talk: 잘 먹겠습니다, 많이 드세요 and 맛있게 드세요","d":"What Koreans say before a meal, after a meal, when they serve you and when a server sets down your bowl, and what you are expected to say back.","u":"../../posts/korean-table-phrases/","c":"Korean Language","s":"korean-language","k":"Korean dining phrases 잘 먹겠습니다 meaning Korean etiquette learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Korean Sound Words: Why 졸졸 Is Small and 줄줄 Is Big","d":"Korean onomatopoeia comes in families. Swap a bright vowel for a dark one and the thing gets bigger; add a tense consonant and it gets stronger.","u":"../../posts/korean-sound-words-vowels/","c":"Korean Language","s":"korean-language","k":"Korean onomatopoeia Korean sound words 의성어 의태어 learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Leaving Work in Korea: 수고하셨습니다 and Other End-of-Day Phrases","d":"The phrases that end a Korean workday: how to leave before your boss, what to say to colleagues, and the difference between 수고 and 고생.","u":"../../posts/korean-office-phrases/","c":"Korean Language","s":"korean-language","k":"Korean workplace phrases 수고하셨습니다 meaning Korean office culture learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Nuance Notebook: 29 Tricky Korean Words in Comic Scenes","d":"A free interactive page for Korean learners: open a word, flip through comic scenes, and see how tone changes its meaning. Plus an animated scale for Korean sound words.","u":"../../posts/korean-nuance-notebook/","c":"Korean Language","s":"korean-language","k":"learn Korean Korean nuance Korean expressions Korean onomatopoeia Nuance Notebook","m":"18 December 2026","r":2},{"t":"Haeundae, Gwangalli and Gamcheon in Three Days","d":"Busan's three famous stops are further apart than the list suggests: 75 minutes between two of them on the fastest bus. The order matters more than the list, and the village changes its rules on 1 January.","u":"../../posts/haeundae-gwangalli-gamcheon-guide/","c":"Korea Travel","s":"korea-travel","k":"Busan Haeundae Gwangalli Gamcheon Culture Village Blue Line Park Korea travel","m":"18 December 2026","r":10},{"t":"What 괜찮아요 Really Means: Four Situations","d":"It's okay, no thanks, I'm fine, and this is pretty good. One Korean word, four jobs, and the tone that tells them apart.","u":"../../posts/gwaenchanayo-meaning/","c":"Korean Language","s":"korean-language","k":"괜찮아요 meaning learn Korean Korean expressions Korean politeness Nuance Notebook","m":"18 December 2026","r":2},{"t":"Values vs. Goals in ACT: Moving Toward Committed Action","d":"A client can say exactly what matters to them and still change nothing at home. In acceptance and commitment therapy that gap is not a motivation problem. It is the difference between a value and a goal, and the size of the step the therapist asks for.","u":"../../posts/values-and-committed-action/","c":"Psychology","s":"psychology","k":"ACT values clarification committed action Bull's Eye clinical supervision","m":"17 December 2026","r":11},{"t":"EFA vs. CFA: Grouping Survey Items Into Latent Factors","d":"Twelve items, three factors, and two different jobs. Run EFA on one half of the sample to find the structure, confirm it with CFA on the other half, then read the fit indices and the AVE and CR numbers together.","u":"../../posts/stat-17-efa-cfa/","c":"Statistics","s":"statistics","k":"exploratory factor analysis confirmatory factor analysis factor loadings parallel analysis AVE and CR APA reporting","m":"17 December 2026","r":9},{"t":"Moderation: For Whom Does the Effect Hold?","d":"An interaction term tests whether the slope of X on Y changes with W. Centre the variables, add the product, read ΔR², and probe the slope across groups or at −1SD, the mean and +1SD.","u":"../../posts/stat-16-moderation/","c":"Statistics","s":"statistics","k":"moderation analysis interaction effect simple slopes Johnson-Neyman mean centering APA reporting","m":"16 December 2026","r":8},{"t":"34 Fun and Useful AI Prompts on One Page","d":"Thirty-four prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download.","u":"../../posts/prompt-drawer/","c":"AI Workflows","s":"ai-workflows","k":"prompt library AI prompts ChatGPT prompts AI workflows prompt writing","m":"16 December 2026","r":5},{"t":"Hongdae, Yeonnam and Mangwon: Nine Exits and the 23:48 Train","d":"One station empties into a park, a marketplace and a river, and the exit number decides which. The market's closed days, the river's fines, and the last train to the airport.","u":"../../posts/hongdae-yeonnam-mangwon-guide/","c":"Korea Travel","s":"korea-travel","k":"Hongdae Yeonnam-dong Mangwon Market Han River Seoul Korea travel","m":"16 December 2026","r":10},{"t":"The Gemini agent tab, used properly: the morning brief and the Activity panel","d":"Google's new agent keeps one thread all day and works in the background. Two things decide whether it helps you: the setup that switches the morning brief on, and the Activity panel where you approve what it does.","u":"../../posts/gemini-agent-tab/","c":"AI Workflows","s":"ai-workflows","k":"Gemini agent Google Gemini AI assistant prompt guide AI workflows","m":"16 December 2026","r":11},{"t":"I built a Career Shelf Life Test with 18 questions","d":"18 either-or questions on tools, ownership and judgment. Two minutes, no account, and a free report that says which of your answers cost you years.","u":"../../posts/career-shelf-life-test/","c":"AI Workflows","s":"ai-workflows","k":"AI workflows career psychology AI and work self-assessment Career Shelf Life Test","m":"16 December 2026","r":5},{"t":"Mediation: Why Did That Result Come Out That Way?","d":"A total effect tells you that something happened. A mediation model tells you how much of it travelled through the bridge in the middle, and the bootstrap tells you whether that share is real.","u":"../../posts/stat-15-mediation/","c":"Statistics","s":"statistics","k":"mediation analysis indirect effect bootstrap PROCESS macro Baron and Kenny APA reporting","m":"15 December 2026","r":11},{"t":"Socratic Questioning in CBT: Asking So the Client Finds It","d":"Guided discovery is easy to spot in a transcript and hard to teach. Christine Padesky's 1993 lecture on what makes a question Socratic still sets the clearest standard: questions the client can already answer, that turn their attention to what they have not yet noticed, and that end with them re-evaluating the belief they came in with.","u":"../../posts/socratic-questioning-guided-discovery/","c":"Psychology","s":"psychology","k":"CBT Socratic questioning guided discovery collaborative empiricism clinical supervision","m":"15 December 2026","r":10},{"t":"Which Analysis Do I Run? Three Questions That Choose It For You","d":"Thirteen notes on statistics reduce to three questions about your question's shape, your outcome's scale and your design. Answer them in this order and most theses pick their own test.","u":"../../posts/stat-14-choosing-an-analysis/","c":"Statistics","s":"statistics","k":"choosing a statistical test t-test ANOVA regression logistic regression research design","m":"14 December 2026","r":9},{"t":"Deep research in ChatGPT, used properly: the source list and the plan","d":"Search answers in seconds. Deep research reads for twenty minutes and hands back a cited report. Two controls decide whether that report is worth anything, and both come before the first search.","u":"../../posts/deep-research-in-chatgpt/","c":"AI Workflows","s":"ai-workflows","k":"deep research ChatGPT research tools prompt guide AI workflows","m":"14 December 2026","r":8},{"t":"Bukchon, Seochon and Anguk: Two Palaces, One 5 p.m. Curfew","d":"Gyeongbokgung closes on Tuesdays, Changdeokgung on Mondays, and Bukchon's alleys are closed to tourists from 5 p.m., with a KRW 100,000 fine. A half-day route with the exits, the coins and the queues.","u":"../../posts/bukchon-seochon-anguk-guide/","c":"Korea Travel","s":"korea-travel","k":"Bukchon Seochon Anguk Gyeongbokgung Changdeokgung Seoul Korea travel","m":"14 December 2026","r":10},{"t":"The Week AI Split Three Ways: A Model That Works for a Day, Images as Layers, and a Lab That Paused","d":"OpenAI shipped a model that keeps working overnight, Google shipped object-level image editing and cheaper transcription, and Anthropic delayed its next frontier training run by six weeks. The numbers each company published, and the ones independent boards measured.","u":"../../posts/ai-news-2026-12-w2/","c":"AI Workflows","s":"ai-workflows","k":"AI news GPT-6.3 Astra Nano Banana 3 Gemini Transcribe Anthropic Kakao","m":"14 December 2026","r":12},{"t":"Regression, Three Ways: A Slope, a Stack, an S-Curve","d":"Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.","u":"../../posts/stat-13-regression-types/","c":"Statistics","s":"statistics","k":"multiple regression hierarchical regression logistic regression odds ratio VIF APA tables","m":"13 December 2026","r":11},{"t":"Half the Questions, Almost All the Reliability","d":"The 25-item CDMSE-SF cut a fifty-item scale in half and kept the alphas. Three decades of use later, what it supports is a total score, not five tidy subscales.","u":"../../posts/psych-01-career-decision-self-efficacy/","c":"Psychology","s":"psychology","k":"career psychology self-efficacy CDMSE-SF career indecision scale shortening reliability counseling assessment","m":"13 December 2026","r":10},{"t":"Why a Frightening Bridge Made a Stranger More Attractive","d":"The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.","u":"../../posts/suspension-bridge-attraction/","c":"Psychology","s":"psychology","k":"attraction misattribution of arousal social psychology field experiment research methods","m":"12 December 2026","r":10},{"t":"Simple Regression: One Hour, 2.40 Points","d":"Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.","u":"../../posts/stat-12-simple-linear-regression/","c":"Statistics","s":"statistics","k":"regression OLS slope R squared standardized coefficient APA tables","m":"12 December 2026","r":8},{"t":"Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue","d":"Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.","u":"../../posts/seongsu-dong-guide/","c":"Korea Travel","s":"korea-travel","k":"Seongsu-dong Seoul Seoul Forest Korea travel Korean cafe etiquette T-money","m":"12 December 2026","r":10},{"t":"Café Rully Organic, Daegu: a 3,900-won latte from the roastery that sells beans to Costco","d":"Rully Coffee has roasted in Daegu since 2014 and now supplies Costco and Chick-fil-A. Its small-format organic brand puts a 2,900-won americano, a 3,900-won latte and a shelf of BIO groceries in a Hwanggeum-dong storefront.","u":"../../posts/food-06-cafe-rully-organic-hwanggeum/","c":"Korean Food","s":"korean-food","k":"korean food daegu cafe organic coffee korean coffee specialty coffee korea hwanggeum-dong","m":"12 December 2026","r":8},{"t":"KFC Chicken All Day: how Korea turns 1+1 into a whole day, every 11th of the month","d":"Every night from nine to ten KFC Korea sells two pieces for the price of one. On the 11th it does it from four in the morning to midnight, and the drumstick menu is the one to order.","u":"../../posts/food-05-kfc-chicken-all-day/","c":"Korean Food","s":"korean-food","k":"korean food kfc korea chicken all day korean fried chicken korea travel tips fast food","m":"12 December 2026","r":7},{"t":"Goshgosh: a 12,900-won spicy demi-glace katsu near Sookmyung Women's University","d":"A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.","u":"../../posts/food-04-goshgosh-yongsan-katsu/","c":"Korean Food","s":"korean-food","k":"korean food seoul restaurant yongsan katsu solo dining japanese food in korea","m":"12 December 2026","r":7},{"t":"The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu","d":"A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.","u":"../../posts/food-03-the-ludy-gyodong-cocktail-bar/","c":"Korean Food","s":"korean-food","k":"korean food daegu bar cocktail bar highball gyodong korean nightlife","m":"12 December 2026","r":10},{"t":"Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake","d":"Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.","u":"../../posts/food-02-dakdonggari-suseong-lake/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant korean fried chicken pojangmacha suseong lake odeng tang","m":"12 December 2026","r":7},{"t":"Cheongsong: a student-era pocha in Daegu where a plate still costs 6,000 won","d":"Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.","u":"../../posts/food-01-cheongsong-daegu-pocha/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant pojangmacha perilla leaf pancake grilled eel korean drinking food","m":"12 December 2026","r":7},{"t":"t Test or ANOVA: The Same Test in Two Costumes","d":"Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.","u":"../../posts/stat-11-t-test-vs-anova/","c":"Statistics","s":"statistics","k":"t test ANOVA F test ANCOVA effect size choosing a statistical test","m":"11 December 2026","r":6},{"t":"Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work","d":"The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.","u":"../../posts/gemini-notebook-5-prompts/","c":"AI Workflows","s":"ai-workflows","k":"Gemini Notebook NotebookLM prompt guide research tools Google AI","m":"11 December 2026","r":10},{"t":"ANOVA: Three Groups, One Test","d":"Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.","u":"../../posts/stat-10-anova/","c":"Statistics","s":"statistics","k":"ANOVA one-way ANOVA post hoc F test eta squared graduate statistics","m":"10 December 2026","r":8},{"t":"Nano Banana 3 Prompt Formula: Fill Six Slots and You're Done","d":"Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.","u":"../../posts/nano-banana-3-prompt-formula/","c":"AI Workflows","s":"ai-workflows","k":"Nano Banana 3 Gemini AI images prompt guide image editing","m":"10 December 2026","r":8},{"t":"t Tests: Two Means, One Ratio","d":"A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.","u":"../../posts/stat-09-t-tests/","c":"Statistics","s":"statistics","k":"t test independent samples paired samples Welch test effect size APA results","m":"9 December 2026","r":7},{"t":"p Values: What .05 Actually Means","d":"The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.","u":"../../posts/stat-08-p-values/","c":"Statistics","s":"statistics","k":"p value significance level statistical significance effect size p-hacking graduate statistics","m":"8 December 2026","r":9},{"t":"Hypothesis Testing: Why the Null Comes First","d":"A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.","u":"../../posts/stat-07-hypothesis-testing/","c":"Statistics","s":"statistics","k":"hypothesis testing null hypothesis p value Type I error statistical power graduate statistics","m":"7 December 2026","r":8},{"t":"Correlation and Spurious Correlation: Moving Together Is Not Cause","d":"Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.","u":"../../posts/stat-06-correlation-and-spurious/","c":"Statistics","s":"statistics","k":"correlation spurious correlation causation confounding statistics basics","m":"6 December 2026","r":8},{"t":"The Normal Distribution and Z-Scores: Where One Score Sits","d":"An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.","u":"../../posts/stat-05-normal-and-z-scores/","c":"Statistics","s":"statistics","k":"normal distribution z-score standardization percentile statistics basics","m":"5 December 2026","r":7},{"t":"Range, Variance, and Standard Deviation: Two Classes With the Same Mean","d":"Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.","u":"../../posts/stat-04-dispersion/","c":"Statistics","s":"statistics","k":"standard deviation variance range dispersion statistics basics","m":"4 December 2026","r":7},{"t":"Mean, Median, and Mode: When the Average Lies","d":"Ten people, one dinner bill, and a mean that nearly doubles while nobody's spending changes. How to pick the summary your distribution can survive.","u":"../../posts/stat-03-central-tendency/","c":"Statistics","s":"statistics","k":"central tendency mean median mode skewness statistics basics","m":"3 December 2026","r":7},{"t":"Descriptive and Inferential Statistics: A Class Report and a School-Wide Guess","d":"One describes what you measured; the other is what you are willing to claim. Where the two sit in a thesis, and the three misreadings that blur them.","u":"../../posts/stat-02-descriptive-vs-inferential/","c":"Statistics","s":"statistics","k":"descriptive statistics inferential statistics statistics basics p-value thesis writing","m":"2 December 2026","r":6},{"t":"What Statistics Is Actually For in Social Science","d":"The Greek letters on the whiteboard are the smallest part of the job. What a thousand surveys turn into on the way to a finding, and the two questions every method answers.","u":"../../posts/stat-01-what-is-statistics/","c":"Statistics","s":"statistics","k":"statistics basics research methods descriptive statistics inferential statistics graduate school","m":"1 December 2026","r":6}]</script>
+</body>
+</html>
