@@ -179,6 +179,7 @@ In Yeonnam after dark, keep your voice low and do not photograph into windows. P
 - Naver Map installed, exits saved: Seongsu 3 or 4 for Yeonmujang-gil, Hongik Univ. 9 for the walking street, 3 for Yeonnam.
 - T-money topped up with cash, plus ₩20,000 in small notes for the market.
 - Physical passport if there is any chance of a club.
+
 Seongsu rewards the 9 a.m. arrival; Hongdae rewards the weekday morning for Yeonnam and Mangwon, then the evening for busking. If your trip runs through New Year's, the [Seoul New Year's Eve 2027 guide]({{ROOT}}posts/seoul-new-years-eve-2027-guide/) has the countdown and the 1 January closures.
 
 ## Sources
