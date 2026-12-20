@@ -137,7 +137,7 @@ A clean profile plot is not evidence that the types are real. Mixture models wit
 
 ## The two sentences
 
-Part 17 grouped items into factors. Part 18 connected factors with paths. This note grouped people, and the next one, Part 20 on latent transition analysis, gives those groups a time axis.
+Part 17 grouped items into factors. Part 18 connected factors with paths. This note grouped people, and the next one, [Part 20]({{ROOT}}posts/stat-20-lta/) on latent transition analysis, gives those groups a time axis.
 
 > **1.** Latent profile analysis estimates latent profiles whose indicator means and variances differ, using a probabilistic mixture model. Choose k from AIC, BIC, aBIC, entropy, the smallest-class share and the BLRT together with interpretability, and report the fit table for every k.
 >
