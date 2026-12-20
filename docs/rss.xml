@@ -6,8 +6,24 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:16:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:44:29 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Seoul New Year&#x27;s Eve 2027: Bosingak, Sunrise and What Is Open on 1 January</title>
+      <link>https://deskinkorea.com/posts/seoul-new-years-eve-2027-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/seoul-new-years-eve-2027-guide/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>The bell at Bosingak rings 33 times at midnight, the countdowns run at Gwanghwamun and DDP, and the first sun of 2027 is due at 07:47. The palaces open on 1 January; the national museums and department stores do not. What Seoul has confirmed for 2026-27, what it has not announced yet, and where the night or the morning goes wrong.</description>
+    </item>
+    <item>
+      <title>Seongsu vs Hongdae: Which Seoul Neighbourhood Fits Your Trip</title>
+      <link>https://deskinkorea.com/posts/seongsu-vs-hongdae-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/seongsu-vs-hongdae-guide/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Both sit on Line 2, twenty-eight minutes and fifteen stops apart, and both end up on the same short list for a first trip to Seoul. They are not the same kind of place. One is a daytime district of warehouses, pop-ups and a park; the other is an arrival hub that runs until the last train.</description>
+    </item>
     <item>
       <title>Latent Transition Analysis: Where Profiles Go Over Time</title>
       <link>https://deskinkorea.com/posts/stat-20-lta/</link>
@@ -151,22 +167,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Twelve items, three factors, and two different jobs. Run EFA on one half of the sample to find the structure, confirm it with CFA on the other half, then read the fit indices and the AVE and CR numbers together.</description>
-    </item>
-    <item>
-      <title>Moderation: For Whom Does the Effect Hold?</title>
-      <link>https://deskinkorea.com/posts/stat-16-moderation/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-16-moderation/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>An interaction term tests whether the slope of X on Y changes with W. Centre the variables, add the product, read ΔR², and probe the slope across groups or at −1SD, the mean and +1SD.</description>
-    </item>
-    <item>
-      <title>34 Fun and Useful AI Prompts on One Page</title>
-      <link>https://deskinkorea.com/posts/prompt-drawer/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/prompt-drawer/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>Thirty-four prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download.</description>
     </item>
   </channel>
 </rss>
