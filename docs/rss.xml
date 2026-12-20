@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:24:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:16:15 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Latent Transition Analysis: Where Profiles Go Over Time</title>
@@ -15,6 +15,14 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Part 19 sorted 500 students into four career-identity profiles at one point in time. Latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling?</description>
+    </item>
+    <item>
+      <title>Can Career Adaptability Be Taught? One Day, Six Months Later</title>
+      <link>https://deskinkorea.com/posts/career-adaptability-training/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/career-adaptability-training/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>Career adaptability is defined as a learnable resource. In 2012 Koen, Klehe and Van Vianen put that definition to a field test: one 8.5-hour workshop for Dutch graduates, measured before, three days after and six months later. The workshop did not change who found a job. It changed what kind of job, and it kept two of the four resources from sliding.</description>
     </item>
     <item>
       <title>Don&#x27;t Think of a White Bear: What Thought Suppression Does</title>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Thirty-four prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download.</description>
-    </item>
-    <item>
-      <title>Hongdae, Yeonnam and Mangwon: Nine Exits and the 23:48 Train</title>
-      <link>https://deskinkorea.com/posts/hongdae-yeonnam-mangwon-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/hongdae-yeonnam-mangwon-guide/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>One station empties into a park, a marketplace and a river, and the exit number decides which. The market&#x27;s closed days, the river&#x27;s fines, and the last train to the airport.</description>
     </item>
   </channel>
 </rss>
