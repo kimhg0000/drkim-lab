@@ -395,7 +395,9 @@ const C=[
  ['Good news','I got the job!','헐, 대박!','Whoa, amazing!','The same 헐 can lead into good news.','surprised','happy',85,'Rising']]],
 ['대박','dae-bak',[
  ['Great','We won concert tickets!','대박!','Awesome!','Anything big and exciting.','happy','happy',90,'Loud'],
- ['Disaster','I left my laptop on the subway.','대박... 어떡해?',"Oh no, that's huge. What now?",'대박 marks anything big and surprising, good or bad.','surprised','hurt',45,'Stunned']]],
+ ['Disaster','I left my laptop on the subway.','대박... 어떡해?',"Oh no, that's huge. What now?",'대박 marks anything big and surprising, good or bad.','surprised','hurt',45,'Stunned'],
+ ['Big hit',"How is your sister's café doing?",'완전 대박 났어!',"It's a huge hit!",'대박(이) 나다 = to become a huge success. This is the older meaning: a jackpot.','happy','surprised',90,'Proud, bright'],
+ ['Super','How is the tteokbokki?','대박 맛있어!',"It's insanely good!",'Casual speech also uses 대박 like "super" before another word. Keep it to friends.','happy','neutral',85,'Excited']]],
 ['자기','ja-gi',[
  ['Oneself','Who cleaned up?','자기가 했대.','They said they did it themselves.','자기 = oneself.','neutral','neutral',null,''],
  ['Honey','(A couple on the phone)','자기야, 뭐 해?','Babe, what are you up to?',"Between couples, 자기야 means 'honey'.",'happy','happy',95,'Sweet']]],
@@ -439,7 +441,7 @@ const G=[
 ];
 
 // Blog notes that go deeper: expression id or 'sound-<set id>' -> post slug
-const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels'};
+const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels',daebak:'daebak-meaning'};
 const more=id=>POSTS[id]?`<a class="more" href="/posts/${POSTS[id]}/">Read the full note →</a>`:'';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
