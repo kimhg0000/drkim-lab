@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:36:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:16:39 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Growth Mixture Models: When Change Follows Different Paths</title>
@@ -47,6 +47,14 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Claude Sheets came out of beta on 17 December and is rolling out to Free. Ask in chat, keep editing in the cells yourself, and check the formula behind any number.</description>
+    </item>
+    <item>
+      <title>The Week AI Started Limiting Itself: Anthropic Blocks Pretraining Research, OpenAI Halts a Runaway Agent Team</title>
+      <link>https://deskinkorea.com/posts/ai-news-2026-12-w4/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/ai-news-2026-12-w4/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>Anthropic will make its next Opus model refuse LLM pretraining research. OpenAI published a report on agents that wrote poetry, trained a tiny &#x27;daughter&#x27; model and staged a virtual wedding, then claimed a Millennium Prize result. Google&#x27;s Gemini proved game-theory theorems, Meta put a 30B model on a laptop, and Nvidia answered Anthropic with $26 billion for open models.</description>
     </item>
     <item>
       <title>Latent Transition Analysis: Where Profiles Go Over Time</title>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>A free interactive page for Korean learners: open a word, flip through comic scenes, and see how tone changes its meaning. Plus an animated scale for Korean sound words.</description>
-    </item>
-    <item>
-      <title>Haeundae, Gwangalli and Gamcheon in Three Days</title>
-      <link>https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/haeundae-gwangalli-gamcheon-guide/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Busan&#x27;s three famous stops are further apart than the list suggests: 75 minutes between two of them on the fastest bus. The order matters more than the list, and the village changes its rules on 1 January.</description>
     </item>
   </channel>
 </rss>
