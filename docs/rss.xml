@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:23:44 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Growth Mixture Models: When Change Follows Different Paths</title>
+      <link>https://deskinkorea.com/posts/stat-21-gmm/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-21-gmm/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Part 19 sorted 500 students by their scores at one occasion, and Part 20 followed those profiles across a six-month move. Part 21 gives the same students a four-wave time axis and asks whether the shape of change itself differs from person to person. The answer depends on a choice few papers report clearly: is the within-class variance zero or not?</description>
+    </item>
     <item>
       <title>Seoul New Year&#x27;s Eve 2027: Bosingak, Sunrise and What Is Open on 1 January</title>
       <link>https://deskinkorea.com/posts/seoul-new-years-eve-2027-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>It&#x27;s okay, no thanks, I&#x27;m fine, and this is pretty good. One Korean word, four jobs, and the tone that tells them apart.</description>
-    </item>
-    <item>
-      <title>Values vs. Goals in ACT: Moving Toward Committed Action</title>
-      <link>https://deskinkorea.com/posts/values-and-committed-action/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/values-and-committed-action/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>A client can say exactly what matters to them and still change nothing at home. In acceptance and commitment therapy that gap is not a motivation problem. It is the difference between a value and a goal, and the size of the step the therapist asks for.</description>
     </item>
   </channel>
 </rss>

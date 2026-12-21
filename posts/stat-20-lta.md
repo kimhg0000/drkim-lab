@@ -129,7 +129,7 @@ Two waves cannot test stationarity. With only T1 and T2 the model assumes that t
 
 ## The two sentences
 
-Part 19 sorted people. This note put those groups on a time axis. The next part, on growth mixture models, turns from moves between profiles to continuous trajectories and asks whether the shape of change differs from person to person.
+Part 19 sorted people. This note put those groups on a time axis. The next part, [Part 21]({{ROOT}}posts/stat-21-gmm/) on growth mixture models, turns from moves between profiles to continuous trajectories and asks whether the shape of change differs from person to person.
 
 > **1.** Latent transition analysis summarises movement between states measured at successive occasions in a transition probability matrix: rows are T1 states, columns T2 states, and each row sums to 1.
 >
