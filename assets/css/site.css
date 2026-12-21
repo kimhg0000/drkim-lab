@@ -192,15 +192,12 @@ a.chip:hover{background:color-mix(in srgb,var(--cat,var(--accent)) 14%,transpare
 .head-inner{display:flex;align-items:center;gap:clamp(18px,3vw,40px);height:var(--head-h);}
 .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;flex:none;}
 .brand-mark{
-  width:31px;height:31px;border-radius:7px;background:var(--ink);color:var(--paper);
-  display:grid;place-items:center;position:relative;flex:none;
-  transition:background-color .3s,color .3s;
+  width:32px;height:32px;border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;overflow:hidden;
+  transition:box-shadow .3s;
 }
-.brand-mark::after{content:"";position:absolute;inset:3px;border:1px solid var(--accent-bright);
-  border-radius:4px;opacity:.5;}
-.brand-mark span{font-family:var(--serif);font-size:17px;line-height:1;font-weight:600;transform:translateY(-.5px);}
-html[data-theme="dark"] .brand-mark{background:#1C1C22;color:var(--ink);border:1px solid var(--line-strong);}
-html[data-theme="dark"] .brand-mark::after{opacity:.75;}
+.brand-mark svg{width:100%;height:100%;display:block;}
+html[data-theme="dark"] .brand-mark{box-shadow:0 0 0 1px rgba(255,255,255,.14);}
 .brand-text{display:flex;flex-direction:column;gap:2px;}
 .brand-name{font-family:var(--serif);font-size:19px;font-weight:500;letter-spacing:-.015em;line-height:1;}
 .brand-sub{font-family:var(--mono);font-size:7.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--faint);line-height:1.2;}

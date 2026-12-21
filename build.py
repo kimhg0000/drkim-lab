@@ -447,7 +447,7 @@ ICON = {
 
 def brand_mark(root, size=""):
     return f"""<a class="brand" href="{root}index.html" aria-label="{esc(SITE['name'])} — home">
-      <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+      <span class="brand-mark" aria-hidden="true">{BRAND_MARK_SVG}</span>
       <span class="brand-text">
         <span class="brand-name">{esc(SITE['name'])}</span>
         <span class="brand-sub">Field notes · est. 2026</span>
@@ -538,7 +538,7 @@ def site_footer(root):
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand brand--foot" href="{root}index.html" aria-label="{esc(SITE['name'])} — home">
-          <span class="brand-mark" aria-hidden="true"><span>D</span></span>
+          <span class="brand-mark" aria-hidden="true">{BRAND_MARK_SVG}</span>
           <span class="brand-text">
             <span class="brand-name">{esc(SITE['name'])}</span>
             <span class="brand-sub">Field notes · est. 2026</span>
@@ -1409,11 +1409,21 @@ def build_ads_txt():
 """
 
 
-FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#14130F"/>
-  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.4" fill="none" stroke="#E8B511" stroke-opacity=".55" stroke-width="1.5"/>
-  <text x="31" y="45" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="600" fill="#FAF7F0" text-anchor="middle">D</text>
-  <rect x="44" y="17" width="6" height="2.2" rx="1" fill="#E8B511"/>
+BRAND_MARK_INNER = """<rect width="64" height="64" rx="14" fill="#14130F"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#E8B511" stroke-width="1.4" stroke-opacity="0.5"/>
+  <path d="M14 22 L32 25 L32 47 L14 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="M50 22 L32 25 L32 47 L50 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <line x1="18.5" y1="29" x2="27.5" y2="30.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="18.5" y1="35" x2="27.5" y2="36.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="36.5" y1="30.2" x2="45.5" y2="29" stroke="#E8B511" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.95"/>
+  <line x1="36.5" y1="36.2" x2="45.5" y2="35" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <polygon points="32,11 38.5,20 32,28 25.5,20" fill="#E8B511"/>
+  <circle cx="32" cy="20" r="2" fill="#14130F"/>"""
+
+BRAND_MARK_SVG = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">\n  {BRAND_MARK_INNER}\n</svg>'
+
+FAVICON = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  {BRAND_MARK_INNER}
 </svg>
 """
 
