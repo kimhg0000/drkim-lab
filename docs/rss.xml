@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:27:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:09:47 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</title>
@@ -15,6 +15,14 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.</description>
+    </item>
+    <item>
+      <title>Behavioral Experiments in CBT: Test the Prediction, Not the Argument</title>
+      <link>https://deskinkorea.com/posts/behavioral-experiments-cbt/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/behavioral-experiments-cbt/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>A client can agree with every word of your explanation and walk out with the same belief they came in with. Behavioral experiments exist for that gap. The client writes down what they expect, drops the safety behavior, goes and looks, and rates the belief again.</description>
     </item>
     <item>
       <title>Growth Mixture Models: When Change Follows Different Paths</title>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>Korean onomatopoeia comes in families. Swap a bright vowel for a dark one and the thing gets bigger; add a tense consonant and it gets stronger.</description>
-    </item>
-    <item>
-      <title>Leaving Work in Korea: 수고하셨습니다 and Other End-of-Day Phrases</title>
-      <link>https://deskinkorea.com/posts/korean-office-phrases/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-office-phrases/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>The phrases that end a Korean workday: how to leave before your boss, what to say to colleagues, and the difference between 수고 and 고생.</description>
     </item>
   </channel>
 </rss>
