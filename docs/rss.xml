@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:34:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:24:20 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</title>
+      <link>https://deskinkorea.com/posts/stat-22-lda/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-22-lda/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.</description>
+    </item>
     <item>
       <title>Growth Mixture Models: When Change Follows Different Paths</title>
       <link>https://deskinkorea.com/posts/stat-21-gmm/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>The phrases that end a Korean workday: how to leave before your boss, what to say to colleagues, and the difference between 수고 and 고생.</description>
-    </item>
-    <item>
-      <title>Nuance Notebook: 29 Tricky Korean Words in Comic Scenes</title>
-      <link>https://deskinkorea.com/posts/korean-nuance-notebook/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-nuance-notebook/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>A free interactive page for Korean learners: open a word, flip through comic scenes, and see how tone changes its meaning. Plus an animated scale for Korean sound words.</description>
     </item>
   </channel>
 </rss>

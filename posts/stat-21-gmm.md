@@ -131,7 +131,7 @@ Four waves can support a straight line, not a turning point. Before reading a tr
 
 ## The two sentences
 
-Part 19 sorted people and Part 20 watched them move. This note replaced the profile names with intercepts and slopes, and asked whether the shape of change differs. The next part turns to text mining and topic models: instead of survey scores, words people wrote.
+Part 19 sorted people and Part 20 watched them move. This note replaced the profile names with intercepts and slopes, and asked whether the shape of change differs. The next part, [Text Mining with LDA]({{ROOT}}posts/stat-22-lda/), turns to topic models: instead of survey scores, words people wrote.
 
 > **1.** An LGM gives everyone one mean trajectory; LCGA adds latent classes but fixes within-class variance to zero; a GMM adds classes and keeps the within-class random effects.
 

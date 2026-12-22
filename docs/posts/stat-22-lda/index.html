@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var s=localStorage.getItem('dkl-theme');var t=s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js');}catch(e){document.documentElement.classList.add('js');}})();</script>
+<title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics · Desk in Korea</title>
+<meta name="description" content="Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.">
+<meta name="author" content="Dr. Kim">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://deskinkorea.com/posts/stat-22-lda/">
+<meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0D10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="../../assets/fonts/newsreader-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/rss+xml" title="Desk in Korea · RSS" href="../../rss.xml">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Desk in Korea">
+<meta property="og:title" content="Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics · Desk in Korea">
+<meta property="og:description" content="Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.">
+<meta property="og:url" content="https://deskinkorea.com/posts/stat-22-lda/">
+<meta property="og:image" content="https://deskinkorea.com/assets/img/og-stat-22.png">
+<meta property="og:image:alt" content="Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics · Desk in Korea">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics · Desk in Korea">
+<meta name="twitter:description" content="Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.">
+<meta name="twitter:image" content="https://deskinkorea.com/assets/img/og-stat-22.png">
+<meta property="article:published_time" content="2026-12-22T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-22T09:00:00+09:00">
+<meta property="article:tag" content="text mining, topic modeling, latent Dirichlet allocation, document-term matrix, Python, APA reporting">
+<!-- Google Search Console: paste your HTML-tag token into SITE['gsc_verification']
+     in build.py and rebuild, or uncomment the tag below. -->
+<!-- <meta name="google-site-verification" content="PASTE_GSC_TOKEN_HERE"> -->
+<!-- Google AdSense: paste your publisher id into SITE['adsense_client'] in build.py.
+     The script tag and ads.txt line then switch on for every page. -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-92BTXKR418"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-92BTXKR418');</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "86a5bd15854c45f5aab914e3f5f87e2d"}'></script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261213a">
+<script src="../../assets/js/site.js?v=20261213a" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics", "description": "Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.", "image": ["https://deskinkorea.com/assets/img/og-stat-22.png"], "datePublished": "2026-12-22", "dateModified": "2026-12-22", "wordCount": 2837, "inLanguage": "en", "articleSection": "Statistics", "keywords": "text mining, topic modeling, latent Dirichlet allocation, document-term matrix, Python, APA reporting", "author": {"@type": "Person", "name": "Dr. Kim", "url": "https://deskinkorea.com/about/", "jobTitle": "Researcher, educational counseling"}, "publisher": {"@type": "Organization", "name": "Desk in Korea", "logo": {"@type": "ImageObject", "url": "https://deskinkorea.com/assets/img/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://deskinkorea.com/posts/stat-22-lda/"}, "isAccessibleForFree": true}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Notes", "item": "https://deskinkorea.com/"}, {"@type": "ListItem", "position": 2, "name": "Statistics", "item": "https://deskinkorea.com/category/statistics/"}, {"@type": "ListItem", "position": 3, "name": "Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics", "item": "https://deskinkorea.com/posts/stat-22-lda/"}]}]}</script>
+
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" id="site-head">
+  <div class="head-inner shell">
+    <a class="brand" href="../../index.html" aria-label="Desk in Korea — home">
+      <span class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <rect width="64" height="64" rx="14" fill="#14130F"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#E8B511" stroke-width="1.4" stroke-opacity="0.5"/>
+  <path d="M14 22 L32 25 L32 47 L14 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="M50 22 L32 25 L32 47 L50 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <line x1="18.5" y1="29" x2="27.5" y2="30.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="18.5" y1="35" x2="27.5" y2="36.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="36.5" y1="30.2" x2="45.5" y2="29" stroke="#E8B511" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.95"/>
+  <line x1="36.5" y1="36.2" x2="45.5" y2="35" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <polygon points="32,11 38.5,20 32,28 25.5,20" fill="#E8B511"/>
+  <circle cx="32" cy="20" r="2" fill="#14130F"/>
+</svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Desk in Korea</span>
+        <span class="brand-sub">Field notes · est. 2026</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="nav-link" href="../../index.html">All notes</a><a class="nav-link" href="../../category/ai-workflows/">AI Workflows</a><a class="nav-link" href="../../category/statistics/" aria-current="page">Statistics</a><a class="nav-link" href="../../category/psychology/">Psychology</a><a class="nav-link" href="../../category/korea-travel/">Korea Travel</a><a class="nav-link" href="../../category/korean-food/">Korean Food</a><a class="nav-link" href="../../category/korean-language/">Korean Language</a><a class="nav-link" href="../../prompts/">Prompts</a><a class="nav-link" href="../../nuance/">Nuance Notebook</a><a class="nav-link" href="../../about/">About</a></nav>
+    <div class="head-tools">
+      <button class="tool tool-search" type="button" data-search-open aria-label="Search notes" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg><span class="tool-text">Search</span><kbd>⌘K</kbd>
+      </button>
+      <button class="tool tool-theme" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
+        <span class="ico-sun"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" stroke-linecap="round"/></svg></span><span class="ico-moon"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16.4 12.3A6.8 6.8 0 0 1 7.7 3.6a6.8 6.8 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg></span>
+      </button>
+    </div>
+  </div>
+  <div class="head-rule"><span class="head-progress" id="progress"></span></div>
+</header>
+<main id="main">
+<article class="article" data-slug="stat-22-lda">
+  <div class="shell">
+    <header class="article-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Notes</a><span class="crumb-sep" aria-hidden="true">/</span><span>Statistics</span></nav>
+      <div class="article-kicker">
+        <a class="chip" data-cat="statistics" href="../../category/statistics/"><span class="chip-dot" aria-hidden="true"></span>Statistics</a>
+        <span class="article-date"><time datetime="2026-12-22">22 December 2026</time></span>
+        
+      </div>
+      <h1>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</h1>
+      <p class="article-deck">Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.</p>
+      <div class="byline">
+        <span class="avatar" aria-hidden="true">DK</span>
+        <span class="byline-text"><b>Dr. Kim</b><span>13 min read · Statistics</span></span>
+        <div class="byline-tools">
+          <button class="icon-btn" type="button" data-copy-link aria-label="Copy link to this note"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8.4 11.6a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-1.3 1.3" stroke-linecap="round"/><path d="M11.6 8.4a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l1.3-1.3" stroke-linecap="round"/></svg><span class="tip">Copy link</span></button>
+        </div>
+      </div>
+    </header>
+    <details class="toc-mobile">
+      <summary>
+        <span class="toc-mobile-label">On this page</span>
+        <span class="toc-mobile-count">9 sections</span>
+      </summary>
+      <ol class="toc-list"><li><a href="#from-text-to-a-document-term-matrix"><span class="toc-n">01</span><span class="toc-t">From text to a document-term matrix</span></a></li><li><a href="#what-lda-assumes-word-probabilities-and-topic-shares"><span class="toc-n">02</span><span class="toc-t">What LDA assumes: word probabilities and topic shares</span></a></li><li><a href="#fitting-collapsed-gibbs-and-choosing-k"><span class="toc-n">03</span><span class="toc-t">Fitting: collapsed Gibbs and choosing K</span></a></li><li><a href="#the-four-topics"><span class="toc-n">04</span><span class="toc-t">The four topics</span></a></li><li><a href="#a-document-is-a-mixture-not-a-label"><span class="toc-n">05</span><span class="toc-t">A document is a mixture, not a label</span></a></li><li><a href="#reporting-lda-and-four-traps"><span class="toc-n">06</span><span class="toc-t">Reporting LDA, and four traps</span></a></li><li><a href="#the-two-sentences"><span class="toc-n">07</span><span class="toc-t">The two sentences</span></a></li><li><a href="#sources"><span class="toc-n">08</span><span class="toc-t">Sources</span></a></li><li><a href="#software-note"><span class="toc-n">09</span><span class="toc-t">Software note</span></a></li></ol>
+    </details>
+    <div class="article-body">
+      <nav class="toc-rail" id="toc" aria-label="On this page">
+      <p class="toc-label">On this page</p>
+      <ol class="toc-list"><li><a href="#from-text-to-a-document-term-matrix"><span class="toc-n">01</span><span class="toc-t">From text to a document-term matrix</span></a></li><li><a href="#what-lda-assumes-word-probabilities-and-topic-shares"><span class="toc-n">02</span><span class="toc-t">What LDA assumes: word probabilities and topic shares</span></a></li><li><a href="#fitting-collapsed-gibbs-and-choosing-k"><span class="toc-n">03</span><span class="toc-t">Fitting: collapsed Gibbs and choosing K</span></a></li><li><a href="#the-four-topics"><span class="toc-n">04</span><span class="toc-t">The four topics</span></a></li><li><a href="#a-document-is-a-mixture-not-a-label"><span class="toc-n">05</span><span class="toc-t">A document is a mixture, not a label</span></a></li><li><a href="#reporting-lda-and-four-traps"><span class="toc-n">06</span><span class="toc-t">Reporting LDA, and four traps</span></a></li><li><a href="#the-two-sentences"><span class="toc-n">07</span><span class="toc-t">The two sentences</span></a></li><li><a href="#sources"><span class="toc-n">08</span><span class="toc-t">Sources</span></a></li><li><a href="#software-note"><span class="toc-n">09</span><span class="toc-t">Software note</span></a></li></ol>
+      <div class="toc-foot">
+        <span class="toc-pct" id="toc-pct">0%</span>
+        <span class="toc-track"><span class="toc-bar" id="toc-bar"></span></span>
+      </div>
+      <a class="toc-top" href="#top"><svg viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4.5M5 9.5 10 4.5l5 5" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to top</a>
+    </nav>
+      <div class="prose" id="prose">
+        <p>Parts 1 to 21 worked on numbers: survey scores, latent profiles, trajectories over time. This note turns to words. Open-ended survey responses, counselling memos, interview transcripts and social media posts are all text, and the question is how to read two thousand of them without reading all two thousand by hand.</p>
+<p>The first step is counting: how often each word appears in each document, and which words keep appearing together. That is text mining, and the workhorse for finding themes inside those counts is a topic model, most often latent Dirichlet allocation (LDA).</p>
+<p>The series spent Parts 15 to 21 on latent variables: mediation, moderation, factor analysis, structural equation modelling, latent profiles, latent transitions and growth mixtures. <a href="../../posts/stat-19-lpa/">Part 19</a> sorted people into profiles from survey scores; LDA does something similar to documents, with words instead of scores. <a href="../../posts/stat-21-gmm/">Part 21</a> is the closest neighbour on the numeric side, and the map for choosing among analyses is <a href="../../posts/stat-14-choosing-an-analysis/">Part 14</a>.</p>
+<p>The corpus is simulated: 2,000 career-counselling memos from university students. The vocabulary holds 94 terms, the documents contain 61,211 tokens in total (30.6 per document), and every number below comes from the script written for this note.</p>
+<h2 id="from-text-to-a-document-term-matrix">From text to a document-term matrix</h2>
+<p>Text mining is the search for recurring patterns and themes in unstructured text. Its first step turns sentences into a numeric table. Rows are the 2,000 documents, columns are the 94 words, and a cell holds the number of times that word appears in that document. The result is a document-term matrix (DTM).</p>
+<p>A document that contains &ldquo;certificate&rdquo; twice, &ldquo;internship&rdquo; once and &ldquo;giving up&rdquo; once becomes 2, 1 and 1 in three columns; the other 91 columns are mostly zero. A 2,000 by 94 table of this kind is sparse: only a small share of its cells is non-zero.</p>
+<p>Three cleaning steps come before the table. Split sentences into tokens, drop words that carry little meaning (stopwords), and reduce inflected forms to one stem. In Korean, a morphological analyser is what turns the different forms of &ldquo;worry&rdquo; into the same term.</p>
+<p>In this example the stopword list left 94 terms and 61,211 tokens. Remove too much and the topics vanish; remove too little and particles and interjections take over a topic. Preprocessing is half the analysis.</p>
+<h2 id="what-lda-assumes-word-probabilities-and-topic-shares">What LDA assumes: word probabilities and topic shares</h2>
+<p>LDA makes two assumptions. First, there are K topics and each topic assigns a probability to every one of the 94 words. Call this β. β_k is the word distribution of topic k, and its 94 probabilities sum to 1.</p>
+<p>Second, each document has a mixture over topics. Call it θ. θ_d is a vector of K probabilities that says how much of document d falls in each topic, and it sums to 1 as well.</p>
+<p>Read the writing process backwards. Pick a document and draw its θ_d. For each word, draw a topic z from θ_d and then a word w from that topic&rsquo;s β. In notation: θ_d ~ Dirichlet(α), z_dn ~ Categorical(θ_d), w_dn ~ Categorical(β_z).</p>
+<p>The important part is that a document is not assigned to a single topic. One memo can be 60% job preparation, 30% deciding a direction and 10% time and money. Part 19 gave each person a probability of belonging to a profile; here the mixture itself is the quantity of interest.</p>
+<p>A topic, in turn, is not a word list but a probability distribution. The &ldquo;job preparation&rdquo; topic puts high probability on certificate, portfolio and internship, and its label is something the researcher writes after seeing the words.</p>
+<h2 id="fitting-collapsed-gibbs-and-choosing-k">Fitting: collapsed Gibbs and choosing K</h2>
+<p>θ and β have no closed-form solution, so they are approximated by iteration. Variational EM and Gibbs sampling are the two common routes. This note uses collapsed Gibbs sampling: each token&rsquo;s topic is removed, and a new topic is drawn given every other token&rsquo;s topic.</p>
+<p>The probability of giving topic k to a word w in document d is proportional to (number of words in d already in k + α) times (number of times w appears in k + β) divided by (total words in k + 94β). With α = 0.35 and β = 0.01, the sampler ran for 170 sweeps and averaged ten samples taken every five sweeps from sweep 120.</p>
+<p>K is a decision the researcher makes. The model was fitted for K = 2 to 6 and compared on two indices. Perplexity measures how well the model predicts the words of documents it has not seen; lower is better. Coherence is NPMI over the top ten words of each topic, the degree to which those words co-occur in real documents; higher is better.</p>
+<p>Of the 2,000 documents, 1,800 were used for fitting and 200 held out. The table and Figure 1 give the result.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>K</th>
+<th>Perplexity</th>
+<th>NPMI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>57.85</td>
+<td>0.112</td>
+</tr>
+<tr>
+<td>3</td>
+<td>51.56</td>
+<td>0.175</td>
+</tr>
+<tr>
+<td>4</td>
+<td>46.29</td>
+<td>0.213</td>
+</tr>
+<tr>
+<td>5</td>
+<td>46.35</td>
+<td>0.200</td>
+</tr>
+<tr>
+<td>6</td>
+<td>46.33</td>
+<td>0.186</td>
+</tr>
+</tbody>
+</table></div>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-22-k-choice.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-22-k-choice.png" alt="Left: held-out perplexity by number of topics, falling from 57.85 at K = 2 to 46.29 at K = 4 and staying at 46.35 and 46.33. Right: NPMI coherence rising from 0.112 to a peak of 0.213 at K = 4 and falling to 0.200 and 0.186" width="1783" height="1083" loading="lazy"></a>
+</figure>
+
+<p>Perplexity falls from 57.85 at K = 2 to 51.56 and 46.29 at K = 4, then levels off at 46.35 and 46.33 for K = 5 and 6. It does not go below the four-topic value. Coherence peaks at K = 4 (0.213) and drops to 0.200 and 0.186. Both indices point at four topics.</p>
+<p>Stability was checked too. With different random starts, K = 4 was fitted five more times; the top ten words of each topic matched the reference run with a mean Jaccard overlap of 0.945 and a worst case of 0.818. The same four topics came back each time.</p>
+<p>So K = 4. Five and six topics do not lower perplexity in any useful way and weaken coherence, so there is no reason to add more.</p>
+<h2 id="the-four-topics">The four topics</h2>
+<p>Table 1 lists the four topics fitted at K = 4. The share is the mean θ across the 2,000 documents.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Representative words</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job preparation</td>
+<td>certificate, internship</td>
+<td>25.3%</td>
+</tr>
+<tr>
+<td>Deciding a direction</td>
+<td>giving up, deciding</td>
+<td>29.5%</td>
+</tr>
+<tr>
+<td>Comparison and relationships</td>
+<td>meeting, friends</td>
+<td>21.0%</td>
+</tr>
+<tr>
+<td>Time and money</td>
+<td>burden, leave</td>
+<td>24.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Job preparation (25.3%) puts its highest probabilities on certificate (12.6%), portfolio (10.3%) and internship (9.8%). Deciding a direction (29.5%) leans on giving up (13.3%), deciding (10.9%), path (10.1%) and worry (6.6%). Comparison and relationships (21.0%) is led by meeting (20.2%), friends (9.9%) and stares (8.4%), while Time and money (24.1%) centres on burden (17.9%), leave of absence (9.1%) and part-time work (8.2%).</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-22-topic-words.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-22-topic-words.png" alt="Four panels of horizontal bars, one per topic, showing the probability of its six top words: certificate 12.6, portfolio 10.3, internship 9.8; giving up 13.3, deciding 10.9, path 10.1; meeting 20.2, friends 9.9, stares 8.4; burden 17.9, leave of absence 9.1, part-time 8.2" width="1728" height="1397" loading="lazy"></a>
+</figure>
+
+<p>Figure 2 plots the six top words of each topic. The top words of different topics barely overlap; each of the four topics has its own cluster of words.</p>
+<p>Because the corpus is simulated, the true topics are known. Comparing the top 15 words of the fitted topics with the four planted topics gives overlaps of 15, 14, 15 and 15 words, and the correlation between fitted and true θ is .944. With 2,000 documents the model recovers both the word profile of each topic and each document&rsquo;s mixture.</p>
+<p>Deciding a direction is the largest at 29.5% and comparison and relationships the smallest at 21.0%. In these memos, career-direction worry takes about three tenths and the other three themes sit near two tenths each.</p>
+<h2 id="a-document-is-a-mixture-not-a-label">A document is a mixture, not a label</h2>
+<p>θ gives each document four numbers. Figure 3 draws θ as stacked bars for six representative documents.</p>
+<figure>
+  <a class="fig-link" href="../../assets/img/fig-stat-22-doc-mix.png" target="_blank" rel="noopener"><img src="../../assets/img/fig-stat-22-doc-mix.png" alt="Stacked horizontal bars of topic shares for six documents. Doc 1 is 58.6% job preparation, 24.5% deciding a direction, 13.4% time and money. Doc 20 is 63.4% deciding a direction. Doc 2 is 62.1% comparison and relationships. Doc 29 is 70.2% time and money. Doc 4 mixes all four, from 19.9% to 30.6%; Doc 6 is 42.4, 30.1 and 21.9% across three topics" width="1765" height="1021" loading="lazy"></a>
+</figure>
+
+<p>Table 2 lists the top topic and share for the same six documents.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Doc</th>
+<th>Top topic</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Job preparation</td>
+<td>58.6%</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Deciding a direction</td>
+<td>63.4%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Comparison and relationships</td>
+<td>62.1%</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Time and money</td>
+<td>70.2%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Deciding a direction</td>
+<td>30.6%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Comparison and relationships</td>
+<td>42.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Doc 1 is 58.6% job preparation, 24.5% deciding a direction and 13.4% time and money. Job preparation leads, but almost four tenths of the memo is something else. Doc 29 is 70.2% time and money, and Doc 2 is 62.1% comparison and relationships.</p>
+<p>Doc 4 is 30.6% deciding a direction, 29.0% time and money, 20.4% comparison and relationships and 19.9% job preparation: all four topics are present at a fifth or more. Doc 6 is 42.4% comparison and relationships, 30.1% time and money and 21.9% deciding a direction. A document does not fall cleanly into one topic, which is what separates LDA from a classifier.</p>
+<p>Across all 2,000 documents, 63.2% have a top topic of 50% or more, and 74.9% have at least two topics of 20% or more. Seventy-five documents (3.8%) contain all four topics at 15% or more. Even when one topic dominates, three documents in four carry at least two themes.</p>
+<h2 id="reporting-lda-and-four-traps">Reporting LDA, and four traps</h2>
+<p>A paper reports four things: how K was chosen and why (perplexity, coherence, stability, interpretability); the top ten words and β for each topic; the share of documents in each topic; and the θ of a few representative documents. The topic label comes after the word list, not before it.</p>
+<div class="callout callout--warning">
+<p class="callout-title">Careful</p>
+<p>A topic label is the researcher&rsquo;s interpretation. LDA does not hand out names like &ldquo;career anxiety&rdquo;.</p>
+</div>
+<p><strong>Over-filtering in preprocessing.</strong> A broad stopword list can remove words such as &ldquo;worry&rdquo; and &ldquo;giving up&rdquo; and blur the topics; leaving particles in lets them own a topic. Report the preprocessing list.</p>
+<p><strong>Choosing K on perplexity alone.</strong> Perplexity tends to fall and then flatten as K grows; here K = 5 and 6 were within 0.1 of K = 4. Read it with coherence, interpretability, and stability across random starts.</p>
+<p><strong>Treating a topic as an attitude or a cause.</strong> &ldquo;Burden&rdquo; loading high on the time-and-money topic does not show that a student is in financial trouble. A topic is a cluster of words, and θ is an exploratory variable. When θ is entered into a regression, remember that the four shares sum to 1.</p>
+<p><strong>Treating LDA as a validated measurement model.</strong> LDA is exploratory: random starts and sampling move the topics around. When the question involves document attributes, the structural topic model adds covariates to topics and prevalence, and BERTopic replaces the bag of words with sentence embeddings. Both are out of scope here beyond the name.</p>
+<p>In Python the common entry points are scikit-learn&rsquo;s <code>LatentDirichletAllocation</code> (variational EM), gensim and tomotopy (Gibbs); in R, <code>topicmodels</code> and <code>stm</code>. Whatever the tool, α, β, K and the preprocessing are what make the analysis reproducible.</p>
+<h2 id="the-two-sentences">The two sentences</h2>
+<p>Parts 1 to 21 worked on numbers. This note turned people&rsquo;s writing into word distributions and document mixtures. Part 23 moves on to prediction models from machine learning.</p>
+<blockquote>
+<p><strong>1.</strong> LDA treats a topic as a word distribution β and a document as a topic mixture θ, and estimates both by repeatedly re-sampling the topic of each word.</p>
+<p><strong>2.</strong> Choose K from perplexity, coherence (NPMI), stability and interpretability together, and state that topic labels are the researcher&rsquo;s reading.</p>
+</blockquote>
+<p>The rest of the series sits under <a href="../../category/statistics/">statistics</a>; the map for choosing an analysis is <a href="../../posts/stat-14-choosing-an-analysis/">Part 14</a>.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Blei, D. M., &amp; Lafferty, J. D. (2007). A correlated topic model of Science. <em>The Annals of Applied Statistics, 1</em>(1), 17–35. https://doi.org/<wbr>10.1214/<wbr>07-AOAS114</li>
+<li>Blei, D. M., Ng, A. Y., &amp; Jordan, M. I. (2003). Latent Dirichlet allocation. <em>Journal of Machine Learning Research, 3</em>, 993–1022. https://www.jmlr.org/papers/v3/blei03a.html</li>
+<li>Bouma, G. (2009). Normalized (pointwise) mutual information in collocation extraction. In <em>Proceedings of the Biennial GSCL Conference 2009</em> (pp. 31–40).</li>
+<li>Chang, J., Gerrish, S., Wang, C., Boyd-Graber, J. L., &amp; Blei, D. M. (2009). Reading tea leaves: How humans interpret topic models. In <em>Advances in Neural Information Processing Systems 22</em> (pp. 288–296). Curran Associates.</li>
+<li>DiMaggio, P., Nag, M., &amp; Blei, D. (2013). Exploiting affinities between topic modeling and the sociological perspective on culture: Application to newspaper coverage of U.S. government arts funding. <em>Poetics, 41</em>(6), 570–606. https://doi.org/<wbr>10.1016/<wbr>j.poetic.2013.08.004</li>
+<li>Griffiths, T. L., &amp; Steyvers, M. (2004). Finding scientific topics. <em>Proceedings of the National Academy of Sciences, 101</em>(Suppl. 1), 5228–5235. https://doi.org/<wbr>10.1073/<wbr>pnas.0307752101</li>
+<li>Grimmer, J., Roberts, M. E., &amp; Stewart, B. M. (2022). <em>Text as data: A new framework for machine learning and the social sciences</em>. Princeton University Press.</li>
+<li>Grimmer, J., &amp; Stewart, B. M. (2013). Text as data: The promise and pitfalls of automatic content analysis methods for political texts. <em>Political Analysis, 21</em>(3), 267–297. https://doi.org/<wbr>10.1093/<wbr>pan/mps028</li>
+<li>Grootendorst, M. (2022). <em>BERTopic: Neural topic modeling with a class-based TF-IDF procedure</em> (arXiv:2203.05794). https://doi.org/<wbr>10.48550/<wbr>arXiv.2203.05794</li>
+<li>Grün, B., &amp; Hornik, K. (2011). topicmodels: An R package for fitting topic models. <em>Journal of Statistical Software, 40</em>(13), 1–30. https://doi.org/<wbr>10.18637/<wbr>jss.v040.i13</li>
+<li>Lau, J. H., Newman, D., &amp; Baldwin, T. (2014). Machine reading tea leaves: Automatically evaluating topic coherence and topic model quality. In <em>Proceedings of the 14th Conference of the European Chapter of the Association for Computational Linguistics</em> (pp. 530–539). Association for Computational Linguistics. https://doi.org/<wbr>10.3115/<wbr>v1/E14-1056</li>
+<li>Maier, D., Waldherr, A., Miltner, P., Wiedemann, G., Niekler, A., Keinert, A., Pfetsch, B., Heyer, G., Reber, U., Häussler, T., Schmid-Petri, H., &amp; Adam, S. (2018). Applying LDA topic modeling in communication research: Toward a valid and reliable methodology. <em>Communication Methods and Measures, 12</em>(2–3), 93–118. https://doi.org/<wbr>10.1080/<wbr>19312458.2018.1430754</li>
+<li>Mimno, D., Wallach, H., Talley, E., Leenders, M., &amp; McCallum, A. (2011). Optimizing semantic coherence in topic models. In <em>Proceedings of the 2011 Conference on Empirical Methods in Natural Language Processing</em> (pp. 262–272). Association for Computational Linguistics. https://aclanthology.org/D11-1024/</li>
+<li>Newman, D., Lau, J. H., Grieser, K., &amp; Baldwin, T. (2010). Automatic evaluation of topic coherence. In <em>Human Language Technologies: The 2010 Annual Conference of the North American Chapter of the Association for Computational Linguistics</em> (pp. 100–108). Association for Computational Linguistics. https://aclanthology.org/N10-1012/</li>
+<li>Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., &amp; Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. <em>Journal of Machine Learning Research, 12</em>, 2825–2830. https://www.jmlr.org/papers/v12/pedregosa11a.html</li>
+<li>Roberts, M. E., Stewart, B. M., &amp; Tingley, D. (2019). stm: An R package for structural topic models. <em>Journal of Statistical Software, 91</em>(2), 1–40. https://doi.org/<wbr>10.18637/<wbr>jss.v091.i02</li>
+<li>Steyvers, M., &amp; Griffiths, T. (2007). Probabilistic topic models. In T. K. Landauer, D. S. McNamara, S. Dennis, &amp; W. Kintsch (Eds.), <em>Handbook of latent semantic analysis</em> (pp. 427–448). Lawrence Erlbaum Associates.</li>
+<li>Wallach, H. M., Murray, I., Salakhutdinov, R., &amp; Mimno, D. (2009). Evaluation methods for topic models. In <em>Proceedings of the 26th Annual International Conference on Machine Learning</em> (pp. 1105–1112). ACM. https://doi.org/<wbr>10.1145/<wbr>1553374.1553515</li>
+</ul>
+<h2 id="software-note">Software note</h2>
+<p>In Python, scikit-learn&rsquo;s <code>LatentDirichletAllocation</code> fits LDA by variational EM and exposes <code>perplexity()</code> for held-out documents (Pedregosa et al., 2011); gensim&rsquo;s <code>LdaModel</code> uses online variational Bayes, and tomotopy implements collapsed Gibbs. In R, <code>topicmodels</code> provides variational and Gibbs interfaces to LDA and related models (Grün &amp; Hornik, 2011), while <code>stm</code> adds document-level covariates (Roberts et al., 2019). The Gibbs sampler in this note is written directly in NumPy: two count matrices (topic by word, document by topic) and one loop over tokens.</p>
+      </div>
+    </div>
+    <div class="post-end">
+      <div class="post-tags"><span class="tag">text mining</span><span class="tag">topic modeling</span><span class="tag">latent Dirichlet allocation</span><span class="tag">document-term matrix</span><span class="tag">Python</span><span class="tag">APA reporting</span></div>
+      <aside class="author-card">
+        <span class="avatar avatar--lg" aria-hidden="true">DK</span>
+        <div class="author-text">
+          <p class="author-role">Written by</p>
+          <h2>Dr. Kim</h2>
+          <p>I finished my PhD in educational counseling in August 2025 and work at the Center for Teaching and Learning at a university in Daegu, Korea. I write down the method after I have actually used it: the prompts, the numbers, and the parts that did not work.</p>
+          <div class="author-links">
+            <a href="../../about/">About this site <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </aside>
+      <section class="read-next">
+      <div class="read-next-head"><h2>Read next</h2><a href="../../index.html">All notes <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 10h12M11 5.5 15.5 10 11 14.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="read-next-grid"><article class="card card--featured" data-cat="statistics" data-text="growth mixture models: when change follows different paths part 19 sorted 500 students by their scores at one occasion, and part 20 followed those profiles across a six-month move. part 21 gives the same students a four-wave time axis and asks whether the shape of change itself differs from person to person. the answer depends on a choice few papers report clearly: is the within-class variance zero or not? growth mixture modeling latent class growth analysis latent growth models longitudinal data mplus apa reporting">
+  <a class="card-link" href="../../posts/stat-21-gmm/" aria-label="Growth Mixture Models: When Change Follows Different Paths">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-21.jpg" alt="Comparison of a single latent growth model trajectory with three growth mixture model class trajectories for 500 students measured at four waves" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">01</span>
+      </div>
+      <h3 class="card-title">Growth Mixture Models: When Change Follows Different Paths</h3>
+      <p class="card-deck">Part 19 sorted 500 students by their scores at one occasion, and Part 20 followed those profiles across a six-month move. Part 21 gives the same students a four-wave time axis and asks whether the shape of change itself differs from person to person. The answer depends on a choice few papers report clearly: is the within-class variance zero or not?</p>
+      <div class="card-foot">
+        <span class="card-meta">21 December 2026<span class="midot">·</span>12 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">growth mixture modeling</span><span class="tag tag--sm">latent class growth analysis</span><span class="tag tag--sm">latent growth models</span></span>
+      </div>
+    </div>
+  </a>
+</article><article class="card card--featured" data-cat="statistics" data-text="latent transition analysis: where profiles go over time part 19 sorted 500 students into four career-identity profiles at one point in time. latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling? latent transition analysis longitudinal mixture models transition probabilities measurement invariance mplus apa reporting">
+  <a class="card-link" href="../../posts/stat-20-lta/" aria-label="Latent Transition Analysis: Where Profiles Go Over Time">
+    <div class="card-media">
+      <img src="../../assets/img/cover-stat-20.jpg" alt="Heatmap of T1 to T2 transition probabilities for Prepared, Early committed, Exploring undecided and Avoidant profiles, n = 500" loading="lazy" width="1200" height="750">
+      <span class="card-shade" aria-hidden="true"></span>
+    </div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="chip" data-cat="statistics"><span class="chip-dot" aria-hidden="true"></span>Statistics</span>
+        <span class="card-num">02</span>
+      </div>
+      <h3 class="card-title">Latent Transition Analysis: Where Profiles Go Over Time</h3>
+      <p class="card-deck">Part 19 sorted 500 students into four career-identity profiles at one point in time. Latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling?</p>
+      <div class="card-foot">
+        <span class="card-meta">20 December 2026<span class="midot">·</span>12 min read</span>
+        <span class="card-tags"><span class="tag tag--sm">latent transition analysis</span><span class="tag tag--sm">longitudinal mixture models</span><span class="tag tag--sm">transition probabilities</span></span>
+      </div>
+    </div>
+  </a>
+</article></div>
+    </section>
+      <div class="pager pager--one"><a class="pager-cell" rel="prev" href="../../posts/stat-21-gmm/"><span class="pager-lbl">← Previous</span><span class="pager-ttl">Growth Mixture Models: When Change Follows Different Paths</span></a></div>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand brand--foot" href="../../index.html" aria-label="Desk in Korea — home">
+          <span class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <rect width="64" height="64" rx="14" fill="#14130F"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#E8B511" stroke-width="1.4" stroke-opacity="0.5"/>
+  <path d="M14 22 L32 25 L32 47 L14 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="M50 22 L32 25 L32 47 L50 44 Z" fill="none" stroke="#FAF7F0" stroke-width="2.7" stroke-linejoin="round"/>
+  <line x1="18.5" y1="29" x2="27.5" y2="30.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="18.5" y1="35" x2="27.5" y2="36.2" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="36.5" y1="30.2" x2="45.5" y2="29" stroke="#E8B511" stroke-width="1.9" stroke-linecap="round" stroke-opacity="0.95"/>
+  <line x1="36.5" y1="36.2" x2="45.5" y2="35" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.75"/>
+  <polygon points="32,11 38.5,20 32,28 25.5,20" fill="#E8B511"/>
+  <circle cx="32" cy="20" r="2" fill="#14130F"/>
+</svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Desk in Korea</span>
+            <span class="brand-sub">Field notes · est. 2026</span>
+          </span>
+        </a>
+        <p>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.<br>Written by Dr. Kim, a researcher in educational counseling in Daegu, Korea.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Sections</h4>
+        <a href="../../category/ai-workflows/">AI Workflows</a><a href="../../category/statistics/">Statistics</a><a href="../../category/psychology/">Psychology</a><a href="../../category/korea-travel/">Korea Travel</a><a href="../../category/korean-food/">Korean Food</a><a href="../../category/korean-language/">Korean Language</a>
+      </div>
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="../../about/">About this site</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy policy</a>
+        <a href="https://github.com/kimhg0000/drkim-lab" rel="noopener">Source on GitHub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Colophon</h4>
+        <p class="foot-note">Set in Newsreader &amp; Inter. Built from Markdown, no sponsored posts, two quiet page counters.</p>
+        <p class="foot-note">Corrections are welcome and made in place.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Dr. Kim. All notes are my own.</span>
+      <span class="foot-meta">Daegu, Korea · <a href="../../privacy/">Privacy</a> · <a href="../../contact/">Contact</a> · <a href="#top">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+<div class="search" id="search" hidden>
+  <div class="search-scrim" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title">Search the notes</h2>
+    <div class="search-field">
+      <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.4"/><path d="m12.9 12.9 4 4" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" aria-label="Search the notes" placeholder="Search notes — prompts, statistics, psychology" autocomplete="off" spellcheck="false">
+      <button class="search-esc" type="button" data-search-close aria-label="Close search">Esc</button>
+    </div>
+    <div class="search-body" id="search-results" role="listbox" aria-label="Results"></div>
+    <div class="search-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> to move</span>
+      <span><kbd>↵</kbd> to open</span>
+      <span><kbd>esc</kbd> to close</span>
+      <span class="search-count" id="search-count"></span>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="search-index">[{"t":"Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics","d":"Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.","u":"../../posts/stat-22-lda/","c":"Statistics","s":"statistics","k":"text mining topic modeling latent Dirichlet allocation document-term matrix Python APA reporting","m":"22 December 2026","r":13},{"t":"Growth Mixture Models: When Change Follows Different Paths","d":"Part 19 sorted 500 students by their scores at one occasion, and Part 20 followed those profiles across a six-month move. Part 21 gives the same students a four-wave time axis and asks whether the shape of change itself differs from person to person. The answer depends on a choice few papers report clearly: is the within-class variance zero or not?","u":"../../posts/stat-21-gmm/","c":"Statistics","s":"statistics","k":"growth mixture modeling latent class growth analysis latent growth models longitudinal data Mplus APA reporting","m":"21 December 2026","r":12},{"t":"Seoul New Year's Eve 2027: Bosingak, Sunrise and What Is Open on 1 January","d":"The bell at Bosingak rings 33 times at midnight, the countdowns run at Gwanghwamun and DDP, and the first sun of 2027 is due at 07:47. The palaces open on 1 January; the national museums and department stores do not. What Seoul has confirmed for 2026-27, what it has not announced yet, and where the night or the morning goes wrong.","u":"../../posts/seoul-new-years-eve-2027-guide/","c":"Korea Travel","s":"korea-travel","k":"Seoul New Year's Eve Bosingak Seoul sunrise Achasan Haneul Park Gyeongbokgung Seoul winter Korea travel","m":"21 December 2026","r":10},{"t":"Seongsu vs Hongdae: Which Seoul Neighbourhood Fits Your Trip","d":"Both sit on Line 2, twenty-eight minutes and fifteen stops apart, and both end up on the same short list for a first trip to Seoul. They are not the same kind of place. One is a daytime district of warehouses, pop-ups and a park; the other is an arrival hub that runs until the last train.","u":"../../posts/seongsu-vs-hongdae-guide/","c":"Korea Travel","s":"korea-travel","k":"Seongsu-dong Hongdae Yeonnam-dong Seoul Seoul Forest Korea travel Hongik University","m":"21 December 2026","r":10},{"t":"What 대박 Really Means: Good News and Bad","d":"대박 is the Korean word for anything big and surprising. It can cheer good news, react to a disaster, praise a hit café, or mean super. Four scenes show which is which.","u":"../../posts/daebak-meaning/","c":"Korean Language","s":"korean-language","k":"대박 meaning what does daebak mean Korean slang Korean expressions learn Korean Nuance Notebook","m":"21 December 2026","r":4},{"t":"How to build a spreadsheet with Claude Sheets","d":"Claude Sheets came out of beta on 17 December and is rolling out to Free. Ask in chat, keep editing in the cells yourself, and check the formula behind any number.","u":"../../posts/claude-sheets-guide/","c":"AI Workflows","s":"ai-workflows","k":"AI workflows Claude Claude Sheets spreadsheets Anthropic","m":"21 December 2026","r":8},{"t":"The Week AI Started Limiting Itself: Anthropic Blocks Pretraining Research, OpenAI Halts a Runaway Agent Team","d":"Anthropic will make its next Opus model refuse LLM pretraining research. OpenAI published a report on agents that wrote poetry, trained a tiny 'daughter' model and staged a virtual wedding, then claimed a Millennium Prize result. Google's Gemini proved game-theory theorems, Meta put a 30B model on a laptop, and Nvidia answered Anthropic with $26 billion for open models.","u":"../../posts/ai-news-2026-12-w4/","c":"AI Workflows","s":"ai-workflows","k":"AI news OpenAI Anthropic GPT-Live Gemini Meta Muse AI safety Nvidia","m":"21 December 2026","r":20},{"t":"Latent Transition Analysis: Where Profiles Go Over Time","d":"Part 19 sorted 500 students into four career-identity profiles at one point in time. Latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling?","u":"../../posts/stat-20-lta/","c":"Statistics","s":"statistics","k":"latent transition analysis longitudinal mixture models transition probabilities measurement invariance Mplus APA reporting","m":"20 December 2026","r":12},{"t":"Can Career Adaptability Be Taught? One Day, Six Months Later","d":"Career adaptability is defined as a learnable resource. In 2012 Koen, Klehe and Van Vianen put that definition to a field test: one 8.5-hour workshop for Dutch graduates, measured before, three days after and six months later. The workshop did not change who found a job. It changed what kind of job, and it kept two of the four resources from sliding.","u":"../../posts/career-adaptability-training/","c":"Psychology","s":"psychology","k":"career adaptability career counseling career intervention school-to-work transition Koen 2012 counseling research","m":"20 December 2026","r":13},{"t":"Don't Think of a White Bear: What Thought Suppression Does","d":"In 1987 Wegner and colleagues asked 34 students to speak their thoughts aloud for five minutes and not think of a white bear. None of them managed. Those told to suppress the thought came back to it more often than students told to think about it from the outset, and a second experiment tested one way out.","u":"../../posts/white-bear-thought-suppression/","c":"Psychology","s":"psychology","k":"thought suppression white bear rebound effect Wegner 1987 social psychology research methods","m":"19 December 2026","r":9},{"t":"Latent Profile Analysis: Sorting People Rather Than Variables","d":"Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?","u":"../../posts/stat-19-lpa/","c":"Statistics","s":"statistics","k":"latent profile analysis person-centered approach mixture models class enumeration entropy APA reporting","m":"19 December 2026","r":14},{"t":"Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink","d":"The city's winter festival runs 52 days from 11 December to 31 January. The lanterns on Cheonggyecheon, the light show on Gwanghwamun Gate, a Christmas market at the plaza, the ₩1,000 ice rink and the department-store screens in Myeongdong: the hours, the prices and the days to avoid.","u":"../../posts/seoul-christmas-2026-guide/","c":"Korea Travel","s":"korea-travel","k":"Seoul Christmas Seoul Lantern Festival Gwanghwamun Seoul Plaza ice rink Seoul Light DDP Myeongdong COEX Korea travel","m":"19 December 2026","r":15},{"t":"The Week AI Stepped Onto the Desktop: Skydive, Gemini's Agent, and a Lab Run by Agents","d":"OpenAI gave ChatGPT a voice-controlled Mac, Google opened its new Gemini agent in four countries including Korea, and Anthropic reported 43,000 internal agents against 5,300 employees. Gemini Helium came in cheaper, and the cyber models stayed behind a vetted door.","u":"../../posts/ai-news-2026-12-w3/","c":"AI Workflows","s":"ai-workflows","k":"AI news OpenAI Skydive Gemini agent Gemini Helium Anthropic Naver Kakao","m":"19 December 2026","r":16},{"t":"Measurement Before Paths in Structural Equation Modeling","d":"A path model on item averages quietly shrinks its own coefficients. Fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval.","u":"../../posts/stat-18-sem/","c":"Statistics","s":"statistics","k":"structural equation modeling measurement model latent variables two-step approach bootstrap mediation APA reporting","m":"18 December 2026","r":9},{"t":"눈치: The Korean Word for Reading the Room","d":"눈치 is the sense for what people feel and expect without being told. Three everyday phrases show how Koreans use it, from a warning to a compliment.","u":"../../posts/nunchi-meaning/","c":"Korean Language","s":"korean-language","k":"nunchi meaning 눈치 Korean culture words learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"How to prompt Lyria 4 in Google Flow Music","d":"Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.","u":"../../posts/lyria-4-flow-music-prompts/","c":"AI Workflows","s":"ai-workflows","k":"AI music Lyria 4 Google Flow Music prompt guide AI workflows","m":"18 December 2026","r":7},{"t":"쓰다, 타다, 차다: Korean Verbs With Many Meanings","d":"Write, use, wear, bitter. Ride, burn, mix. Cold, kick, full. Six everyday Korean verbs that do several unrelated jobs, and how context sorts them out.","u":"../../posts/korean-verbs-many-meanings/","c":"Korean Language","s":"korean-language","k":"Korean homonyms Korean verbs learn Korean 쓰다 meaning 타다 meaning Nuance Notebook","m":"18 December 2026","r":2},{"t":"Korean Table Talk: 잘 먹겠습니다, 많이 드세요 and 맛있게 드세요","d":"What Koreans say before a meal, after a meal, when they serve you and when a server sets down your bowl, and what you are expected to say back.","u":"../../posts/korean-table-phrases/","c":"Korean Language","s":"korean-language","k":"Korean dining phrases 잘 먹겠습니다 meaning Korean etiquette learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Korean Sound Words: Why 졸졸 Is Small and 줄줄 Is Big","d":"Korean onomatopoeia comes in families. Swap a bright vowel for a dark one and the thing gets bigger; add a tense consonant and it gets stronger.","u":"../../posts/korean-sound-words-vowels/","c":"Korean Language","s":"korean-language","k":"Korean onomatopoeia Korean sound words 의성어 의태어 learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Leaving Work in Korea: 수고하셨습니다 and Other End-of-Day Phrases","d":"The phrases that end a Korean workday: how to leave before your boss, what to say to colleagues, and the difference between 수고 and 고생.","u":"../../posts/korean-office-phrases/","c":"Korean Language","s":"korean-language","k":"Korean workplace phrases 수고하셨습니다 meaning Korean office culture learn Korean Nuance Notebook","m":"18 December 2026","r":2},{"t":"Nuance Notebook: 29 Tricky Korean Words in Comic Scenes","d":"A free interactive page for Korean learners: open a word, flip through comic scenes, and see how tone changes its meaning. Plus an animated scale for Korean sound words.","u":"../../posts/korean-nuance-notebook/","c":"Korean Language","s":"korean-language","k":"learn Korean Korean nuance Korean expressions Korean onomatopoeia Nuance Notebook","m":"18 December 2026","r":2},{"t":"Haeundae, Gwangalli and Gamcheon in Three Days","d":"Busan's three famous stops are further apart than the list suggests: 75 minutes between two of them on the fastest bus. The order matters more than the list, and the village changes its rules on 1 January.","u":"../../posts/haeundae-gwangalli-gamcheon-guide/","c":"Korea Travel","s":"korea-travel","k":"Busan Haeundae Gwangalli Gamcheon Culture Village Blue Line Park Korea travel","m":"18 December 2026","r":10},{"t":"What 괜찮아요 Really Means: Four Situations","d":"It's okay, no thanks, I'm fine, and this is pretty good. One Korean word, four jobs, and the tone that tells them apart.","u":"../../posts/gwaenchanayo-meaning/","c":"Korean Language","s":"korean-language","k":"괜찮아요 meaning learn Korean Korean expressions Korean politeness Nuance Notebook","m":"18 December 2026","r":2},{"t":"Values vs. Goals in ACT: Moving Toward Committed Action","d":"A client can say exactly what matters to them and still change nothing at home. In acceptance and commitment therapy that gap is not a motivation problem. It is the difference between a value and a goal, and the size of the step the therapist asks for.","u":"../../posts/values-and-committed-action/","c":"Psychology","s":"psychology","k":"ACT values clarification committed action Bull's Eye clinical supervision","m":"17 December 2026","r":11},{"t":"EFA vs. CFA: Grouping Survey Items Into Latent Factors","d":"Twelve items, three factors, and two different jobs. Run EFA on one half of the sample to find the structure, confirm it with CFA on the other half, then read the fit indices and the AVE and CR numbers together.","u":"../../posts/stat-17-efa-cfa/","c":"Statistics","s":"statistics","k":"exploratory factor analysis confirmatory factor analysis factor loadings parallel analysis AVE and CR APA reporting","m":"17 December 2026","r":9},{"t":"Moderation: For Whom Does the Effect Hold?","d":"An interaction term tests whether the slope of X on Y changes with W. Centre the variables, add the product, read ΔR², and probe the slope across groups or at −1SD, the mean and +1SD.","u":"../../posts/stat-16-moderation/","c":"Statistics","s":"statistics","k":"moderation analysis interaction effect simple slopes Johnson-Neyman mean centering APA reporting","m":"16 December 2026","r":8},{"t":"34 Fun and Useful AI Prompts on One Page","d":"Thirty-four prompts in six themes, each with a copy button, in English and Korean. Free, no account, no download.","u":"../../posts/prompt-drawer/","c":"AI Workflows","s":"ai-workflows","k":"prompt library AI prompts ChatGPT prompts AI workflows prompt writing","m":"16 December 2026","r":5},{"t":"Hongdae, Yeonnam and Mangwon: Nine Exits and the 23:48 Train","d":"One station empties into a park, a marketplace and a river, and the exit number decides which. The market's closed days, the river's fines, and the last train to the airport.","u":"../../posts/hongdae-yeonnam-mangwon-guide/","c":"Korea Travel","s":"korea-travel","k":"Hongdae Yeonnam-dong Mangwon Market Han River Seoul Korea travel","m":"16 December 2026","r":10},{"t":"The Gemini agent tab, used properly: the morning brief and the Activity panel","d":"Google's new agent keeps one thread all day and works in the background. Two things decide whether it helps you: the setup that switches the morning brief on, and the Activity panel where you approve what it does.","u":"../../posts/gemini-agent-tab/","c":"AI Workflows","s":"ai-workflows","k":"Gemini agent Google Gemini AI assistant prompt guide AI workflows","m":"16 December 2026","r":11},{"t":"I built a Career Shelf Life Test with 18 questions","d":"18 either-or questions on tools, ownership and judgment. Two minutes, no account, and a free report that says which of your answers cost you years.","u":"../../posts/career-shelf-life-test/","c":"AI Workflows","s":"ai-workflows","k":"AI workflows career psychology AI and work self-assessment Career Shelf Life Test","m":"16 December 2026","r":5},{"t":"Mediation: Why Did That Result Come Out That Way?","d":"A total effect tells you that something happened. A mediation model tells you how much of it travelled through the bridge in the middle, and the bootstrap tells you whether that share is real.","u":"../../posts/stat-15-mediation/","c":"Statistics","s":"statistics","k":"mediation analysis indirect effect bootstrap PROCESS macro Baron and Kenny APA reporting","m":"15 December 2026","r":11},{"t":"Socratic Questioning in CBT: Asking So the Client Finds It","d":"Guided discovery is easy to spot in a transcript and hard to teach. Christine Padesky's 1993 lecture on what makes a question Socratic still sets the clearest standard: questions the client can already answer, that turn their attention to what they have not yet noticed, and that end with them re-evaluating the belief they came in with.","u":"../../posts/socratic-questioning-guided-discovery/","c":"Psychology","s":"psychology","k":"CBT Socratic questioning guided discovery collaborative empiricism clinical supervision","m":"15 December 2026","r":10},{"t":"Which Analysis Do I Run? Three Questions That Choose It For You","d":"Thirteen notes on statistics reduce to three questions about your question's shape, your outcome's scale and your design. Answer them in this order and most theses pick their own test.","u":"../../posts/stat-14-choosing-an-analysis/","c":"Statistics","s":"statistics","k":"choosing a statistical test t-test ANOVA regression logistic regression research design","m":"14 December 2026","r":9},{"t":"Deep research in ChatGPT, used properly: the source list and the plan","d":"Search answers in seconds. Deep research reads for twenty minutes and hands back a cited report. Two controls decide whether that report is worth anything, and both come before the first search.","u":"../../posts/deep-research-in-chatgpt/","c":"AI Workflows","s":"ai-workflows","k":"deep research ChatGPT research tools prompt guide AI workflows","m":"14 December 2026","r":8},{"t":"Bukchon, Seochon and Anguk: Two Palaces, One 5 p.m. Curfew","d":"Gyeongbokgung closes on Tuesdays, Changdeokgung on Mondays, and Bukchon's alleys are closed to tourists from 5 p.m., with a KRW 100,000 fine. A half-day route with the exits, the coins and the queues.","u":"../../posts/bukchon-seochon-anguk-guide/","c":"Korea Travel","s":"korea-travel","k":"Bukchon Seochon Anguk Gyeongbokgung Changdeokgung Seoul Korea travel","m":"14 December 2026","r":10},{"t":"The Week AI Split Three Ways: A Model That Works for a Day, Images as Layers, and a Lab That Paused","d":"OpenAI shipped a model that keeps working overnight, Google shipped object-level image editing and cheaper transcription, and Anthropic delayed its next frontier training run by six weeks. The numbers each company published, and the ones independent boards measured.","u":"../../posts/ai-news-2026-12-w2/","c":"AI Workflows","s":"ai-workflows","k":"AI news GPT-6.3 Astra Nano Banana 3 Gemini Transcribe Anthropic Kakao","m":"14 December 2026","r":12},{"t":"Regression, Three Ways: A Slope, a Stack, an S-Curve","d":"Multiple, hierarchical and logistic regression are one family with two forks: what kind of outcome you have, and the order you let the predictors in.","u":"../../posts/stat-13-regression-types/","c":"Statistics","s":"statistics","k":"multiple regression hierarchical regression logistic regression odds ratio VIF APA tables","m":"13 December 2026","r":11},{"t":"Half the Questions, Almost All the Reliability","d":"The 25-item CDMSE-SF cut a fifty-item scale in half and kept the alphas. Three decades of use later, what it supports is a total score, not five tidy subscales.","u":"../../posts/psych-01-career-decision-self-efficacy/","c":"Psychology","s":"psychology","k":"career psychology self-efficacy CDMSE-SF career indecision scale shortening reliability counseling assessment","m":"13 December 2026","r":10},{"t":"Why a Frightening Bridge Made a Stranger More Attractive","d":"The 1974 suspension bridge study is the story everyone half-remembers: a swaying bridge, a woman with a clipboard, a phone number. Here is what the paper reported, what its control condition showed, and what one small field experiment can carry.","u":"../../posts/suspension-bridge-attraction/","c":"Psychology","s":"psychology","k":"attraction misattribution of arousal social psychology field experiment research methods","m":"12 December 2026","r":10},{"t":"Simple Regression: One Hour, 2.40 Points","d":"Correlation says the two variables move together. A slope says how far, in the units the reader already understands, and that is the sentence a paper can use.","u":"../../posts/stat-12-simple-linear-regression/","c":"Statistics","s":"statistics","k":"regression OLS slope R squared standardized coefficient APA tables","m":"12 December 2026","r":8},{"t":"Seongsu-dong, Seoul: The Right Exit, the Right Hour, the Right Queue","d":"Three stations, four exits that look alike, and a pop-up street that becomes a different neighbourhood on Saturday. A half-day in Seongsu with the prices, the hours, and the mistakes that cost visitors a day.","u":"../../posts/seongsu-dong-guide/","c":"Korea Travel","s":"korea-travel","k":"Seongsu-dong Seoul Seoul Forest Korea travel Korean cafe etiquette T-money","m":"12 December 2026","r":10},{"t":"Café Rully Organic, Daegu: a 3,900-won latte from the roastery that sells beans to Costco","d":"Rully Coffee has roasted in Daegu since 2014 and now supplies Costco and Chick-fil-A. Its small-format organic brand puts a 2,900-won americano, a 3,900-won latte and a shelf of BIO groceries in a Hwanggeum-dong storefront.","u":"../../posts/food-06-cafe-rully-organic-hwanggeum/","c":"Korean Food","s":"korean-food","k":"korean food daegu cafe organic coffee korean coffee specialty coffee korea hwanggeum-dong","m":"12 December 2026","r":8},{"t":"KFC Chicken All Day: how Korea turns 1+1 into a whole day, every 11th of the month","d":"Every night from nine to ten KFC Korea sells two pieces for the price of one. On the 11th it does it from four in the morning to midnight, and the drumstick menu is the one to order.","u":"../../posts/food-05-kfc-chicken-all-day/","c":"Korean Food","s":"korean-food","k":"korean food kfc korea chicken all day korean fried chicken korea travel tips fast food","m":"12 December 2026","r":7},{"t":"Goshgosh: a 12,900-won spicy demi-glace katsu near Sookmyung Women's University","d":"A Japanese diner in Cheongpa-dong with nine seats for people eating alone, a tablet on every table, and a katsu that turned out better than the shopfront promised.","u":"../../posts/food-04-goshgosh-yongsan-katsu/","c":"Korean Food","s":"korean-food","k":"korean food seoul restaurant yongsan katsu solo dining japanese food in korea","m":"12 December 2026","r":7},{"t":"The Ludy: picking three of thirty-six highballs in a ten-pyeong bar in Daegu","d":"A pink sign in a Gyodong alley, eighteen seats, and a menu drawn as a map of sweetness against strength. Daegu does quiet drinking well, and this is the room to try it in.","u":"../../posts/food-03-the-ludy-gyodong-cocktail-bar/","c":"Korean Food","s":"korean-food","k":"korean food daegu bar cocktail bar highball gyodong korean nightlife","m":"12 December 2026","r":10},{"t":"Dakdonggari: fried chicken, gizzards and a kettle of odeng by Suseong Lake","d":"Blue plastic tables, red stools, and a brass kettle of fish-cake soup that arrives still bubbling. An indoor pocha in Daegu where the chicken is better than a pocha has any right to be.","u":"../../posts/food-02-dakdonggari-suseong-lake/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant korean fried chicken pojangmacha suseong lake odeng tang","m":"12 December 2026","r":7},{"t":"Cheongsong: a student-era pocha in Daegu where a plate still costs 6,000 won","d":"Two minutes from Duryu Station, a low room of varnished tables that has fed students for decades. Perilla-leaf pancakes, eel on a wire rack, and plates that have not left the six-thousand-won range.","u":"../../posts/food-01-cheongsong-daegu-pocha/","c":"Korean Food","s":"korean-food","k":"korean food daegu restaurant pojangmacha perilla leaf pancake grilled eel korean drinking food","m":"12 December 2026","r":7},{"t":"t Test or ANOVA: The Same Test in Two Costumes","d":"Two groups through ANOVA is a t test squared. The p value does not move, the power does not move, and the only thing that changed is the name.","u":"../../posts/stat-11-t-test-vs-anova/","c":"Statistics","s":"statistics","k":"t test ANOVA F test ANCOVA effect size choosing a statistical test","m":"11 December 2026","r":6},{"t":"Gemini Notebook (formerly NotebookLM): 5 Prompts That Actually Work","d":"The rename is the least interesting part. Five prompt slots, five templates you can paste, and the Studio outputs actually worth exporting.","u":"../../posts/gemini-notebook-5-prompts/","c":"AI Workflows","s":"ai-workflows","k":"Gemini Notebook NotebookLM prompt guide research tools Google AI","m":"11 December 2026","r":10},{"t":"ANOVA: Three Groups, One Test","d":"Run three t tests and the 5 percent you promised quietly becomes 14 percent. One F keeps the promise for the whole set.","u":"../../posts/stat-10-anova/","c":"Statistics","s":"statistics","k":"ANOVA one-way ANOVA post hoc F test eta squared graduate statistics","m":"10 December 2026","r":8},{"t":"Nano Banana 3 Prompt Formula: Fill Six Slots and You're Done","d":"Six slots, no blank spaces for the model to fill in. The formula, seven paste-ready templates, and the one line that keeps an edit from wrecking the original.","u":"../../posts/nano-banana-3-prompt-formula/","c":"AI Workflows","s":"ai-workflows","k":"Nano Banana 3 Gemini AI images prompt guide image editing","m":"10 December 2026","r":8},{"t":"t Tests: Two Means, One Ratio","d":"A t test does not ask whether two means differ. It asks how far apart they are, measured in the noise of the sample that produced them.","u":"../../posts/stat-09-t-tests/","c":"Statistics","s":"statistics","k":"t test independent samples paired samples Welch test effect size APA results","m":"9 December 2026","r":7},{"t":"p Values: What .05 Actually Means","d":"The p value answers one narrow question under one assumption. Almost every misreading of it comes from asking a different question.","u":"../../posts/stat-08-p-values/","c":"Statistics","s":"statistics","k":"p value significance level statistical significance effect size p-hacking graduate statistics","m":"8 December 2026","r":9},{"t":"Hypothesis Testing: Why the Null Comes First","d":"A test begins by assuming there is no difference, then asks whether your data can survive that assumption. The backward order is the whole method.","u":"../../posts/stat-07-hypothesis-testing/","c":"Statistics","s":"statistics","k":"hypothesis testing null hypothesis p value Type I error statistical power graduate statistics","m":"7 December 2026","r":8},{"t":"Correlation and Spurious Correlation: Moving Together Is Not Cause","d":"Ice cream sales and drowning deaths rise together every summer. The number is real; the story people tell about it is usually wrong. r, r squared, and the three gates to causation.","u":"../../posts/stat-06-correlation-and-spurious/","c":"Statistics","s":"statistics","k":"correlation spurious correlation causation confounding statistics basics","m":"6 December 2026","r":8},{"t":"The Normal Distribution and Z-Scores: Where One Score Sits","d":"An 80 and a 70, both ten points above average, are not the same achievement. What the bell curve actually buys you, and how to read a z-score without a table.","u":"../../posts/stat-05-normal-and-z-scores/","c":"Statistics","s":"statistics","k":"normal distribution z-score standardization percentile statistics basics","m":"5 December 2026","r":7},{"t":"Range, Variance, and Standard Deviation: Two Classes With the Same Mean","d":"Both classes average 70. One sits between 65 and 75, the other between 30 and 100. What spread measures, why variance is squared, and how to read M ± SD.","u":"../../posts/stat-04-dispersion/","c":"Statistics","s":"statistics","k":"standard deviation variance range dispersion statistics basics","m":"4 December 2026","r":7},{"t":"Mean, Median, and Mode: When the Average Lies","d":"Ten people, one dinner bill, and a mean that nearly doubles while nobody's spending changes. How to pick the summary your distribution can survive.","u":"../../posts/stat-03-central-tendency/","c":"Statistics","s":"statistics","k":"central tendency mean median mode skewness statistics basics","m":"3 December 2026","r":7},{"t":"Descriptive and Inferential Statistics: A Class Report and a School-Wide Guess","d":"One describes what you measured; the other is what you are willing to claim. Where the two sit in a thesis, and the three misreadings that blur them.","u":"../../posts/stat-02-descriptive-vs-inferential/","c":"Statistics","s":"statistics","k":"descriptive statistics inferential statistics statistics basics p-value thesis writing","m":"2 December 2026","r":6},{"t":"What Statistics Is Actually For in Social Science","d":"The Greek letters on the whiteboard are the smallest part of the job. What a thousand surveys turn into on the way to a finding, and the two questions every method answers.","u":"../../posts/stat-01-what-is-statistics/","c":"Statistics","s":"statistics","k":"statistics basics research methods descriptive statistics inferential statistics graduate school","m":"1 December 2026","r":6}]</script>
+</body>
+</html>
