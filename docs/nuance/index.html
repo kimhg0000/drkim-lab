@@ -262,10 +262,7 @@ const C=[
  ['After the meal','(Finishing your bowl)','잘 먹었습니다!','Thank you, that was delicious.','The past tense 먹었습니다 is the thank-you after eating.','happy','happy',90,'Satisfied']]],
 ['다녀오겠습니다','da-nyeo-o-get-seum-ni-da',[
  ['Leaving home','(Putting on shoes in the morning)','다녀오겠습니다!',"I'm off! See you later.","Literally 'I will go and come back'. Family usually answers 다녀와!",'happy','polite',85,'Bright'],
- ['Coming home','(Opening the front door in the evening)','다녀왔습니다!',"I'm home!",'The past tense marks your return.','happy','happy',85,'Bright']]],
-['시간 돼?','si-gan dwae',[
- ['Weekend plans',"Let's see a movie sometime.",'좋아! 토요일에 시간 돼?','Sure! Are you free on Saturday?','시간 되다 means "time works". It is the usual way to ask if someone is free.','happy','happy',85,'Rising'],
- ['A word at work','(A coworker stops by your desk)','잠깐 시간 되세요?','Do you have a minute?',"With 잠깐 and polite 되세요, it asks for a minute of your time. Often there is something to talk about.",'polite','surprised',60,'Soft, polite']]]
+ ['Coming home','(Opening the front door in the evening)','다녀왔습니다!',"I'm home!",'The past tense marks your return.','happy','happy',85,'Bright']]]
 ]},
 {id:'feelings',n:'Feelings',d:'Feeling words that do not map neatly onto one English word. One Korean word can cover a breeze, a soup and a sigh of relief.',w:[
 ['시원하다','si-won-ha-da',[
@@ -305,7 +302,10 @@ const C=[
 ['잘됐다','jal-dwaet-da',[
  ['Good news','I got the job!','와, 잘됐다!',"That's great! I'm so happy for you!",'Joy at how things turned out for someone. It praises the outcome, not their skill.','happy','happy',95,'Bright, rising'],
  ['Lucky timing','The meeting got moved to next week.','잘됐네! 시간 벌었다.','Good, that works out. We bought some time.','잘됐네 also fits plain good luck for yourself.','happy','neutral',80,'Relieved'],
- ['Sarcastic','(Your phone dies just as you need the map)','아이고, 잘됐다.','Oh, just great.','With a flat sigh it turns sarcastic, like "oh, great" in English.','annoyed','neutral',15,'Flat, sighing']]]
+ ['Sarcastic','(Your phone dies just as you need the map)','아이고, 잘됐다.','Oh, just great.','With a flat sigh it turns sarcastic, like "oh, great" in English.','annoyed','neutral',15,'Flat, sighing']]],
+['속상하다','sok-sang-ha-da',[
+ ['Bad news','How did the interview go?','떨어졌어. 너무 속상해.',"I didn't get it. I'm so upset.",'An aching, upset feeling when things go wrong. Unlike 서운하다, it does not have to be about someone letting you down.','hurt','polite',35,'Low, quiet'],
+ ['Showing you care','My phone fell and the screen cracked.','아, 속상하겠다.','Oh, that must be so upsetting.','속상하겠다 (you must be upset) is a common way to show sympathy.','hurt','hurt',80,'Soft, falling']]]
 ]},
 {id:'many-jobs',n:'One word, many jobs',d:'Same spelling, very different meanings. These verbs are everywhere, so context does all the work.',w:[
 ['쓰다','sseu-da',[
@@ -419,6 +419,26 @@ const C=[
  ['Rough number','How much was the trip?','음, 대충 50만 원?','Hmm, roughly 500,000 won?','The plain meaning: about, roughly.','neutral','neutral',60,'Casual, rising'],
  ['Go easy','Should I clean every corner?','아니, 대충 해. 대충.',"Nah, just do it quickly. Don't overdo it.",'Telling someone 대충 해 can be kind. It lets them off the hook.','happy','polite',70,'Relaxed'],
  ['Rushed work','(Looking at a half-done report)','이거 너무 대충 했는데?','This looks really rushed.','Said about finished work, 대충 is criticism: careless, half-done.','annoyed','hurt',20,'Flat, low']]]
+]},
+{id:'time-plans',n:'Time & plans',d:'Words for now, later and not yet. Each one hints at how soon, and how serious, a plan really is.',w:[
+['이따가','i-tta-ga',[
+ ['Busy now','Can you talk now?','지금 좀 바빠. 이따가 전화할게.',"I'm a bit busy now. I'll call you later.",'이따가 means later today, usually within a few hours.','polite','neutral',65,'Quick, friendly'],
+ ['See you soon',"I'm leaving the office now.",'응, 이따 봐!','Okay, see you in a bit!','The short form 이따 is common in speech. 이따 봐 is for meeting again the same day.','happy','happy',85,'Bright']]],
+['나중에','na-jung-e',[
+ ['Someday','Want to visit Busan with me?','좋아, 나중에 꼭 가자.',"Sure, let's definitely go sometime.",'나중에 is an open later: next week, next year, someday. It is not tied to today like 이따가.','happy','happy',75,'Warm'],
+ ['Putting it off','Mom, can we buy this toy?','나중에, 나중에.','Later, later.','Said twice and fast, it puts off a request. Often the answer is really no.','neutral','hurt',40,'Quick, repeated'],
+ ['In the future','What do you want to be?','나중에 선생님이 되고 싶어요.','When I grow up, I want to be a teacher.','나중에 can also mean in the future, later in life.','happy','polite',80,'Bright']]],
+['벌써','beol-sseo',[
+ ['Faster than expected','I finished the whole book.','벌써? 빠르다!','Already? That was fast!','Surprise that something happened sooner than expected.','surprised','happy',75,'Rising'],
+ ['Time flies','(Looking at the calendar)','벌써 12월이야?',"It's December already?",'A common sigh about how fast time goes.','surprised','neutral',60,'Drawn out'],
+ ['Leaving so soon?','I should get going.','벌써 가? 좀 더 있다 가.','Leaving already? Stay a little longer.','To a guest, 벌써 가? is a warm way to say you want them to stay.','hurt','polite',85,'Soft, rising']]],
+['아직','a-jik',[
+ ['Not yet','Did you get your test results?','아직 안 나왔어.',"They're not out yet.",'With a negative, 아직 means not yet.','neutral','neutral',60,'Flat'],
+ ['Still',"Are you still at the office? It's 10 p.m.!",'응, 아직 회사야.',"Yeah, I'm still at work.",'With a positive, 아직 means still.','hurt','surprised',45,'Tired'],
+ ['Being modest','Your Korean is so good!','아니에요, 아직 멀었어요.','Oh no, I still have a long way to go.','아직 멀었어요 (still far off) is a modest reply to a compliment.','polite','happy',75,'Shy, polite']]],
+['시간 돼?','si-gan dwae',[
+ ['Weekend plans',"Let's see a movie sometime.",'좋아! 토요일에 시간 돼?','Sure! Are you free on Saturday?','시간 되다 means "time works". It is the usual way to ask if someone is free.','happy','happy',85,'Rising'],
+ ['A word at work','(A coworker stops by your desk)','잠깐 시간 되세요?','Do you have a minute?',"With 잠깐 and polite 되세요, it asks for a minute of your time. Often there is something to talk about.",'polite','surprised',60,'Soft, polite']]]
 ]}
 ];
 const G=[
