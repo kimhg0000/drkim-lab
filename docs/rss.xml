@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:14:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:16:44 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Bulguksa, Hwangnidan-gil and Gyeongju Old Town in Two Days</title>
+      <link>https://deskinkorea.com/posts/gyeongju-two-days-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/gyeongju-two-days-guide/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Gyeongju&#x27;s sights come in two groups: the tombs, pond and bridges of the old town, walkable in an afternoon and evening, and Bulguksa and Seokguram, forty minutes east by bus. The KTX station is 11 km outside town, most sights are free, and the December sun sets at 17:14.</description>
+    </item>
     <item>
       <title>How to use Claude 3D Builds to design, test and print an object</title>
       <link>https://deskinkorea.com/posts/claude-3d-builds-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>Write, use, wear, bitter. Ride, burn, mix. Cold, kick, full. Six everyday Korean verbs that do several unrelated jobs, and how context sorts them out.</description>
-    </item>
-    <item>
-      <title>Korean Table Talk: 잘 먹겠습니다, 많이 드세요 and 맛있게 드세요</title>
-      <link>https://deskinkorea.com/posts/korean-table-phrases/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-table-phrases/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>What Koreans say before a meal, after a meal, when they serve you and when a server sets down your bowl, and what you are expected to say back.</description>
     </item>
   </channel>
 </rss>
