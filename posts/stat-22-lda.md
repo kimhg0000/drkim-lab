@@ -138,7 +138,7 @@ In Python the common entry points are scikit-learn's `LatentDirichletAllocation`
 
 ## The two sentences
 
-Parts 1 to 21 worked on numbers. This note turned people's writing into word distributions and document mixtures. Part 23 moves on to prediction models from machine learning.
+Parts 1 to 21 worked on numbers. This note turned people's writing into word distributions and document mixtures. Part 23, [Machine Learning for Prediction]({{ROOT}}posts/stat-23-ml-prediction/), moves on to prediction models from machine learning.
 
 > **1.** LDA treats a topic as a word distribution β and a document as a topic mixture θ, and estimates both by repeatedly re-sampling the topic of each word.
 

@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:34:41 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Machine Learning for Prediction: When Does It Beat Regression?</title>
+      <link>https://deskinkorea.com/posts/stat-23-ml-prediction/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-23-ml-prediction/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Parts 1 to 22 estimated relationships and tested them. This note changes the question to prediction: 1,200 simulated students, 12 predictors, an 840/360 split and 5-fold cross-validation. Boosting lowers CV RMSE from 5.89 for OLS to 5.57, and most of that gain traces to three nonlinearities built into the data.</description>
+    </item>
     <item>
       <title>Bulguksa, Hwangnidan-gil and Gyeongju Old Town in Two Days</title>
       <link>https://deskinkorea.com/posts/gyeongju-two-days-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.</description>
-    </item>
-    <item>
-      <title>쓰다, 타다, 차다: Korean Verbs With Many Meanings</title>
-      <link>https://deskinkorea.com/posts/korean-verbs-many-meanings/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-verbs-many-meanings/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>Write, use, wear, bitter. Ride, burn, mix. Cold, kick, full. Six everyday Korean verbs that do several unrelated jobs, and how context sorts them out.</description>
     </item>
   </channel>
 </rss>
