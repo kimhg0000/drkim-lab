@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:34:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:37:44 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Machine Learning for Prediction: When Does It Beat Regression?</title>
@@ -31,6 +31,14 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Claude 3D Builds opened in beta on 21 December for Pro, Max and Ultra. Describe what you want, test it in a physics simulation, then export STL, 3MF or STEP.</description>
+    </item>
+    <item>
+      <title>What 아이고 Means: Ouch, Oh No and Look Who It Is</title>
+      <link>https://deskinkorea.com/posts/aigo-meaning/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/aigo-meaning/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>아이고 (aigo, often spelled aigoo) is the Korean sound for a sore back, a friend&#x27;s bad luck, a spilled cup and a happy reunion. Four scenes show how one sigh covers all of them.</description>
     </item>
     <item>
       <title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</title>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>눈치 is the sense for what people feel and expect without being told. Three everyday phrases show how Koreans use it, from a warning to a compliment.</description>
-    </item>
-    <item>
-      <title>How to prompt Lyria 4 in Google Flow Music</title>
-      <link>https://deskinkorea.com/posts/lyria-4-flow-music-prompts/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/lyria-4-flow-music-prompts/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>Lyria 4 writes a plan for the song before it plays a note. Six details in the prompt, and four kinds of edit afterwards, do most of the work.</description>
     </item>
   </channel>
 </rss>

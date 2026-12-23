@@ -386,7 +386,8 @@ const C=[
 ['아이고','a-i-go',[
  ['Aches','(Standing up after sitting too long)','아이고, 허리야.','Oof, my back.','A groan of pain or effort.','hurt','neutral',50,'Low groan'],
  ['Sympathy','I lost my wallet today.','아이고, 어떡해.','Oh no, you poor thing.','Feeling for someone else.','hurt','hurt',75,'Soft, falling'],
- ['Not again','(A child spills juice again)','아이고, 또!','Oh, not again!','Tired exasperation.','annoyed','surprised',30,'Sharp']]],
+ ['Not again','(A child spills juice again)','아이고, 또!','Oh, not again!','Tired exasperation.','annoyed','surprised',30,'Sharp'],
+ ['Happy surprise','Hello! Do you remember me?','아이고, 이게 누구야!','Well, look who it is!','A warm surprise at seeing someone after a long time. Older speakers say it a lot.','happy','happy',90,'Warm, drawn out']]],
 ['어머','eo-meo',[
  ['Surprise','Boo!','어머!','Oh my!','A quick reaction to a shock.','surprised','happy',60,'High, short'],
  ['Delight','I brought you flowers.','어머, 예쁘다!',"Oh wow, they're beautiful!",'Said more often by women, but anyone can use it.','happy','happy',90,'Rising']]],
@@ -480,7 +481,7 @@ const G=[
 ];
 
 // Blog notes that go deeper: expression id or 'sound-<set id>' -> post slug
-const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels',daebak:'daebak-meaning'};
+const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels',daebak:'daebak-meaning',aigo:'aigo-meaning'};
 const more=id=>POSTS[id]?`<a class="more" href="/posts/${POSTS[id]}/">Read the full note →</a>`:'';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
