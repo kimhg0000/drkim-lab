@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:13:22 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>How to use Claude 3D Builds to design, test and print an object</title>
+      <link>https://deskinkorea.com/posts/claude-3d-builds-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/claude-3d-builds-guide/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>Claude 3D Builds opened in beta on 21 December for Pro, Max and Ultra. Describe what you want, test it in a physics simulation, then export STL, 3MF or STEP.</description>
+    </item>
     <item>
       <title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</title>
       <link>https://deskinkorea.com/posts/stat-22-lda/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>What Koreans say before a meal, after a meal, when they serve you and when a server sets down your bowl, and what you are expected to say back.</description>
-    </item>
-    <item>
-      <title>Korean Sound Words: Why 졸졸 Is Small and 줄줄 Is Big</title>
-      <link>https://deskinkorea.com/posts/korean-sound-words-vowels/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-sound-words-vowels/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>Korean onomatopoeia comes in families. Swap a bright vowel for a dark one and the thing gets bigger; add a tense consonant and it gets stronger.</description>
     </item>
   </channel>
 </rss>
