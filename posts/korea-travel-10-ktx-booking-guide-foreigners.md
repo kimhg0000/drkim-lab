@@ -77,9 +77,8 @@ The fare window is the price you pay for that train on that date. When KTX and S
 | --- | --- | --- |
 | Economy class | Reserved seat, 2 + 2 layout on KTX | ₩54,400 |
 | First class | Wider seat, more legroom | ₩78,900 |
-| Standing | No seat; offered when the train is full | Cheaper than Economy |
 
-*Note.* Fares for KTX 001 on 25 December 2026, checked 24 December 2026. First class is 2 + 1 on KTX-Sancheon.
+*Note.* Fares for KTX 001 on 25 December 2026, checked 24 December 2026. First class is 2 + 1 on KTX-Sancheon. KORAIL PASS holders can board standing, with no seat, when seats are sold out.
 
 Children aged 6 to under 13 pay 50 per cent of the fare; children under 6 pay 75 per cent; one infant under 6 travels free with each adult aged 13 or over when no seat is reserved. Book several passengers in one order to sit together.
 
@@ -145,7 +144,7 @@ Do the arithmetic first. A Seoul to Busan return on regular tickets costs ₩108
 | Trip.com | Reseller price; own fees | Trip.com's fees; refund only through Trip.com |
 | Station counter or machine | Official fare; card or cash | Counter to departure; machine to 10 minutes before |
 
-Klook has sold Korail tickets as an official sales partner since the service opened in March 2026 (the sales agreement was signed on 23 October 2025). Its FAQ, viewed on 24 December 2026, applies the higher fee scale to every day: ₩400 up to two days before departure, 5 per cent the day before, 10 per cent from then to three hours before, 20 per cent in the last three hours and no refund after departure. It also says a refund can only be made on Klook, and that a change is a cancellation plus a new booking. Trip.com's Korea rail terms page, viewed the same day, still states a one-month booking window and its own table: free until the day before, ₩400 on the day up to an hour before, 10 per cent (or ₩400) in the final hour and no refund after departure. Neither is unsafe; the point is that the seller, not Korail, sets the final price and the refund process for a ticket bought there.
+Klook has sold Korail tickets as an official sales partner since the service opened in 2026 (the sales agreement was signed on 23 October 2025). Its FAQ, viewed on 24 December 2026, applies the higher fee scale to every day: ₩400 up to two days before departure, 5 per cent the day before, 10 per cent from then to three hours before, 20 per cent in the last three hours and no refund after departure. It also says a refund can only be made on Klook, and that a change is a cancellation plus a new booking. Trip.com's Korea rail terms page, viewed the same day, still states a one-month booking window and its own table: free until the day before, ₩400 on the day up to an hour before, 10 per cent (or ₩400) in the final hour and no refund after departure. Neither is unsafe; the point is that the seller, not Korail, sets the final price and the refund process for a ticket bought there.
 
 Korail's own notice warns that some sellers charge more than the official fare and handle refunds under their own rules. Compare the same train number on the official site before paying a difference. Korail's site has no booking fee.
 

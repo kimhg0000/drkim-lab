@@ -13,7 +13,7 @@ tags: APA 7, APA style, t test, ANOVA, regression, statistics reporting, researc
 
 A results section is read with a pencil in hand. The reader is checking whether the number in the sentence can be found in the output, whether the test matches the design, and whether the size of the finding is visible without a calculator. APA 7 is mostly a set of conventions that make those checks fast.
 
-This guide gives the sentence and the table for the three tests a social-science thesis uses most: the t test, analysis of variance and regression. Checked against the *Publication Manual of the American Psychological Association* (7th ed.), the APA Style sample tables and the Numbers and Statistics Guide. The t test and ANOVA examples match [Part 9]({{ROOT}}posts/stat-09-t-tests/) and [Part 10]({{ROOT}}posts/stat-10-anova/); the simple regression matches [Part 12]({{ROOT}}posts/stat-12-simple-linear-regression/). The multiple-regression example is illustrative.
+This guide gives the sentence and the table for the three tests a social-science thesis uses most: the t test, analysis of variance and regression. Checked against the *Publication Manual of the American Psychological Association* (7th ed.), the APA Style sample tables and the Numbers and Statistics Guide. The independent t test, paired t test and one-way ANOVA examples match [Part 9]({{ROOT}}posts/stat-09-t-tests/) and [Part 10]({{ROOT}}posts/stat-10-anova/); the simple regression matches [Part 12]({{ROOT}}posts/stat-12-simple-linear-regression/). The multiple-regression example is illustrative.
 
 ## The four parts of a result
 
@@ -38,7 +38,7 @@ A p value on its own is not a result. It says how surprising the data would be i
 
 **Italicise Latin statistical letters; leave Greek letters upright.** *M*, *SD*, *t*, *F*, *p*, *d*, *r*, *R*², *N*, *n*, *B*, *SE* and *df* are italic. α, β, η² and χ² are Greek and stay upright. So: *t*(48) = 2.45, *p* = .018, η² = .11, β = .59.
 
-**Keep the leading zero only when the statistic can exceed 1.** Keep it for *M*, *SD*, *t*, *F*, *B*, *SE*, *d* and confidence limits: *d* = 0.69, *M* = 78.40. Drop it for values that cannot exceed 1: *p* = .018, *r* = .42, *R*² = .38, η² = .11. β is a grey case because it is standardised and can exceed 1 in theory; journals usually print it without a zero, like *r*. Match your journal, and be consistent within the paper.
+**Keep the leading zero only when the statistic can exceed 1.** Keep it for *M*, *SD*, *t*, *F*, *B*, *SE*, *d* and confidence limits: *d* = 0.69, *M* = 78.40. Drop it for values that cannot exceed 1: *p* = .018, *r* = .42, *R*² = .38, η² = .11. β is a grey case: it is standardised, can exceed 1 in theory, and is often printed without a zero like *r*. Check the journal's style and be consistent within the paper.
 
 **Two decimals for most statistics; three for p.** Report *t*, *F*, *M*, *SD*, *B*, *SE* and *d* to two decimals. Report *p* to three decimals, or two if the journal prefers; never write *p* = .000. Below .001, write *p* < .001. Means from an integer scale (a 1 to 5 questionnaire) may be reported to one decimal.
 
