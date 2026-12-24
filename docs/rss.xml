@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:10:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:13:05 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Network Analysis: What the Edges Between Variables Really Are</title>
@@ -39,6 +39,14 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A result sentence has four parts: the test statistic with its degrees of freedom, the exact p value, an effect size, and usually a confidence interval. This is the sentence, the table and the errors to avoid for t tests, ANOVA and regression in APA 7th edition.</description>
+    </item>
+    <item>
+      <title>Experiential Avoidance in ACT: Why Fighting Feelings Backfires</title>
+      <link>https://deskinkorea.com/posts/acceptance-experiential-avoidance/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/acceptance-experiential-avoidance/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>The urge to get rid of anxiety is often the thing that keeps it alive. ACT calls the pattern experiential avoidance and offers a different move: acceptance. This piece separates what acceptance is not, what the suppression experiments actually show, and how the move looks in a session.</description>
     </item>
     <item>
       <title>Machine Learning for Prediction: When Does It Beat Regression?</title>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <category>Psychology</category>
       <description>In 1987 Wegner and colleagues asked 34 students to speak their thoughts aloud for five minutes and not think of a white bear. None of them managed. Those told to suppress the thought came back to it more often than students told to think about it from the outset, and a second experiment tested one way out.</description>
-    </item>
-    <item>
-      <title>Latent Profile Analysis: Sorting People Rather Than Variables</title>
-      <link>https://deskinkorea.com/posts/stat-19-lpa/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-19-lpa/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?</description>
     </item>
   </channel>
 </rss>
