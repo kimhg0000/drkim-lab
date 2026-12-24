@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:24:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:52 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Network Analysis: What the Edges Between Variables Really Are</title>
@@ -15,6 +15,30 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1–23 summarised relationships as coefficients. This note draws them as a map: 500 simulated students, eight career and study concerns, partial correlations from a graphical lasso, three centrality measures and a bootstrap check that separates the stable strength ranking from the shaky betweenness one.</description>
+    </item>
+    <item>
+      <title>Naver Map in English: Complete Setup Guide for Tourists (2027)</title>
+      <link>https://deskinkorea.com/posts/naver-map-english-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/naver-map-english-guide/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Google Maps can find a place in Seoul, but as of November 2026 it still cannot give walking or driving directions in Korea. Naver Map can, in English, and its search, routes and live arrivals work without an account or a Korean phone number. The install, the language setting, and how to read transit, bus and walking directions.</description>
+    </item>
+    <item>
+      <title>KTX Booking Guide for Foreigners: Korail Website, Seats, and Refunds</title>
+      <link>https://deskinkorea.com/posts/ktx-booking-guide-foreigners/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/ktx-booking-guide-foreigners/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Korail&#x27;s English site books KTX tickets without an account or a Korean phone number: an email address, a 6 to 13 digit password and a credit card issued overseas. Tickets open at 07:00 Korea time two months ahead. The steps, the seat map, the official refund table, the KORAIL PASS, and how the official site compares with Klook and Trip.com.</description>
+    </item>
+    <item>
+      <title>How to Report t-test, ANOVA, and Regression in APA 7th Edition (With Copy-Ready Tables)</title>
+      <link>https://deskinkorea.com/posts/apa-7-report-t-test-anova-regression/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/apa-7-report-t-test-anova-regression/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A result sentence has four parts: the test statistic with its degrees of freedom, the exact p value, an effect size, and usually a confidence interval. This is the sentence, the table and the errors to avoid for t tests, ANOVA and regression in APA 7th edition.</description>
     </item>
     <item>
       <title>Machine Learning for Prediction: When Does It Beat Regression?</title>
@@ -143,30 +167,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Part 18 drew arrows between latent variables. Latent profile analysis turns the question around: which people share the same shape of scores, how many shapes are there, and how sure is the model about each person?</description>
-    </item>
-    <item>
-      <title>Seoul Christmas 2026: Lanterns, Light Shows and the ₩1,000 Ice Rink</title>
-      <link>https://deskinkorea.com/posts/seoul-christmas-2026-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/seoul-christmas-2026-guide/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>The city&#x27;s winter festival runs 52 days from 11 December to 31 January. The lanterns on Cheonggyecheon, the light show on Gwanghwamun Gate, a Christmas market at the plaza, the ₩1,000 ice rink and the department-store screens in Myeongdong: the hours, the prices and the days to avoid.</description>
-    </item>
-    <item>
-      <title>The Week AI Stepped Onto the Desktop: Skydive, Gemini&#x27;s Agent, and a Lab Run by Agents</title>
-      <link>https://deskinkorea.com/posts/ai-news-2026-12-w3/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/ai-news-2026-12-w3/</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>OpenAI gave ChatGPT a voice-controlled Mac, Google opened its new Gemini agent in four countries including Korea, and Anthropic reported 43,000 internal agents against 5,300 employees. Gemini Helium came in cheaper, and the cyber models stayed behind a vetted door.</description>
-    </item>
-    <item>
-      <title>Measurement Before Paths in Structural Equation Modeling</title>
-      <link>https://deskinkorea.com/posts/stat-18-sem/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-18-sem/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>A path model on item averages quietly shrinks its own coefficients. Fit the measurement model first, keep the latent variables, then estimate the paths, and test the indirect effect with a bootstrap interval.</description>
     </item>
   </channel>
 </rss>
