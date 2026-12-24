@@ -140,7 +140,7 @@ The toolkit is scikit-learn: `LinearRegression`, `RidgeCV` and `LassoCV`, `Decis
 
 ## The two sentences
 
-Parts 1 to 22 estimated relationships between variables. This note judged models on unseen students: 5-fold CV RMSE 5.89 for OLS, 5.76 for a random forest, 5.57 for gradient boosting, with test R² rising from 0.438 to 0.456. Part 24 will turn to network analysis.
+Parts 1 to 22 estimated relationships between variables. This note judged models on unseen students: 5-fold CV RMSE 5.89 for OLS, 5.76 for a random forest, 5.57 for gradient boosting, with test R² rising from 0.438 to 0.456. [Part 24]({{ROOT}}posts/stat-24-network-analysis/) turns to network analysis.
 
 > **1.** Score a prediction model out of sample; choose and tune on cross-validation, and open the test set once.
 
