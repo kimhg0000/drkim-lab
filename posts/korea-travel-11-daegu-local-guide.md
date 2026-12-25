@@ -30,9 +30,9 @@ Since 1 September 2026 SRT is part of KTX: Seoul, Suseo and Busan tickets are al
 
 | From | Time | Adult one way | First / last |
 | --- | --- | --- | --- |
-| Seoul Station | 1 h 38 to 1 h 55 (up to 2 h 41) | ₩32,600 to ₩39,000; usually ₩39,000 | 05:03 / 22:58 |
+| Seoul Station | 1 h 38 to 1 h 55 (max 2 h 41) | ₩32,600 to ₩39,000 (usually ₩39,000) | 05:03 / 22:58 |
 | Suseo | 1 h 31 to 1 h 55 | ₩37,100 to ₩37,500 | 05:30 / 22:40 |
-| Busan Station | 39 to 55 min (usually 46) | ₩11,400 to ₩15,600; usually ₩15,600 | 05:00 / 23:00 |
+| Busan Station | 39 to 55 min (often 46) | ₩11,400 to ₩15,600 (usually ₩15,600) | 05:00 / 23:00 |
 | Gyeongju | 17 min | ₩7,500 | 06:58 / 23:27 |
 
 **Dongdaegu** is the KTX station. **Daegu Station** is downtown on Line 1 but KTX passes it; **Seodaegu** is a western stop for some trains only. Check your ticket; for Gyeongju as a side trip, see the [Gyeongju guide]({{ROOT}}posts/gyeongju-two-days-guide/).
