@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:16:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:14:42 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Cheongna Hill, Seomun Market and Apsan in Two Days</title>
+      <link>https://deskinkorea.com/posts/daegu-local-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/daegu-local-guide/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Daegu&#x27;s sights sit in one compact centre: the 1900s alley at Cheongna Hill, the Dongseong-ro shops and Seomun Market, with Apsan&#x27;s night view to the south and a monorail that ties them together. The KTX station is four metro stops from the shopping street, and the December sun sets at 17:17.</description>
+    </item>
     <item>
       <title>How to generate sound in ChatGPT and Codex</title>
       <link>https://deskinkorea.com/posts/chatgpt-sound-generation/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Part 19 sorted 500 students into four career-identity profiles at one point in time. Latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling?</description>
-    </item>
-    <item>
-      <title>Can Career Adaptability Be Taught? One Day, Six Months Later</title>
-      <link>https://deskinkorea.com/posts/career-adaptability-training/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/career-adaptability-training/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>Career adaptability is defined as a learnable resource. In 2012 Koen, Klehe and Van Vianen put that definition to a field test: one 8.5-hour workshop for Dutch graduates, measured before, three days after and six months later. The workshop did not change who found a job. It changed what kind of job, and it kept two of the four resources from sliding.</description>
     </item>
   </channel>
 </rss>
