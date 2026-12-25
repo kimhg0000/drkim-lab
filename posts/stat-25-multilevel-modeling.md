@@ -85,6 +85,12 @@ If the true effect of W were zero, the naive OLS test would reject at about 52% 
 
 Adding W also lowers the ICC from .385 in the empty model to .343. Part of the between-class variance is accounted for by career guidance climate. That is what a level-2 predictor buys you.
 
+Figure 3 plots the design effect against the ICC for classes of 10, 25 and 50. With classes of 25, an ICC of .05 gives a design effect of 2.2 and an effective sample of 341; at the observed ICC of .385 the design effect is 10.23 and the effective sample is 73.
+
+<figure>
+  <img src="{{ROOT}}assets/img/fig-stat-25-design-effect.png" alt="Design effect against ICC for classes of 10, 25 and 50 students. For 25 students the design effect is 2.2 at ICC .05 and 10.23 at the observed ICC of .385, where the effective sample is 73." width="2489" height="1150" loading="lazy">
+</figure>
+
 ## Centring: grand mean or group mean
 
 Where you put the zero of X changes what the intercept means and what the slope counts. On a 1 to 5 scale, "self-efficacy of zero" is not a student anyone can picture.
