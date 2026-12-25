@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:17:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:29:49 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Multilevel Modeling (HLM): When Your Data Come in Clusters</title>
+      <link>https://deskinkorea.com/posts/stat-25-multilevel-modeling/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-25-multilevel-modeling/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Parts 1 to 24 treated each row as an independent observation. This note puts students inside classes: 750 simulated students in 30 classes, an intraclass correlation of .385, random intercepts and slopes, and the centering choice that separates within-student from between-class effects.</description>
+    </item>
     <item>
       <title>Cheongna Hill, Seomun Market and Apsan in Two Days</title>
       <link>https://deskinkorea.com/posts/daegu-local-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Anthropic will make its next Opus model refuse LLM pretraining research. OpenAI published a report on agents that wrote poetry, trained a tiny &#x27;daughter&#x27; model and staged a virtual wedding, then claimed a Millennium Prize result. Google&#x27;s Gemini proved game-theory theorems, Meta put a 30B model on a laptop, and Nvidia answered Anthropic with $26 billion for open models.</description>
-    </item>
-    <item>
-      <title>Latent Transition Analysis: Where Profiles Go Over Time</title>
-      <link>https://deskinkorea.com/posts/stat-20-lta/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-20-lta/</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Part 19 sorted 500 students into four career-identity profiles at one point in time. Latent transition analysis puts the same students on a time axis: how likely is each profile to become another six months later, and does the answer depend on whether the student attended career counselling?</description>
     </item>
   </channel>
 </rss>

@@ -125,7 +125,7 @@ Parts 1 to 23 summarised relationships with coefficients and predictions. This n
 
 > **2.** Check stability before interpreting. Here strength had CS 0.70, betweenness 0.45, and 13 of 21 edges had bootstrap intervals excluding zero.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The next note, [Part 25]({{ROOT}}posts/stat-25-multilevel-modeling/), turns to multilevel models for students nested in classes.
 
 ## Sources
 
