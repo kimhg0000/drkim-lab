@@ -38,7 +38,7 @@ In this dataset τ0² = 69.78 and σ² = 111.60, so ICC = .385. Thirty-eight and
 
 An ICC also reduces the amount of information in the sample. The design effect is 1 + (cluster size − 1) × ICC. With classes of 25 and ICC .385, that is 1 + 24 × .385 = 10.23. The effective sample size is the nominal 750 divided by 10.23, which is 73.3. The dataset looks like 750 students but carries the independent information of about 73.
 
-At ICC .05 the same classes of 25 still give a design effect of 2.2 and an effective n of 342. "The ICC is small, so ignore it" is not a safe rule (Bliese, 2000; Snijders & Bosker, 2012).
+At ICC .05 the same classes of 25 still give a design effect of 2.2 and an effective n of 341. "The ICC is small, so ignore it" is not a safe rule (Bliese, 2000; Snijders & Bosker, 2012).
 
 ## Random intercepts and random slopes
 
@@ -117,7 +117,7 @@ Use fixed effects when the specific classes are the object of interest; use rand
 Read the ICC and the variance components before you interpret the coefficients.
 :::
 
-**Dismissing a small ICC.** At ICC .05 with classes of 25 the design effect is still 2.2 and the effective n drops from 750 to 342. Smallness depends on the cluster size. And if the ICC is essentially zero, the pool of students can stand on its own.
+**Dismissing a small ICC.** At ICC .05 with classes of 25 the design effect is still 2.2 and the effective n drops from 750 to 341. Smallness depends on the cluster size. And if the ICC is essentially zero, the pool of students can stand on its own.
 
 **Reading a grand-mean coefficient as a within-student effect.** It mixes the within and between slopes. Decide whether the research question is about students or classes first, then use group-mean centring and a class-mean predictor to separate them.
 

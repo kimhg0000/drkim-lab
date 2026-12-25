@@ -133,7 +133,7 @@
 <p>ICC = τ0² / (τ0² + σ²)</p>
 <p>In this dataset τ0² = 69.78 and σ² = 111.60, so ICC = .385. Thirty-eight and a half per cent of the variance in career preparation behaviour sits between classes.</p>
 <p>An ICC also reduces the amount of information in the sample. The design effect is 1 + (cluster size − 1) × ICC. With classes of 25 and ICC .385, that is 1 + 24 × .385 = 10.23. The effective sample size is the nominal 750 divided by 10.23, which is 73.3. The dataset looks like 750 students but carries the independent information of about 73.</p>
-<p>At ICC .05 the same classes of 25 still give a design effect of 2.2 and an effective n of 342. &ldquo;The ICC is small, so ignore it&rdquo; is not a safe rule (Bliese, 2000; Snijders &amp; Bosker, 2012).</p>
+<p>At ICC .05 the same classes of 25 still give a design effect of 2.2 and an effective n of 341. &ldquo;The ICC is small, so ignore it&rdquo; is not a safe rule (Bliese, 2000; Snijders &amp; Bosker, 2012).</p>
 <h2 id="random-intercepts-and-random-slopes">Random intercepts and random slopes</h2>
 <p>If each class has its own starting point, let the intercept vary by class. If the effect of X also differs by class, let the slope vary too. The model becomes</p>
 <p>Y_ij = β0 + β1 X_ij + u0j + u1j X_ij + eij</p>
@@ -261,7 +261,7 @@
 <p class="callout-title">Careful</p>
 <p>Read the ICC and the variance components before you interpret the coefficients.</p>
 </div>
-<p><strong>Dismissing a small ICC.</strong> At ICC .05 with classes of 25 the design effect is still 2.2 and the effective n drops from 750 to 342. Smallness depends on the cluster size. And if the ICC is essentially zero, the pool of students can stand on its own.</p>
+<p><strong>Dismissing a small ICC.</strong> At ICC .05 with classes of 25 the design effect is still 2.2 and the effective n drops from 750 to 341. Smallness depends on the cluster size. And if the ICC is essentially zero, the pool of students can stand on its own.</p>
 <p><strong>Reading a grand-mean coefficient as a within-student effect.</strong> It mixes the within and between slopes. Decide whether the research question is about students or classes first, then use group-mean centring and a class-mean predictor to separate them.</p>
 <p><strong>Adding a random intercept but no random slope.</strong> When the slope differs across classes, the random-intercept standard errors are also wrong. Check the slope variance with a likelihood-ratio test before dropping it.</p>
 <p><strong>Trusting variance components from few clusters.</strong> With fewer than about 20 classes, the intervals for τ0² and τ1² are very wide. Use REML and check the degrees-of-freedom correction: Satterthwaite or Kenward-Roger. If clusters are really few, a fixed-effect or cluster-robust alternative is worth considering (McNeish et al., 2017).</p>
