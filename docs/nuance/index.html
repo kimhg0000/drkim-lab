@@ -199,7 +199,8 @@ const C=[
 ['진짜','jin-jja',[
  ['Big news','I passed TOPIK level 6!','진짜?!','Really?! No way!','A sharp rising tone shows surprise.','surprised','happy',85,'Sharp rise'],
  ['First bite',"How's the tteokbokki?",'진짜 맛있어!',"It's so good!","Before an adjective, 진짜 simply means 'really' or 'very'.",'happy','happy',90,'Stress on 진'],
- ['Late again',"Sorry, I'm 30 minutes late...",'아, 진짜...','Ugh, seriously...','With 아 and a long falling sigh it shows frustration.','annoyed','hurt',15,'Long fall']]],
+ ['Late again',"Sorry, I'm 30 minutes late...",'아, 진짜...','Ugh, seriously...','With 아 and a long falling sigh it shows frustration.','annoyed','hurt',15,'Long fall'],
+ ['Not joking',"Come on, you're kidding, right?",'진짜야, 진짜!',"I mean it. For real!","As a statement, 진짜야 means 'It's true' or 'I'm serious'. Saying it twice insists.",'neutral','surprised',60,'Firm, stress on 진']]],
 ['아니','a-ni',[
  ['Simple answer','Did you eat yet?','아니, 아직.','No, not yet.','The basic meaning: no.','neutral','neutral',60,'Flat'],
  ['Adding your take','So the movie was boring, right?','아니, 근데 결말은 좋았어.','Well, actually, the ending was good.',"Here 아니 is not quite 'no'. It works like 'well' or 'I mean' before your own point.",'polite','neutral',65,'Short, then a pause'],
@@ -528,7 +529,7 @@ const G=[
 ];
 
 // Blog notes that go deeper: expression id or 'sound-<set id>' -> post slug
-const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels',daebak:'daebak-meaning',aigo:'aigo-meaning'};
+const POSTS={gwaenchanayo:'gwaenchanayo-meaning',sseuda:'korean-verbs-many-meanings',tada:'korean-verbs-many-meanings',chada:'korean-verbs-many-meanings',geollida:'korean-verbs-many-meanings',matda:'korean-verbs-many-meanings',pulda:'korean-verbs-many-meanings',jalmeokgetseumnida:'korean-table-phrases',manideuseyo:'korean-table-phrases',nunchi:'nunchi-meaning',sugohasyeotseumnida:'korean-office-phrases',meonjeodeureogabogetseumnida:'korean-office-phrases',gosaenghaesseo:'korean-office-phrases','sound-water':'korean-sound-words-vowels','sound-rain':'korean-sound-words-vowels','sound-boil':'korean-sound-words-vowels','sound-roll':'korean-sound-words-vowels','sound-light':'korean-sound-words-vowels','sound-spin':'korean-sound-words-vowels','sound-tremble':'korean-sound-words-vowels',daebak:'daebak-meaning',aigo:'aigo-meaning',jinjja:'jinjja-meaning'};
 const more=id=>POSTS[id]?`<a class="more" href="/posts/${POSTS[id]}/">Read the full note →</a>`:'';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
