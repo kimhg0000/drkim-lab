@@ -139,7 +139,7 @@ Parts 1 to 24 looked at the structure between variables. This note looked at dat
 
 > **2.** Put class differences into the model as random intercepts and slopes, then use group-mean centring to separate the within-student effect from the between-class effect.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The next note, [Part 26]({{ROOT}}posts/stat-26-propensity-score-matching/), turns to propensity score matching for observational data.
 
 ## Sources
 

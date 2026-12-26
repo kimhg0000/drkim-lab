@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:40:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:29:48 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Propensity Score Matching: Getting Closer to Causal Effects in Observational Data</title>
+      <link>https://deskinkorea.com/posts/stat-26-propensity-score-matching/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-26-propensity-score-matching/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Parts 1 to 25 built tools for description, prediction and multilevel structure. This note asks whether a programme worked. In 1,000 simulated students a naive comparison gives −0.14 points; a logistic propensity score, 1:1 matching with a 0.05 caliper and a balance check turn it into an ATT of 4.11.</description>
+    </item>
     <item>
       <title>Multilevel Modeling (HLM): When Your Data Come in Clusters</title>
       <link>https://deskinkorea.com/posts/stat-25-multilevel-modeling/</link>
@@ -159,14 +167,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>대박 is the Korean word for anything big and surprising. It can cheer good news, react to a disaster, praise a hit café, or mean super. Four scenes show which is which.</description>
-    </item>
-    <item>
-      <title>How to build a spreadsheet with Claude Sheets</title>
-      <link>https://deskinkorea.com/posts/claude-sheets-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/claude-sheets-guide/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>Claude Sheets came out of beta on 17 December and is rolling out to Free. Ask in chat, keep editing in the cells yourself, and check the formula behind any number.</description>
     </item>
   </channel>
 </rss>
