@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:29:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:22:39 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Propensity Score Matching: Getting Closer to Causal Effects in Observational Data</title>
@@ -15,6 +15,14 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 25 built tools for description, prediction and multilevel structure. This note asks whether a programme worked. In 1,000 simulated students a naive comparison gives −0.14 points; a logistic propensity score, 1:1 matching with a 0.05 caliper and a balance check turn it into an ATT of 4.11.</description>
+    </item>
+    <item>
+      <title>The Jam Study: Why 24 Flavors Sell Less Than 6</title>
+      <link>https://deskinkorea.com/posts/jam-study-choice-overload/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/jam-study-choice-overload/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>In 2000 Iyengar and Lepper put a jam tasting table in a Menlo Park grocery store. The 24-flavor table stopped more shoppers; the 6-flavor table sold about ten times as much. The same paper ran an essay study and a chocolate experiment, and it has been quoted as the choice paradox ever since.</description>
     </item>
     <item>
       <title>Multilevel Modeling (HLM): When Your Data Come in Clusters</title>
@@ -159,14 +167,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Both sit on Line 2, twenty-eight minutes and fifteen stops apart, and both end up on the same short list for a first trip to Seoul. They are not the same kind of place. One is a daytime district of warehouses, pop-ups and a park; the other is an arrival hub that runs until the last train.</description>
-    </item>
-    <item>
-      <title>What 대박 Really Means: Good News and Bad</title>
-      <link>https://deskinkorea.com/posts/daebak-meaning/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/daebak-meaning/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>대박 is the Korean word for anything big and surprising. It can cheer good news, react to a disaster, praise a hit café, or mean super. Four scenes show which is which.</description>
     </item>
   </channel>
 </rss>
