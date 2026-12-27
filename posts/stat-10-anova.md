@@ -112,6 +112,8 @@ The test does not say which pair differs. A Bonferroni adjustment over the three
 The next note puts the two procedures side by side, and shows that one is the square of the other:
 [the same test in two costumes]({{ROOT}}posts/stat-11-t-test-vs-anova/).
 
+How to write the result in APA 7: [the sentence, the table and the errors to avoid]({{ROOT}}posts/apa-7-report-t-test-anova-regression/).
+
 ## Sources
 
 - Cohen, J. (1988). *Statistical power analysis for the behavioral sciences* (2nd ed.). Lawrence Erlbaum Associates.

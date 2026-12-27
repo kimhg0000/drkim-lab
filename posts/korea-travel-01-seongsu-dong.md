@@ -177,7 +177,7 @@ Weekday between 10:30 and 12:00, or after 16:00. On Saturday, two hours is norma
 
 ## Seven ways visitors lose money or a day
 
-**1. Google Maps for the last kilometre.** Walking navigation is restricted in Korea and listings go stale. Install Naver Map and watch the exit number.
+**1. Google Maps for the last kilometre.** Walking navigation is restricted in Korea and listings go stale. Install [Naver Map in English]({{ROOT}}posts/naver-map-english-guide/) and watch the exit number.
 
 **2. The wrong Seongsu.** Ttukseom for Blue Bottle and the river park, Seoul Forest for the park, Ttukseom Resort for neither of those.
 

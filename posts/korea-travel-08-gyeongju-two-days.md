@@ -147,7 +147,7 @@ With one day: Bulguksa at 09:00, lunch, then Daereungwon, Cheomseongdae, Wolji P
 
 **1. Getting off at Gyeongju expecting the old town.** The station is 11 km out: bus 50, 51 or 70, or a taxi at ₩15,000 to ₩20,000.
 
-**2. Following Google Maps on foot.** Walking directions and bus times are unreliable here: use Naver Map or Kakao Map.
+**2. Following Google Maps on foot.** Walking directions and bus times are unreliable here: use [Naver Map in English]({{ROOT}}posts/naver-map-english-guide/) or Kakao Map.
 
 **3. A Seoul Climate Card, or no tap off.** It does not work in Gyeongju; T-money and Wowpass do. The free 30-minute transfer needs the tap off.
 
@@ -190,7 +190,7 @@ The museum is closed on 1 January; Cheomseongdae's lighting ends at 21:00, so se
 ## Before you go
 
 - Naver Map or Kakao Map; a T-money card or ₩1,500 cash for the bus.
-- Book the KTX a week or two ahead on weekends and holidays; search "Gyeongju", not "Singyeongju".
+- [Book the KTX]({{ROOT}}posts/ktx-booking-guide-foreigners/) a week or two ahead on weekends and holidays; search "Gyeongju", not "Singyeongju".
 - In snow, check the Bulguksa and Seokguram notices; the grotto can close.
 - Plan the sunset: Wolji Pond at 17:00, Woljeonggyo at 18:30, Cheomseongdae before 21:00.
 

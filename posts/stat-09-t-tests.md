@@ -99,6 +99,8 @@ Second, look at the outcome's range. A score with a hard ceiling, or a count wit
 The next note is about three groups, and about why running this test three times is a bad idea:
 [three groups and one test]({{ROOT}}posts/stat-10-anova/).
 
+How to write the result in APA 7: [the sentence, the table and the errors to avoid]({{ROOT}}posts/apa-7-report-t-test-anova-regression/).
+
 ## Sources
 
 - Cumming, G. (2014). The new statistics: Why and how. *Psychological Science, 25*(1), 7-29. https://doi.org/10.1177/0956797613504966

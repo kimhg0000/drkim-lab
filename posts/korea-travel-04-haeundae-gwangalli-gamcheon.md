@@ -30,7 +30,7 @@ I live two hours away in Daegu and visit as a domestic traveller: Naver Map, T-m
 | First departure | 05:13 |
 | Last departure | 22:28 daily, 22:49 Friday to Sunday |
 
-Since 1 September 2026 there is one high-speed operator: SRT and KTX merged, the Suseo trains are KTX now, and the Seoul–Busan standard fare fell from ₩59,800 to ₩54,400. Guides that still call SRT the cheap option are out of date.
+Since 1 September 2026 there is one high-speed operator: SRT and KTX merged, the Suseo trains are KTX now, and the Seoul–Busan standard fare fell from ₩59,800 to ₩54,400. Guides that still call SRT the cheap option are out of date. The [KTX booking guide for foreigners]({{ROOT}}posts/ktx-booking-guide-foreigners/) covers the Korail website, seats and refunds.
 
 **Do not pick a train on departure time alone.** The same route runs from 2 h 18 min to 3 h 27 min depending on stops, and the quick ones are a handful a day.
 
@@ -207,7 +207,7 @@ Day 2 is the flexible one: if it rains the show is off, and the beach train stil
 
 ## Before you go
 
-- Naver Map installed, exits saved.
+- [Naver Map in English]({{ROOT}}posts/naver-map-english-guide/) installed, exits saved.
 - T-money topped up, plus ₩20,000 in small notes.
 - Capsule time booked online, and a Saturday in the plan for the drone show.
 

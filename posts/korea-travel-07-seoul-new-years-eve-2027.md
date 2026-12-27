@@ -150,7 +150,7 @@ January in Seoul averages −1.9°C (high 2.1°C, low −5.5°C; KMA 1991–2020
 
 **5. Counting on the Namsan cable car.** It opens at 10:00; for sunrise you walk up.
 
-**6. Trusting Google Maps to walk the last kilometre.** Use Naver Map or Kakao Map.
+**6. Trusting Google Maps to walk the last kilometre.** Use [Naver Map in English]({{ROOT}}posts/naver-map-english-guide/) or Kakao Map.
 
 ## Etiquette, briefly
 

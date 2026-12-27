@@ -57,7 +57,7 @@ The square splits in two: the northern half, from King Sejong's statue to the ga
 
 **The gate show** runs 11 December to 10 January, 18:00 to 23:00, free. The media facade on the gate itself runs only 11 December to 3 January, in six works. The performance mode is at 20 and 50 minutes past each hour (first 18:20, last 22:50), when the plaza sculptures also light up: a gate that reacts to passers-by, a 30 m tunnel, a floor light pattern and a 2027 ram photo zone. The Sejong Center wall shows citizen media art at half past. **From 4 to 10 January the gate is dark**; the plaza sculptures stay to the 10th.
 
-**New Year's Eve:** 31 December, 22:00 to 00:30, at the north-side stage, ending with a media countdown at midnight; the same countdown plays on 16 screens in Gwanghwamun and Myeongdong.
+**New Year's Eve:** 31 December, 22:00 to 00:30, at the north-side stage, ending with a media countdown at midnight; the same countdown plays on 16 screens in Gwanghwamun and Myeongdong. The [Seoul New Year's Eve 2027 guide]({{ROOT}}posts/seoul-new-years-eve-2027-guide/) covers the Bosingak bell, the other countdowns and what is open on 1 January.
 
 <figure>
   <img src="{{ROOT}}assets/img/korea-travel/kt05-02-gwanghwamun-media-facade.jpg" alt="Gwanghwamun Gate covered with a pale green and pink light projection at night, with a car passing in front" width="1920" height="1213" loading="lazy">
@@ -189,7 +189,7 @@ If you only have one night: start at Gwanghwamun Market at 17:30, catch the 18:2
 
 **7. Expecting Lotte's Christmas films all evening.** The screen runs 06:00 to 24:00, but the December programme starts at 17:00 and the slots changed this month.
 
-**8. Trusting Google Maps for the walk.** Walking navigation is restricted in Korea; use Naver Map or Kakao Map.
+**8. Trusting Google Maps for the walk.** Walking navigation is restricted in Korea; use [Naver Map in English]({{ROOT}}posts/naver-map-english-guide/) or Kakao Map.
 
 ## Etiquette, briefly
 

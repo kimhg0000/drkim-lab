@@ -113,6 +113,8 @@ The verb is where most regression sections overreach, and it is the first thing 
 
 That closes this run through inference, from the null hypothesis to a regression line. The next step is multiple regression, where the question stops being whether one variable matters and becomes what it is worth once the others are held constant.
 
+How to write the result in APA 7: [the sentence, the table and the errors to avoid]({{ROOT}}posts/apa-7-report-t-test-anova-regression/).
+
 All twelve notes are collected under [statistics]({{ROOT}}category/statistics/).
 
 ## Sources
