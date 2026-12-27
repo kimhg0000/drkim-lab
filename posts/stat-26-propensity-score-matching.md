@@ -141,7 +141,7 @@ Parts 1 to 25 dealt with relationships, layers and change. This note asked wheth
 
 > **2.** Bring the largest SMD from 0.64 to 0.04 by matching and the naive −0.14 becomes an ATT of 4.11.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The next note, [Part 27]({{ROOT}}posts/stat-27-difference-in-differences/), moves the comparison to time before and after.
 
 ## Sources
 
