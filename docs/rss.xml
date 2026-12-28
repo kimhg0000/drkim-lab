@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:49:09 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Regression Discontinuity: The Students Just Above and Below a Cutoff</title>
