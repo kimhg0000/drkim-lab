@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:33:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:36:44 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Ikseon-dong, Jongno 3-ga and Euljiro After Dark</title>
+      <link>https://deskinkorea.com/posts/ikseon-euljiro-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/ikseon-euljiro-guide/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Time Out named Jongno 3-ga the coolest neighbourhood in the world for 2026, and its citation reads like an evening route: the hanok lanes of Ikseon-dong, a 250-metre street of tented food stalls, and the printing alleys of Euljiro. All three sit within a 15-minute walk of one subway station, with fifteen exits, three lines and last trains that leave around midnight.</description>
+    </item>
     <item>
       <title>How to analyze audio and video in ChatGPT with GPT-6.3 Astra</title>
       <link>https://deskinkorea.com/posts/chatgpt-audio-video-understanding/</link>
@@ -159,14 +167,6 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.</description>
-    </item>
-    <item>
-      <title>Behavioral Experiments in CBT: Test the Prediction, Not the Argument</title>
-      <link>https://deskinkorea.com/posts/behavioral-experiments-cbt/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/behavioral-experiments-cbt/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>A client can agree with every word of your explanation and walk out with the same belief they came in with. Behavioral experiments exist for that gap. The client writes down what they expect, drops the safety behavior, goes and looks, and rates the belief again.</description>
     </item>
   </channel>
 </rss>
