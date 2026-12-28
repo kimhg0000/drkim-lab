@@ -140,7 +140,7 @@ Part 27 took on the before-and-after question. The treated group rose from 46.09
 
 > **2.** On the same data the before-after comparison gave 6.88 and the after-only comparison 1.81, while DiD gave 4.90 (3.35 to 6.45), close to the planted true effect of 5.00.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The next note, [Part 28]({{ROOT}}posts/stat-28-regression-discontinuity/), drops the comparison over time and uses a single cutoff instead.
 
 ## Sources
 

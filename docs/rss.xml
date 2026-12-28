@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:37:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:45:08 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Regression Discontinuity: The Students Just Above and Below a Cutoff</title>
+      <link>https://deskinkorea.com/posts/stat-28-regression-discontinuity/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-28-regression-discontinuity/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Parts 26 and 27 built comparison groups by matching and by differencing over time. This note uses a rule: a scholarship cut-off. In 1,000 simulated students, a local linear jump of 4.79 points (95% CI 2.69 to 6.90) sits close to a planted effect of 5.00, while a raw comparison gives 15.42. A density test (log ratio −0.12, p = .156) shows no sign of sorting at the threshold.</description>
+    </item>
     <item>
       <title>Korean Feeling Words: 답답하다, 서운하다, 억울하다, 속상하다</title>
       <link>https://deskinkorea.com/posts/korean-feeling-words/</link>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>Claude 3D Builds opened in beta on 21 December for Pro, Max and Ultra. Describe what you want, test it in a physics simulation, then export STL, 3MF or STEP.</description>
-    </item>
-    <item>
-      <title>What 아이고 Means: Ouch, Oh No and Look Who It Is</title>
-      <link>https://deskinkorea.com/posts/aigo-meaning/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/aigo-meaning/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>아이고 (aigo, often spelled aigoo) is the Korean sound for a sore back, a friend&#x27;s bad luck, a spilled cup and a happy reunion. Four scenes show how one sigh covers all of them.</description>
     </item>
   </channel>
 </rss>
