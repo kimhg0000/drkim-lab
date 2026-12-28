@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:30:33 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Regression Discontinuity: The Students Just Above and Below a Cutoff</title>
@@ -39,6 +39,14 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>GPT-6.3 Astra, released on 11 December, can listen to a recording and watch a video inside ChatGPT and Codex. Here is what it can do, where it stops, and how to ask with timestamps.</description>
+    </item>
+    <item>
+      <title>Claude 5.6 Ships With Refusal Lists, and METR Finds 861 Missed Attacks at Anthropic</title>
+      <link>https://deskinkorea.com/posts/ai-news-2026-12-w5/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/ai-news-2026-12-w5/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>Anthropic released Opus 5.6 and Sonnet 5.6 at the old price, with classifiers that send biology, cryptography and pretraining research to older models. OpenAI put its cyber model behind Daybreak and its new GPT-Ada behind an invitation-only programme called Voyager. Then METR published a red-team of Anthropic&#x27;s own agent monitors, where none of 861 realistic attack trajectories was flagged by a human.</description>
     </item>
     <item>
       <title>Difference-in-Differences: Separating a Programme Effect From Time and Starting Points</title>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Gyeongju&#x27;s sights come in two groups: the tombs, pond and bridges of the old town, walkable in an afternoon and evening, and Bulguksa and Seokguram, forty minutes east by bus. The KTX station is 11 km outside town, most sights are free, and the December sun sets at 17:14.</description>
-    </item>
-    <item>
-      <title>How to use Claude 3D Builds to design, test and print an object</title>
-      <link>https://deskinkorea.com/posts/claude-3d-builds-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/claude-3d-builds-guide/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI Workflows</category>
-      <description>Claude 3D Builds opened in beta on 21 December for Pro, Max and Ultra. Describe what you want, test it in a physics simulation, then export STL, 3MF or STEP.</description>
     </item>
   </channel>
 </rss>
