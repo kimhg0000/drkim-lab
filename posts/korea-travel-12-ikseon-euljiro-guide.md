@@ -46,7 +46,7 @@ Exit 4 opens onto Donhwamun-ro 11-ga-gil. The Seoul Hanok Portal counts 118 hano
   <figcaption>A lane in Ikseon-dong. Photo: S h y numis, CC BY-SA 4.0.</figcaption>
 </figure>
 
-| Place | What to expect | Hours (December 2026) |
+| Place | What to expect | Hours (Dec 2026) |
 | --- | --- | --- |
 | Cheongsudang Bakery | Hanok garden; egg soufflé castella ₩17,800 | 09:30–18:30 daily; last order 18:10 (winter) |
 | Oncheonjip Ikseon | Shabu-shabu and sukiyaki in a hanok | 11:30–15:00, 17:00–21:30 (Sat no break); last order 20:30 |
@@ -137,7 +137,7 @@ With three hours, skip Jongmyo and Seosulla-gil: Tapgol Park, Ikseon-dong, one p
 
 Weekday trains run about an hour later; final trains stop short of the line's end. Planned December 2026 departures (brackets: where the train ends).
 
-| Jongno 3-ga, direction | Weekday | Sat, Sun and holidays |
+| Jongno 3-ga | Weekday | Sat/Sun/holiday |
 | --- | --- | --- |
 | Line 1 north (Dongmyoap) | 00:55 | 00:07 |
 | Line 1 south (Seoul Station) | 00:54 | 00:00 |
@@ -146,7 +146,7 @@ Weekday trains run about an hour later; final trains stop short of the line's en
 | Line 5 west (Aeogae) | 00:53 | 23:56 |
 | Line 5 east (Gunja) | 00:40 | 23:54 |
 
-| Euljiro 3-ga, direction | Weekday | Sat, Sun and holidays |
+| Euljiro 3-ga | Weekday | Sat/Sun/holiday |
 | --- | --- | --- |
 | Line 2 inner (Seongsu) | 00:46 | 23:46 |
 | Line 2 outer (Hongdae) | 00:47 | 23:47 |
