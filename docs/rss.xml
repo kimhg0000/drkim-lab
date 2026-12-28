@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:13:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:37:09 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Korean Feeling Words: 답답하다, 서운하다, 억울하다, 속상하다</title>
+      <link>https://deskinkorea.com/posts/korean-feeling-words/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-feeling-words/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>Four Korean emotion words that English needs a whole sentence for: the stuffy frustration of 답답하다, the quiet hurt of 서운하다, the burning unfairness of 억울하다 and the ache of 속상하다.</description>
+    </item>
     <item>
       <title>Ikseon-dong, Jongno 3-ga and Euljiro After Dark</title>
       <link>https://deskinkorea.com/posts/ikseon-euljiro-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>아이고 (aigo, often spelled aigoo) is the Korean sound for a sore back, a friend&#x27;s bad luck, a spilled cup and a happy reunion. Four scenes show how one sigh covers all of them.</description>
-    </item>
-    <item>
-      <title>Text Mining with LDA: Turning 2,000 Counselling Notes Into Topics</title>
-      <link>https://deskinkorea.com/posts/stat-22-lda/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-22-lda/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Parts 1 to 21 worked on numbers. This note turns to words: 2,000 simulated career-counselling notes, a 94-term document-term matrix and a collapsed Gibbs topic model fitted for two to six topics. Perplexity and coherence both favour four, and most documents turn out to be a mixture rather than a single label.</description>
     </item>
   </channel>
 </rss>
