@@ -134,7 +134,7 @@ Part 28 used a single cutoff as an experiment. Among 1,000 simulated students, f
 
 > **2.** Against a planted effect of 5.00, the local linear estimate at h = 10 gives 4.79 (2.69 to 6.90), and a density test (log ratio −0.12, p = .156) plus covariate balance show no sign of manipulation.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 27]({{ROOT}}posts/stat-27-difference-in-differences/), moved the comparison across time.
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 27]({{ROOT}}posts/stat-27-difference-in-differences/), moved the comparison across time. The next note, [Part 29]({{ROOT}}posts/stat-29-instrumental-variables/), replaces the cutoff rule with a random invitation and introduces instrumental variables.
 
 ## Sources
 

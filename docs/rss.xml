@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:30:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:23:00 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Instrumental Variables: How a Random Invitation Recovers a Causal Effect</title>
+      <link>https://deskinkorea.com/posts/stat-29-instrumental-variables/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-29-instrumental-variables/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Part 28 used a cutoff rule. This note uses an invitation. Among 1,000 simulated students, 500 were randomly invited to a career counselling programme; attendance rises from 35.4 to 73.6 percent, and dividing the invitation&#x27;s total effect of 1.89 points by that 0.382 gives 4.96 (95% CI 2.55 to 7.36), close to a planted effect of 5.00. A raw comparison gives 8.76.</description>
+    </item>
     <item>
       <title>Regression Discontinuity: The Students Just Above and Below a Cutoff</title>
       <link>https://deskinkorea.com/posts/stat-28-regression-discontinuity/</link>
@@ -159,14 +167,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 22 estimated relationships and tested them. This note changes the question to prediction: 1,200 simulated students, 12 predictors, an 840/360 split and 5-fold cross-validation. Boosting lowers CV RMSE from 5.89 for OLS to 5.57, and most of that gain traces to three nonlinearities built into the data.</description>
-    </item>
-    <item>
-      <title>Bulguksa, Hwangnidan-gil and Gyeongju Old Town in Two Days</title>
-      <link>https://deskinkorea.com/posts/gyeongju-two-days-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/gyeongju-two-days-guide/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Gyeongju&#x27;s sights come in two groups: the tombs, pond and bridges of the old town, walkable in an afternoon and evening, and Bulguksa and Seokguram, forty minutes east by bus. The KTX station is 11 km outside town, most sights are free, and the December sun sets at 17:14.</description>
     </item>
   </channel>
 </rss>
