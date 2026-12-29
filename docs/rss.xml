@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:14:13 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Instrumental Variables: How a Random Invitation Recovers a Causal Effect</title>
@@ -15,6 +15,14 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Part 28 used a cutoff rule. This note uses an invitation. Among 1,000 simulated students, 500 were randomly invited to a career counselling programme; attendance rises from 35.4 to 73.6 percent, and dividing the invitation&#x27;s total effect of 1.89 points by that 0.382 gives 4.96 (95% CI 2.55 to 7.36), close to a planted effect of 5.00. A raw comparison gives 8.76.</description>
+    </item>
+    <item>
+      <title>Behavioral Activation in CBT: Start With the Doing, Not the Feeling</title>
+      <link>https://deskinkorea.com/posts/behavioral-activation-cbt/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/behavioral-activation-cbt/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>A client says they will start when they feel better, and depression makes that wait endless. Behavioral activation reverses the order: record what the day actually holds, find the avoidance, and plan the smallest step that does not depend on mood. For a treatment this simple, the trial evidence is unusually strong.</description>
     </item>
     <item>
       <title>Regression Discontinuity: The Students Just Above and Below a Cutoff</title>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Psychology</category>
       <description>The urge to get rid of anxiety is often the thing that keeps it alive. ACT calls the pattern experiential avoidance and offers a different move: acceptance. This piece separates what acceptance is not, what the suppression experiments actually show, and how the move looks in a session.</description>
-    </item>
-    <item>
-      <title>Machine Learning for Prediction: When Does It Beat Regression?</title>
-      <link>https://deskinkorea.com/posts/stat-23-ml-prediction/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-23-ml-prediction/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Parts 1 to 22 estimated relationships and tested them. This note changes the question to prediction: 1,200 simulated students, 12 predictors, an 840/360 split and 5-fold cross-validation. Boosting lowers CV RMSE from 5.89 for OLS to 5.57, and most of that gain traces to three nonlinearities built into the data.</description>
     </item>
   </channel>
 </rss>
