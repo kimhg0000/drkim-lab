@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:37:43 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Meta-Analysis: How to Read Fourteen Studies as One Number</title>
@@ -15,6 +15,14 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Part 29 recovered a causal effect inside one study. This note pools fourteen. Across 1,796 simulated students the smaller studies reported the larger effects: a fixed-effect model gives g = 0.43 and a random-effects model g = 0.51 (95% CI 0.34 to 0.67, I² = 59.0%, τ = 0.22). Egger&#x27;s intercept is 2.30 (p = .023); restoring three unpublished small studies brings the pooled estimate to 0.45 and the intercept to 1.26 (p = .168).</description>
+    </item>
+    <item>
+      <title>Korean Slang Abbreviations: 읽씹, 갑분싸, 깜놀, 혼밥, 내돈내산</title>
+      <link>https://deskinkorea.com/posts/korean-slang-abbreviations/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-slang-abbreviations/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>Five Korean slang words built by chopping a phrase down to its first syllables: what 읽씹, 갑분싸, 깜놀, 혼밥 and 내돈내산 stand for, how people use them, and where they are safe to say.</description>
     </item>
     <item>
       <title>Jeonju Hanok Village, Nambu Market and Jaman in Two Days</title>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1–23 summarised relationships as coefficients. This note draws them as a map: 500 simulated students, eight career and study concerns, partial correlations from a graphical lasso, three centrality measures and a bootstrap check that separates the stable strength ranking from the shaky betweenness one.</description>
-    </item>
-    <item>
-      <title>Naver Map in English: Complete Setup Guide for Tourists (2027)</title>
-      <link>https://deskinkorea.com/posts/naver-map-english-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/naver-map-english-guide/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Google Maps can find a place in Seoul, but as of November 2026 it still cannot give walking or driving directions in Korea. Naver Map can, in English, and its search, routes and live arrivals work without an account or a Korean phone number. The install, the language setting, and how to read transit, bus and walking directions.</description>
     </item>
   </channel>
 </rss>
