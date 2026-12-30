@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:33:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:30:06 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Meta-Analysis: How to Read Fourteen Studies as One Number</title>
+      <link>https://deskinkorea.com/posts/stat-30-meta-analysis/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-30-meta-analysis/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Part 29 recovered a causal effect inside one study. This note pools fourteen. Across 1,796 simulated students the smaller studies reported the larger effects: a fixed-effect model gives g = 0.43 and a random-effects model g = 0.51 (95% CI 0.34 to 0.67, I² = 59.0%, τ = 0.22). Egger&#x27;s intercept is 2.30 (p = .023); restoring three unpublished small studies brings the pooled estimate to 0.45 and the intercept to 1.26 (p = .168).</description>
+    </item>
     <item>
       <title>Jeonju Hanok Village, Nambu Market and Jaman in Two Days</title>
       <link>https://deskinkorea.com/posts/jeonju-hanok-village-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Google Maps can find a place in Seoul, but as of November 2026 it still cannot give walking or driving directions in Korea. Naver Map can, in English, and its search, routes and live arrivals work without an account or a Korean phone number. The install, the language setting, and how to read transit, bus and walking directions.</description>
-    </item>
-    <item>
-      <title>KTX Booking Guide for Foreigners: Korail Website, Seats, and Refunds</title>
-      <link>https://deskinkorea.com/posts/ktx-booking-guide-foreigners/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/ktx-booking-guide-foreigners/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Korail&#x27;s English site books KTX tickets without an account or a Korean phone number: an email address, a 6 to 13 digit password and a credit card issued overseas. Tickets open at 07:00 Korea time two months ahead. The steps, the seat map, the official refund table, the KORAIL PASS, and how the official site compares with Klook and Trip.com.</description>
     </item>
   </channel>
 </rss>

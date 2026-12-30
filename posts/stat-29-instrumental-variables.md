@@ -130,7 +130,7 @@ Part 29 used a random invitation to move attendance and recover the effect of ca
 
 > **2.** Against a planted effect of 5.00, OLS gives 8.76 and 2SLS 4.96 (2.55 to 7.36); when the first-stage F falls below 10, the 5 to 95 percent range of 2SLS spreads to −43 to 45.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 28]({{ROOT}}posts/stat-28-regression-discontinuity/), used a cutoff instead of an invitation.
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 28]({{ROOT}}posts/stat-28-regression-discontinuity/), used a cutoff instead of an invitation. The next note, [Part 30]({{ROOT}}posts/stat-30-meta-analysis/), pools fourteen studies into one effect size with meta-analysis.
 
 ## Sources
 
