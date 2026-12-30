@@ -49,7 +49,7 @@ Jeonju Station is 5.3 km north of Gyeonggijeon and is being enlarged until late 
 | Jeonju Station | 119, 79, 999; 25 min; ₩1,650 | ₩7,000–₩8,000 |
 | Express bus terminal | 79, 999; 15–25 min; ₩1,650 | ₩5,000–₩6,000 |
 
-Bus fare is ₩1,650 with a card, ₩1,700 cash; T-money works, Climate Card does not. Tag on and off for free transfers within 30 minutes. Taxis charge ₩4,300 for 2 km, then ₩100 per 134 m, plus 20% from 00:00 to 04:00. Use Kakao T or the city's Jeonju Sarang Call app.
+Bus fare is ₩1,650 with a card, ₩1,700 cash; T-money works, Climate Card does not. Tag on and off for free transfers within 30 minutes. Taxis charge ₩4,300 for 2 km, then ₩100 per 134 m, plus 20% from 00:00 to 04:00. Use Kakao T or the city's Jeonju Sarang Call app; taxis run on the meter, and overcharging can be reported to 1330.
 
 ## Gyeonggijeon and Jeondong Cathedral
 
@@ -106,7 +106,7 @@ Nambu Market, beside Pungnammun gate, is 6 minutes (0.4 km) from Jeondong Cathed
 | Youth Mall, 2F | 11:00–23:00, closed Mondays | About 20 young-run shops and cafés |
 | Night market | Friday and Saturday only | Street-food stalls at the crossroads |
 
-Jeonju's tourism site lists the night market on Friday and Saturday, 17:00–23:00, all year, but several winter guides give 18:00–23:00; call the market office (063-284-1344). Saturday 18:30–20:30 is packed; come at opening or after 21:00. Stalls sit under the roof.
+Jeonju's tourism site lists the night market on Friday and Saturday, 17:00–23:00, all year, but several winter guides give 18:00–23:00; call the market office (063-284-1344). Saturday 18:30–20:30 is packed; come at opening or after 21:00.
 
 <figure>
   <img src="{{ROOT}}assets/img/korea-travel/kt13-05-nambu-market.jpg" alt="A covered lane inside Jeonju Nambu Market with shops and shoppers" width="1600" height="2844" loading="lazy">
@@ -119,7 +119,7 @@ Expect gukbap, sundae, mung-bean pancakes and tteokgalbi at ₩3,000–₩10,000
 
 On weekends and public holidays, Taejo-ro and Eunhaeng-ro are car-free 10:00–18:00 (longer in summer); a taxi stops at the barrier.
 
-Hanbok shops line Taejo-ro. Hanboknam (Taejo-ro 21) charges ₩7,000 for 1 h 30 min, ₩10,500 for 2 h 30 min, ₩14,000 for 4 hours and ₩21,000 all day; themed styles from ₩14,000. Hanbokgil charges ₩10,000, ₩17,000 and ₩20,000 for the same times. Fitting (about 30 minutes) is not counted, but returns after the shop's deadline cost extra. Hair styling is included at some shops only. In December, wear a coat over it.
+Hanbok shops line Taejo-ro. Hanboknam (Taejo-ro 21) charges ₩7,000 for 1 h 30 min, ₩10,500 for 2 h 30 min, ₩14,000 for 4 hours and ₩21,000 all day; themed styles from ₩14,000. Hanbokgil charges ₩10,000, ₩17,000 and ₩20,000 for the same times. Fitting (about 30 minutes) is not counted, but returns after the shop's deadline cost extra. In December, wear a coat over it.
 
 ## What to eat
 
