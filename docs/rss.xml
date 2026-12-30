@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:14:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:30:06 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>How to prototype an iPhone app from your iPhone with Codex Cloud</title>
+      <link>https://deskinkorea.com/posts/codex-cloud-iphone-app-preview/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/codex-cloud-iphone-app-preview/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>Codex Cloud added live iPhone and iPad app previews on 28 December. Describe an app in a cloud task and try it beside the chat, with no Xcode setup. The preview is a browser prototype, not an installed app: building, signing and installing still takes a Mac with Xcode.</description>
+    </item>
     <item>
       <title>Instrumental Variables: How a Random Invitation Recovers a Causal Effect</title>
       <link>https://deskinkorea.com/posts/stat-29-instrumental-variables/</link>
@@ -159,14 +167,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A result sentence has four parts: the test statistic with its degrees of freedom, the exact p value, an effect size, and usually a confidence interval. This is the sentence, the table and the errors to avoid for t tests, ANOVA and regression in APA 7th edition.</description>
-    </item>
-    <item>
-      <title>Experiential Avoidance in ACT: Why Fighting Feelings Backfires</title>
-      <link>https://deskinkorea.com/posts/acceptance-experiential-avoidance/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/acceptance-experiential-avoidance/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>The urge to get rid of anxiety is often the thing that keeps it alive. ACT calls the pattern experiential avoidance and offers a different move: acceptance. This piece separates what acceptance is not, what the suppression experiments actually show, and how the move looks in a session.</description>
     </item>
   </channel>
 </rss>
