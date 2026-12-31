@@ -126,7 +126,7 @@ Part 30 pooled effect sizes across studies. In the fourteen simulated studies th
 
 > **2.** With fourteen studies, fixed effects gave 0.43 and random effects 0.51 (I² = 59.0%); three missing small studies pulled the estimate to 0.45 and the Egger intercept from 2.30 to 1.26.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 29]({{ROOT}}posts/stat-29-instrumental-variables/), recovered a causal effect with an instrument. For a real meta-analysis in vocational psychology, see [Career Adaptability Across 90 Studies]({{ROOT}}posts/career-adaptability-meta-analysis/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 29]({{ROOT}}posts/stat-29-instrumental-variables/), recovered a causal effect with an instrument. For a real meta-analysis in vocational psychology, see [Career Adaptability Across 90 Studies]({{ROOT}}posts/career-adaptability-meta-analysis/). The next note, [Part 31]({{ROOT}}posts/stat-31-survival-analysis/), follows 500 students for 24 months to a first job with survival analysis.
 
 ## Sources
 

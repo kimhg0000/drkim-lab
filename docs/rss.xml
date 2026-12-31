@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:35:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:22:27 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Survival Analysis: Time to a First Job, and Why Censoring Changes the Answer</title>
+      <link>https://deskinkorea.com/posts/stat-31-survival-analysis/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-31-survival-analysis/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Part 30 pooled fourteen studies. This one follows 500 simulated students for 24 months until a first job. The programme group reached work at a median of 12.2 months against 16.6, and the adjusted hazard ratio was 1.71 (95% CI 1.38 to 2.11). Ignoring the 139 censored students puts the 24-month employment rate at 72.2% instead of the Kaplan-Meier 76.3%.</description>
+    </item>
     <item>
       <title>Meta-Analysis: How to Read Fourteen Studies as One Number</title>
       <link>https://deskinkorea.com/posts/stat-30-meta-analysis/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI Workflows</category>
       <description>OpenAI added text-to-sound generation to ChatGPT and Codex on 23 December. Describe a sound and when it should play, and it builds the track. Here is what it can make, what it cannot, and how to prompt it.</description>
-    </item>
-    <item>
-      <title>Network Analysis: What the Edges Between Variables Really Are</title>
-      <link>https://deskinkorea.com/posts/stat-24-network-analysis/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-24-network-analysis/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Parts 1–23 summarised relationships as coefficients. This note draws them as a map: 500 simulated students, eight career and study concerns, partial correlations from a graphical lasso, three centrality measures and a bootstrap check that separates the stable strength ranking from the shaky betweenness one.</description>
     </item>
   </channel>
 </rss>
