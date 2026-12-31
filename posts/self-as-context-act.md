@@ -77,7 +77,7 @@ The third is the lifeline. Walk with the client through scenes across the years:
 </tbody>
 </table>
 
-## Case: "I've always been a selfish person."
+## Case: a client who calls herself selfish
 
 A woman in her forties returns to the same sentence every session. At work she cannot refuse a request, takes on more tasks than she can finish, and only afterwards says, "I am not allowed to be a burden to people. I have been selfish since I was a child." The therapist does not argue with the sentence. She suggests the observer exercise.
 
