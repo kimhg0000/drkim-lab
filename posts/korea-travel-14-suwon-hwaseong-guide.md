@@ -135,7 +135,7 @@ Suwon's barbecue is **wanggalbi**: a 10–13 cm rib, scored and rolled flat, sal
 | Place | Order | Price | Hours |
 | --- | --- | --- | --- |
 | Yeonpo Galbi | Lunch set; yangnyeom / saeng galbi | ₩33,000 set (to 15:00); ₩58,000 / ₩63,000 | 11:20–21:00, daily |
-| Bonsuwon Galbi | Yangnyeom / saeng (450 g); weekday galbitang | ₩65,000 / ₩70,000; ₩20,000 | Tue–Sat 11:30–21:30; Sun–Mon, holidays 11:30–21:00 |
+| Bonsuwon Galbi | Yangnyeom / saeng (450 g); weekday galbitang | ₩65,000 / ₩70,000; ₩20,000 | Tue–Sat 11:30–21:30; Sun, Mon, holidays 11:30–21:00 |
 
 Yeonpo Galbi is a converted bathhouse beside Hwahongmun; its lunch set and lunch-only galbitang sell out early. Bonsuwon Galbi (1973) is the classic, 3 km south-east by taxi; no weekend bookings, and 14:00–16:00 on weekends and holidays even empty tables wait 15–30 minutes for the staff break.
 
