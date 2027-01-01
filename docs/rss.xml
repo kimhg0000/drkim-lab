@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:26:23 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Suwon Hwaseong Fortress and Haenggung-dong in a Day</title>
@@ -15,6 +15,14 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>Korea Travel</category>
       <description>Suwon&#x27;s 5.74 km fortress wall is free, open all night and less than an hour from Seoul by train. The palace, the climb to Seojangdae, the northern gates and a plate of Suwon wanggalbi or a whole fried chicken fit into one day — if you reach the palace before its 17:00 last entry.</description>
+    </item>
+    <item>
+      <title>What Multiple Imputation Does With Blank Survey Answers</title>
+      <link>https://deskinkorea.com/posts/stat-32-missing-data-multiple-imputation/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-32-missing-data-multiple-imputation/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A simulated survey of 600 university students shows what blank answers do to a regression. Under MAR, listwise deletion gives −0.265 and mean imputation −0.119 against a complete-data slope of −0.376; MICE with 20 imputations returns −0.368 (95% CI −0.447 to −0.289). Under MNAR, none of them is saved.</description>
     </item>
     <item>
       <title>How to use ChatGPT&#x27;s unified chat, reasoning slider and shared usage limits</title>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>Psychology</category>
       <description>In 2000 Iyengar and Lepper put a jam tasting table in a Menlo Park grocery store. The 24-flavor table stopped more shoppers; the 6-flavor table sold about ten times as much. The same paper ran an essay study and a chocolate experiment, and it has been quoted as the choice paradox ever since.</description>
-    </item>
-    <item>
-      <title>Multilevel Modeling (HLM): When Your Data Come in Clusters</title>
-      <link>https://deskinkorea.com/posts/stat-25-multilevel-modeling/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-25-multilevel-modeling/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Parts 1 to 24 treated each row as an independent observation. This note puts students inside classes: 750 simulated students in 30 classes, an intraclass correlation of .385, random intercepts and slopes, and the centering choice that separates within-student from between-class effects.</description>
     </item>
   </channel>
 </rss>

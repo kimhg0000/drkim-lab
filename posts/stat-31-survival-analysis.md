@@ -118,7 +118,7 @@ Part 31 followed people until an event and kept censored time in the calculation
 
 > **2.** With 500 students, median time to a first job was 12.2 months against 16.6 and the Cox hazard ratio was 1.71; ignoring censoring put the 24-month employment rate at 72.2% instead of the Kaplan-Meier 76.3%.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 30]({{ROOT}}posts/stat-30-meta-analysis/), pooled fourteen studies into one effect size. Logistic regression and the family of regression models are in [Part 13]({{ROOT}}posts/stat-13-regression-types/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 30]({{ROOT}}posts/stat-30-meta-analysis/), pooled fourteen studies into one effect size. Logistic regression and the family of regression models are in [Part 13]({{ROOT}}posts/stat-13-regression-types/). The next note, [Part 32]({{ROOT}}posts/stat-32-missing-data-multiple-imputation/), takes up the blanks a survey leaves behind and what multiple imputation does with them.
 
 ## Sources
 
