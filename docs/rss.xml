@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:26:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:37:39 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>Suwon Hwaseong Fortress and Haenggung-dong in a Day</title>
@@ -23,6 +23,14 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A simulated survey of 600 university students shows what blank answers do to a regression. Under MAR, listwise deletion gives −0.265 and mean imputation −0.119 against a complete-data slope of −0.376; MICE with 20 imputations returns −0.368 (95% CI −0.447 to −0.289). Under MNAR, none of them is saved.</description>
+    </item>
+    <item>
+      <title>Korean Honorifics: 존댓말, 반말, 씨 and 님</title>
+      <link>https://deskinkorea.com/posts/korean-honorifics/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/korean-honorifics/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Korean Language</category>
+      <description>How Korean honorifics actually work in daily life: 존댓말 vs 반말, when people switch, how to use 씨 and 님, and the special words like 성함, 계시다 and 여쭤보다 that show respect.</description>
     </item>
     <item>
       <title>How to use ChatGPT&#x27;s unified chat, reasoning slider and shared usage limits</title>
@@ -159,14 +167,6 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 25 built tools for description, prediction and multilevel structure. This note asks whether a programme worked. In 1,000 simulated students a naive comparison gives −0.14 points; a logistic propensity score, 1:1 matching with a 0.05 caliper and a balance check turn it into an ATT of 4.11.</description>
-    </item>
-    <item>
-      <title>The Jam Study: Why 24 Flavors Sell Less Than 6</title>
-      <link>https://deskinkorea.com/posts/jam-study-choice-overload/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/jam-study-choice-overload/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>In 2000 Iyengar and Lepper put a jam tasting table in a Menlo Park grocery store. The 24-flavor table stopped more shoppers; the 6-flavor table sold about ten times as much. The same paper ran an essay study and a chocolate experiment, and it has been quoted as the choice paradox ever since.</description>
     </item>
   </channel>
 </rss>
