@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:32:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:18:15 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>Suwon Hwaseong Fortress and Haenggung-dong in a Day</title>
+      <link>https://deskinkorea.com/posts/suwon-hwaseong-guide/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/suwon-hwaseong-guide/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Korea Travel</category>
+      <description>Suwon&#x27;s 5.74 km fortress wall is free, open all night and less than an hour from Seoul by train. The palace, the climb to Seojangdae, the northern gates and a plate of Suwon wanggalbi or a whole fried chicken fit into one day — if you reach the palace before its 17:00 last entry.</description>
+    </item>
     <item>
       <title>How to use ChatGPT&#x27;s unified chat, reasoning slider and shared usage limits</title>
       <link>https://deskinkorea.com/posts/chatgpt-chat-work-unified/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 24 treated each row as an independent observation. This note puts students inside classes: 750 simulated students in 30 classes, an intraclass correlation of .385, random intercepts and slopes, and the centering choice that separates within-student from between-class effects.</description>
-    </item>
-    <item>
-      <title>What 진짜 Means: Really, So Good and Seriously</title>
-      <link>https://deskinkorea.com/posts/jinjja-meaning/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/jinjja-meaning/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korean Language</category>
-      <description>진짜 (jinjja) can be a gasp of surprise, a word for &#x27;very&#x27;, a sigh of frustration or a promise that you are not joking. Four scenes show how tone decides which one you hear.</description>
     </item>
   </channel>
 </rss>
