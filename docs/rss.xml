@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:18:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:32:32 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>How to use ChatGPT&#x27;s unified chat, reasoning slider and shared usage limits</title>
+      <link>https://deskinkorea.com/posts/chatgpt-chat-work-unified/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/chatgpt-chat-work-unified/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>AI Workflows</category>
+      <description>OpenAI folded the Work tab into ChatGPT on 14 December 2026. One conversation now goes from a quick question to slides, sites and web tasks through a reasoning slider, and ChatGPT and Codex draw on one usage allowance. Instant text chat is still unlimited. Here is how the slider, the limits, Fast mode and the new mobile layout work.</description>
+    </item>
     <item>
       <title>Survival Analysis: Time to a First Job, and Why Censoring Changes the Answer</title>
       <link>https://deskinkorea.com/posts/stat-31-survival-analysis/</link>
@@ -159,14 +167,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>Korean Language</category>
       <description>진짜 (jinjja) can be a gasp of surprise, a word for &#x27;very&#x27;, a sigh of frustration or a promise that you are not joking. Four scenes show how tone decides which one you hear.</description>
-    </item>
-    <item>
-      <title>Cheongna Hill, Seomun Market and Apsan in Two Days</title>
-      <link>https://deskinkorea.com/posts/daegu-local-guide/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/daegu-local-guide/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Korea Travel</category>
-      <description>Daegu&#x27;s sights sit in one compact centre: the 1900s alley at Cheongna Hill, the Dongseong-ro shops and Seomun Market, with Apsan&#x27;s night view to the south and a monorail that ties them together. The KTX station is four metro stops from the shopping street, and the December sun sets at 17:17.</description>
     </item>
   </channel>
 </rss>
