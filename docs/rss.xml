@@ -6,7 +6,7 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:19:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:09:37 +0000</lastBuildDate>
     <generator>build.py</generator>
     <item>
       <title>How Many Participants Do You Need? Power Analysis with G*Power</title>
@@ -15,6 +15,14 @@
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>A power analysis answers the sample-size question before data collection. With α = .05 and 80% power, a two-group t-test for d = 0.50 needs 64 per group (128 in total) and d = 0.20 needs 394 (788). A three-group ANOVA for f = 0.25 needs 159, a five-predictor regression for f² = 0.15 needs 92, and a correlation of r = .30 needs 84. At N = 60 a true d = 0.30 reaches p &lt; .05 only 20.8% of the time, and the studies that do come out at a mean d of 0.67.</description>
+    </item>
+    <item>
+      <title>The Invisible Gorilla: Why Half of Us Miss What Is Right in Front of Us</title>
+      <link>https://deskinkorea.com/posts/invisible-gorilla-inattentional-blindness/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/invisible-gorilla-inattentional-blindness/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>In 1999 Daniel Simons and Christopher Chabris asked people to count basketball passes in a short video. A person in a gorilla suit walked through the middle of the game for five seconds. More than half of the viewers assigned to that video did not see it. The design crossed four factors and showed how much of seeing depends on attention rather than on what is in the frame.</description>
     </item>
     <item>
       <title>Suwon Hwaseong Fortress and Haenggung-dong in a Day</title>
@@ -159,14 +167,6 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <category>Statistics</category>
       <description>Parts 1 to 26 asked who to compare with. This note asks when. In 600 simulated students followed over eight waves, a before-after comparison gives +6.88 points and a post-programme comparison gives +1.81; subtracting the control group&#x27;s change leaves a difference-in-differences estimate of 4.90 (95% CI 3.35 to 6.45) against a planted effect of 5.00, with a pre-trend test of F(3, 599) = 0.76, p = .517.</description>
-    </item>
-    <item>
-      <title>Career Adaptability Across 90 Studies: What It Predicts and What It Does Not</title>
-      <link>https://deskinkorea.com/posts/career-adaptability-meta-analysis/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/career-adaptability-meta-analysis/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Psychology</category>
-      <description>The Career Adapt-Abilities Scale gave vocational psychology a shared way to measure career adaptability. Four years and 90 studies later, Rudolph, Lavigne and Zacher pooled 296 effect sizes to see what the construct sits between, what it drives and what it predicts. The picture holds together, with one pointed exception: job satisfaction.</description>
     </item>
   </channel>
 </rss>
