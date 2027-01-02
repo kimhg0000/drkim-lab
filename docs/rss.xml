@@ -6,8 +6,16 @@
     <atom:link href="https://deskinkorea.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on social-science statistics, AI workflows, psychology, Korean food, and travel.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:34:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:19:43 +0000</lastBuildDate>
     <generator>build.py</generator>
+    <item>
+      <title>How Many Participants Do You Need? Power Analysis with G*Power</title>
+      <link>https://deskinkorea.com/posts/stat-33-power-sample-size/</link>
+      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-33-power-sample-size/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>A power analysis answers the sample-size question before data collection. With α = .05 and 80% power, a two-group t-test for d = 0.50 needs 64 per group (128 in total) and d = 0.20 needs 394 (788). A three-group ANOVA for f = 0.25 needs 159, a five-predictor regression for f² = 0.15 needs 92, and a correlation of r = .30 needs 84. At N = 60 a true d = 0.30 reaches p &lt; .05 only 20.8% of the time, and the studies that do come out at a mean d of 0.67.</description>
+    </item>
     <item>
       <title>Suwon Hwaseong Fortress and Haenggung-dong in a Day</title>
       <link>https://deskinkorea.com/posts/suwon-hwaseong-guide/</link>
@@ -159,14 +167,6 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <category>Psychology</category>
       <description>The Career Adapt-Abilities Scale gave vocational psychology a shared way to measure career adaptability. Four years and 90 studies later, Rudolph, Lavigne and Zacher pooled 296 effect sizes to see what the construct sits between, what it drives and what it predicts. The picture holds together, with one pointed exception: job satisfaction.</description>
-    </item>
-    <item>
-      <title>Propensity Score Matching: Getting Closer to Causal Effects in Observational Data</title>
-      <link>https://deskinkorea.com/posts/stat-26-propensity-score-matching/</link>
-      <guid isPermaLink="true">https://deskinkorea.com/posts/stat-26-propensity-score-matching/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Statistics</category>
-      <description>Parts 1 to 25 built tools for description, prediction and multilevel structure. This note asks whether a programme worked. In 1,000 simulated students a naive comparison gives −0.14 points; a logistic propensity score, 1:1 matching with a 0.05 caliper and a balance check turn it into an ATT of 4.11.</description>
     </item>
   </channel>
 </rss>

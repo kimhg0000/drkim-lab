@@ -146,7 +146,7 @@ Part 32 put blanks into a 600-student survey. Under MAR, listwise deletion gave 
 
 > **2.** Multiple imputation fills the blanks m = 20 times and pools the within- and between-imputation variance by Rubin's rules. Under MAR the barrier slope came back at −0.368 (95% CI −0.447 to −0.289); under MNAR even that fails.
 
-The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 31]({{ROOT}}posts/stat-31-survival-analysis/), followed people until an event and kept censored time in the calculation. Simple linear regression is in [Part 12]({{ROOT}}posts/stat-12-simple-linear-regression/) and the family of regression models in [Part 13]({{ROOT}}posts/stat-13-regression-types/).
+The rest of the series sits under [statistics]({{ROOT}}category/statistics/); the map for choosing an analysis is [Part 14]({{ROOT}}posts/stat-14-choosing-an-analysis/). The previous note, [Part 31]({{ROOT}}posts/stat-31-survival-analysis/), followed people until an event and kept censored time in the calculation. Simple linear regression is in [Part 12]({{ROOT}}posts/stat-12-simple-linear-regression/) and the family of regression models in [Part 13]({{ROOT}}posts/stat-13-regression-types/). The next note, [Part 33]({{ROOT}}posts/stat-33-power-sample-size/), works out how many participants to plan for before collecting data.
 
 ## Sources
 
